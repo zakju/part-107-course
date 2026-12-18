@@ -1,0 +1,13 @@
+# Cards for ACS Area II. Airspace Classification and Operating Requirements
+# Add notes under `notes:`; uncomment and adapt the example. Schema: build/README.md
+notes: []
+# notes:
+#  - id: chart-classc-shelf-001
+#    type: chart
+#    image: charts/classc-shelf-001.png
+#    question: "What airspace overlies the marked point?"
+#    answer: "Class C from 1,200 to 4,000 ft above the airport (shelf); below the shelf, whatever the chart shows there (e.g. Class E or G)."
+#    chart: "<Sectional name>, edition <effective date>"
+#    source: "AIM 3-2-4"
+#    source_url: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_2.html
+#    acs: UA.II.A.K1b

@@ -1,0 +1,10 @@
+# Cards for ACS Area V. Operations
+# Add notes under `notes:`; uncomment and adapt the example. Schema: build/README.md
+notes: []
+# notes:
+#  - id: adm-antidote-macho
+#    type: fact
+#    text: "Hazardous attitude \"I can do it\" is {{c1::macho}}; its antidote: {{c2::Taking chances is foolish.}}"
+#    source: "PHAK ch. 2, Fig. 2-4"
+#    source_url: https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf
+#    acs: UA.V.D.K4

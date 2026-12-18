@@ -1,0 +1,13 @@
+# Cards for ACS Area III. Weather
+# Add notes under `notes:`; uncomment and adapt the example. Schema: build/README.md
+notes: []
+# notes:
+#  - id: metar-ceiling-001
+#    type: decode
+#    raw: "METAR KXXX 161753Z 14021G26KT 3/4SM +TSRA BR BKN008 OVC012CB 18/17 A2970"
+#    question: "What is the ceiling?"
+#    answer: "800 ft AGL (lowest broken layer)."
+#    origin: "aviationweather.gov, <station>, <date>"
+#    source: "Remote Pilot Study Guide p. 28"
+#    source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+#    acs: UA.III.A.K2

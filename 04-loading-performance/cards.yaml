@@ -1,0 +1,11 @@
+# Cards for ACS Area IV. Loading and Performance
+# Add notes under `notes:`; uncomment and adapt the example. Schema: build/README.md
+notes: []
+# notes:
+#  - id: load-factor-turn
+#    type: concept
+#    prompt: "Why does a steep turn raise stall speed?"
+#    answer: "Load factor rises with bank (2 G at 60°), and stall speed rises with the square root of load factor."
+#    source: "Remote Pilot Study Guide p. 31"
+#    source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+#    acs: UA.IV.A.K1

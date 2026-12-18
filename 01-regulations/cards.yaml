@@ -1,0 +1,11 @@
+# Cards for ACS Area I. Regulations
+# Add notes under `notes:`; uncomment and adapt the example. Schema: build/README.md
+notes: []
+# notes:
+#  - id: reg-altitude-max
+#    type: fact
+#    text: "Part 107 max altitude is {{c1::400 ft AGL}}, unless within {{c2::400 ft}} of a structure."
+#    extra: "Then no higher than 400 ft above the structure's top."
+#    source: "14 CFR 107.51(b)"
+#    source_url: https://www.ecfr.gov/current/title-14/section-107.51
+#    acs: UA.I.B.K21b
