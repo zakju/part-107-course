@@ -1,10 +1,571 @@
 # Cards for ACS Area V. Operations
-# Add notes under `notes:`; uncomment and adapt the example. Schema: build/README.md
-notes: []
-# notes:
-#  - id: adm-antidote-macho
-#    type: fact
-#    text: "Hazardous attitude \"I can do it\" is {{c1::macho}}; its antidote: {{c2::Taking chances is foolish.}}"
-#    source: "PHAK ch. 2, Fig. 2-4"
-#    source_url: https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf
-#    acs: UA.V.D.K4
+# Schema: build/README.md. Each note cites its source and ACS code.
+notes:
+- id: radio-no-transmit
+  type: fact
+  text: Remote pilots shouldn't transmit on aviation frequencies except in an {{c1::emergency}}.
+  source: Study Guide p. 41
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.V.A.K8
+- id: radio-ctaf
+  type: fact
+  text: The {{c1::CTAF}} is the common frequency pilots use to announce positions at non-towered airports.
+  source: Study Guide p. 40
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.V.A.K2
+- id: radio-unicom
+  type: fact
+  text: UNICOM is usually on {{c1::122.8}}; confirm on the chart or in the Chart Supplement.
+  source: Study Guide p. 40
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.V.A.K4
+- id: radio-multicom
+  type: fact
+  text: '{{c1::MULTICOM (122.9)}} is used where there''s no tower, FSS or UNICOM.'
+  source: Study Guide p. 40
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.V.A.K4
+- id: radio-10mi
+  type: fact
+  text: Manned aircraft usually announce about {{c1::10 miles}} from a non-towered airport.
+  source: Study Guide p. 40
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.V.A.K3
+- id: radio-airport-name
+  type: fact
+  text: Self-announce calls start and end with the {{c1::airport name}}.
+  source: Study Guide p. 41
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.V.A.K8
+- id: radio-atis
+  type: fact
+  text: ATIS is recorded airport information, updated about hourly and identified by a {{c1::phonetic
+    letter}}.
+  source: Study Guide p. 67
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.V.A.K5
+- id: radio-why-monitor
+  type: concept
+  prompt: Why monitor CTAF while flying near a non-towered airport?
+  answer: To know where manned traffic is in the pattern and give way. Pilots announce positions there
+    instead of talking to a tower.
+  source: Study Guide pp. 40–41
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.V.A.K3
+- id: radio-phonetic-d
+  type: fact
+  text: 'Phonetic alphabet: D = {{c1::Delta}}'
+  source: Study Guide Fig. 7-1
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.V.A.K7
+- id: radio-phonetic-j
+  type: fact
+  text: 'Phonetic alphabet: J = {{c1::Juliett}}'
+  source: Study Guide Fig. 7-1
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.V.A.K7
+- id: radio-phonetic-q
+  type: fact
+  text: 'Phonetic alphabet: Q = {{c1::Quebec}}'
+  source: Study Guide Fig. 7-1
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.V.A.K7
+- id: radio-phonetic-x
+  type: fact
+  text: 'Phonetic alphabet: X = {{c1::X-ray}}'
+  source: Study Guide Fig. 7-1
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.V.A.K7
+- id: radio-phonetic-o
+  type: fact
+  text: 'Phonetic alphabet: O = {{c1::Oscar}}'
+  source: Study Guide Fig. 7-1
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.V.A.K7
+- id: radio-phonetic-w
+  type: fact
+  text: 'Phonetic alphabet: W = {{c1::Whiskey}}'
+  source: Study Guide Fig. 7-1
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.V.A.K7
+- id: radio-pattern-call
+  type: concept
+  prompt: Runway 36 at a non-towered airport, standard pattern. A pilot calls "left downwind runway three-six."
+    Where are they relative to the runway?
+  answer: West of the runway, flying south (opposite the landing direction). Runway 36 lands north; with
+    left turns, the pattern is on the pilot's left (west) side.
+  source: AIM 4-3-2, 4-3-3
+  source_url: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html
+  acs: UA.V.A.K3
+- id: radio-base-call
+  type: concept
+  prompt: Runway 18, left traffic. A pilot reports "left base runway one-eight." Which way are they flying?
+  answer: Flying west, north of the airport, about to turn left onto final heading south. Left base for
+    runway 18 is north of the field, east of the extended centerline.
+  source: AIM 4-3-2, 4-3-3
+  source_url: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html
+  acs: UA.V.A.K3
+- id: apt-pattern-legs
+  type: concept
+  prompt: Name the traffic pattern legs in order.
+  answer: Departure/upwind, crosswind, downwind, base, final.
+  source: AIM 4-3-2
+  source_url: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html
+  acs: UA.V.B.K4
+- id: apt-left-turns
+  type: fact
+  text: Unless otherwise indicated, traffic pattern turns are made to the {{c1::left}}.
+  source: AIM 4-3-3
+  source_url: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html
+  acs: UA.V.B.K4
+- id: apt-entry
+  type: fact
+  text: The standard pattern entry is a {{c1::45°}} entry to the downwind leg at midfield.
+  source: Study Guide pp. 41, 65
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.V.B.K4
+- id: apt-pattern-alt
+  type: fact
+  text: Propeller aircraft typically fly the pattern at about {{c1::1,000 ft AGL}}.
+  source: AIM 4-3-3
+  source_url: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html
+  acs: UA.V.B.K4
+- id: apt-rwy-number
+  type: fact
+  text: Runway numbers are the {{c1::magnetic}} heading rounded to the nearest 10°, with the last digit
+    dropped.
+  source: AIM 4-3-6
+  source_url: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html
+  acs: UA.V.B.K3
+- id: apt-rwy-opposite
+  type: concept
+  prompt: What's the opposite end of runway 9? Of runway 27?
+  answer: 27 and 9. Opposite ends differ by 18 (180°).
+  source: AIM 4-3-6
+  source_url: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html
+  acs: UA.V.B.K3
+- id: apt-parallel
+  type: fact
+  text: Parallel runways add L, C or R as seen from the {{c1::approach direction}}.
+  source: AIM 4-3-6
+  source_url: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html
+  acs: UA.V.B.K3
+- id: apt-closed
+  type: fact
+  text: A closed runway is marked with a yellow {{c1::X}}.
+  source: AIM 2-3-6
+  source_url: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_3.html
+  acs: UA.V.B.K3
+- id: apt-displaced
+  type: fact
+  text: 'White arrows leading to a white bar mark a {{c1::displaced threshold}}: usable for takeoff and
+    rollout, not touchdown.'
+  source: AIM 2-3-3
+  source_url: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_3.html
+  acs: UA.V.B.K3
+- id: apt-chevrons
+  type: fact
+  text: Yellow {{c1::chevrons}} mark a blast pad or stopway that isn't usable for normal operations.
+  source: AIM 2-3-3
+  source_url: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_3.html
+  acs: UA.V.B.K3
+- id: apt-hold-lines
+  type: fact
+  text: On holding position markings, the {{c1::solid}} lines are on the side where aircraft must hold.
+  source: AIM 2-3-5
+  source_url: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_3.html
+  acs: UA.V.B.K3
+- id: apt-mandatory-sign
+  type: fact
+  text: Mandatory instruction signs have a {{c1::red}} background with white text.
+  source: AIM 2-3-8
+  source_url: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_3.html
+  acs: UA.V.B.K3
+- id: apt-location-sign
+  type: fact
+  text: Location signs have a {{c1::black}} background with yellow text.
+  source: AIM 2-3-9
+  source_url: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_3.html
+  acs: UA.V.B.K3
+- id: apt-direction-sign
+  type: fact
+  text: Direction and destination signs have a {{c1::yellow}} background with black text.
+  source: AIM 2-3-10, 2-3-11
+  source_url: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_3.html
+  acs: UA.V.B.K3
+- id: apt-segmented
+  type: fact
+  text: The {{c1::segmented circle}} at a non-towered airport shows wind direction, landing direction
+    and traffic pattern indicators.
+  source: AIM 4-3-4
+  source_url: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html
+  acs: UA.V.B.K4
+- id: apt-windsock
+  type: fact
+  text: The large end of a wind sock points {{c1::into the wind}}.
+  source: AIM 4-3-4
+  source_url: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html
+  acs: UA.V.B.K4
+- id: apt-light-gun
+  type: concept
+  prompt: What do steady green, flashing red and alternating red/green light gun signals mean to an aircraft
+    in flight?
+  answer: 'Steady green: cleared to land. Flashing red: airport unsafe, do not land. Alternating red/green:
+    exercise extreme caution.'
+  source: AIM 4-3-13
+  source_url: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html
+  acs: UA.V.B.K2
+- id: apt-wildlife
+  type: fact
+  text: Wildlife strikes are reported to the FAA using guidance in AC {{c1::150/5200-32}}.
+  source: ACS UA.V.B refs
+  source_url: https://www.faa.gov/training_testing/testing/acs/uas_acs.pdf
+  acs: UA.V.B.K7
+- id: apt-cs-volumes
+  type: fact
+  text: The Chart Supplement U.S. is published in {{c1::seven}} regional volumes.
+  source: Study Guide p. 66
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.V.B.K6b
+- id: apt-near-airport
+  type: concept
+  prompt: Flying near a non-towered airport in Class G, what does Part 107 require?
+  answer: No ATC authorization, but you must not interfere with operations or traffic patterns, and you
+    must yield to all aircraft, including those on the surface.
+  source: 14 CFR 107.43; AC 107-2A 5.10.1
+  source_url: https://www.ecfr.gov/current/title-14/section-107.43
+  acs: UA.V.B.K1
+- id: em-battery-fire
+  type: concept
+  prompt: Your drone's battery catches fire at 350 ft. The only safe landing spot means climbing to 450
+    ft. Allowed?
+  answer: Yes. In an emergency the remote PIC may deviate from Part 107 as needed (§107.21), reporting
+    only if the FAA asks.
+  source: Study Guide p. 35; 14 CFR 107.21
+  source_url: https://www.ecfr.gov/current/title-14/section-107.21
+  acs: UA.V.C.K1
+- id: em-lost-link
+  type: concept
+  prompt: What usually happens when the control link is lost, and how should you prepare?
+  answer: Automated aircraft typically continue the mission or return home. Know the programmed behavior,
+    set a safe RTH altitude, and plan alternate landing sites.
+  source: AC 107-2A 5.2.3, App. A
+  source_url: https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentNumber/107-2A
+  acs: UA.V.C.K3
+- id: em-lost-vlos
+  type: concept
+  prompt: You lose sight of your drone. What should you do?
+  answer: Regain visual line of sight as soon as practicable; if you can't, follow your planned procedures
+    (land, hover, or return-to-home).
+  source: AC 107-2A 5.9
+  source_url: https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentNumber/107-2A
+  acs: UA.V.C.K3
+- id: em-bands
+  type: fact
+  text: Most small UAS control and video links use the unlicensed {{c1::2.4 GHz}} and {{c2::5.8 GHz}}
+    bands, shared with Wi-Fi.
+  source: AC 107-2A B.6.1
+  source_url: https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentNumber/107-2A
+  acs: UA.V.C.K5
+- id: em-interference
+  type: concept
+  prompt: Why does RF interference matter for drones, and how does VLOS help?
+  answer: Shared bands can cause lost control or fly-aways, and both bands are line-of-sight so obstacles
+    block the link. Staying in VLOS keeps the link path clear.
+  source: AC 107-2A B.6.1
+  source_url: https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentNumber/107-2A
+  acs: UA.V.C.K5
+- id: em-gps-lock
+  type: fact
+  text: Before flight, confirm the aircraft has GPS lock on the manufacturer's {{c1::minimum number of
+    satellites}}.
+  source: AC 107-2A App. E
+  source_url: https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentNumber/107-2A
+  acs: UA.V.C.K4
+- id: em-gps-loss
+  type: concept
+  prompt: What happens if GPS is lost in flight, and what's your plan?
+  answer: Position hold and automated functions (like RTH) may stop working and the aircraft can drift.
+    Be ready to fly manually in attitude mode and land.
+  source: AC 107-2A App. E; ACS UA.V.C.K4
+  source_url: https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentNumber/107-2A
+  acs: UA.V.C.K4
+- id: em-lipo-signs
+  type: concept
+  prompt: What signs mean a lithium battery shouldn't be flown?
+  answer: A bulging or swollen case, or noticeably shorter flight times. Both signal failure and fire
+    risk.
+  source: AC 107-2A App. C
+  source_url: https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentNumber/107-2A
+  acs: UA.V.C.K2
+- id: em-lipo-causes
+  type: concept
+  prompt: What can cause a lithium battery fire?
+  answer: Short circuits, improper charging, extreme heat, crash damage, mishandling, and manufacturing
+    defects.
+  source: AC 107-2A B.5
+  source_url: https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentNumber/107-2A
+  acs: UA.V.C.K2d
+- id: em-brief
+  type: fact
+  text: Crew and visual observers must be briefed on {{c1::emergency procedures}} before flight.
+  source: 14 CFR 107.49(b); Study Guide p. 35
+  source_url: https://www.ecfr.gov/current/title-14/section-107.49
+  acs: UA.V.C.K1
+- id: adm-att-antiauthority
+  type: fact
+  text: Hazardous attitude "Don't tell me." is {{c1::anti-authority}}.
+  source: PHAK Fig. 2-4
+  source_url: https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf
+  acs: UA.V.D.K4
+- id: adm-anti-antiauthority
+  type: fact
+  text: 'Antidote for anti-authority: {{c1::Follow the rules. They are usually right.}}'
+  source: PHAK Fig. 2-4
+  source_url: https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf
+  acs: UA.V.D.K4
+- id: adm-att-impulsivity
+  type: fact
+  text: Hazardous attitude "Do it quickly." is {{c1::impulsivity}}.
+  source: PHAK Fig. 2-4
+  source_url: https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf
+  acs: UA.V.D.K4
+- id: adm-anti-impulsivity
+  type: fact
+  text: 'Antidote for impulsivity: {{c1::Not so fast. Think first.}}'
+  source: PHAK Fig. 2-4
+  source_url: https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf
+  acs: UA.V.D.K4
+- id: adm-att-invulnerability
+  type: fact
+  text: Hazardous attitude "It won't happen to me." is {{c1::invulnerability}}.
+  source: PHAK Fig. 2-4
+  source_url: https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf
+  acs: UA.V.D.K4
+- id: adm-anti-invulnerability
+  type: fact
+  text: 'Antidote for invulnerability: {{c1::It could happen to me.}}'
+  source: PHAK Fig. 2-4
+  source_url: https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf
+  acs: UA.V.D.K4
+- id: adm-att-macho
+  type: fact
+  text: Hazardous attitude "I can do it." is {{c1::macho}}.
+  source: PHAK Fig. 2-4
+  source_url: https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf
+  acs: UA.V.D.K4
+- id: adm-anti-macho
+  type: fact
+  text: 'Antidote for macho: {{c1::Taking chances is foolish.}}'
+  source: PHAK Fig. 2-4
+  source_url: https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf
+  acs: UA.V.D.K4
+- id: adm-att-resignation
+  type: fact
+  text: Hazardous attitude "What's the use?" is {{c1::resignation}}.
+  source: PHAK Fig. 2-4
+  source_url: https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf
+  acs: UA.V.D.K4
+- id: adm-anti-resignation
+  type: fact
+  text: 'Antidote for resignation: {{c1::I''m not helpless. I can make a difference.}}'
+  source: PHAK Fig. 2-4
+  source_url: https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf
+  acs: UA.V.D.K4
+- id: adm-scenario-macho
+  type: concept
+  prompt: A pilot thinks "I'll show the client I can get this shot in these gusts." Which hazardous attitude,
+    and the antidote?
+  answer: Macho. "Taking chances is foolish."
+  source: PHAK Fig. 2-4
+  source_url: https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf
+  acs: UA.V.D.K4
+- id: adm-scenario-resign
+  type: concept
+  prompt: A pilot says "the weather's out of my hands, whatever happens happens." Which hazardous attitude?
+  answer: 'Resignation. Antidote: "I''m not helpless. I can make a difference."'
+  source: PHAK Fig. 2-4
+  source_url: https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf
+  acs: UA.V.D.K4
+- id: adm-pave
+  type: concept
+  prompt: What does PAVE stand for, and what is it for?
+  answer: Pilot, Aircraft, enVironment, External pressures. A checklist for identifying hazards.
+  source: PHAK ch. 2
+  source_url: https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf
+  acs: UA.V.D.K5
+- id: adm-imsafe
+  type: concept
+  prompt: What does IMSAFE stand for?
+  answer: Illness, Medication, Stress, Alcohol, Fatigue, Emotion. A personal fitness check before flying.
+  source: PHAK p. 2-8
+  source_url: https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf
+  acs: UA.V.E.K7
+- id: adm-decide
+  type: concept
+  prompt: What are the six steps of the DECIDE model?
+  answer: Detect the problem, Estimate the need to react, Choose a course of action, Identify solutions,
+    Do the necessary actions, Evaluate the effect.
+  source: PHAK p. 2-18
+  source_url: https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf
+  acs: UA.V.D.K1
+- id: adm-3p
+  type: concept
+  prompt: What are the three steps of the 3P model, and which tools go with each?
+  answer: Perceive (hazards, using PAVE), Process (evaluate risk, using CARE), Perform (manage risk, using
+    TEAM).
+  source: PHAK p. 2-15
+  source_url: https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf
+  acs: UA.V.D.K5
+- id: adm-team
+  type: concept
+  prompt: What does TEAM stand for in risk management?
+  answer: Transfer, Eliminate, Accept, Mitigate.
+  source: PHAK pp. 2-16 to 2-17
+  source_url: https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf
+  acs: UA.V.D.K5
+- id: adm-care
+  type: concept
+  prompt: What does CARE stand for in the 3P Process step?
+  answer: Consequences, Alternatives, Reality, External factors.
+  source: PHAK pp. 2-16 to 2-17
+  source_url: https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf
+  acs: UA.V.D.K5
+- id: adm-matrix
+  type: concept
+  prompt: What two scales make up a risk assessment matrix?
+  answer: Likelihood (probable, occasional, remote, improbable) and severity (catastrophic, critical,
+    marginal, negligible).
+  source: PHAK Fig. 2-5
+  source_url: https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf
+  acs: UA.V.D.K5
+- id: adm-fixation
+  type: fact
+  text: Fatigue, stress and high workload can cause {{c1::fixation}} and loss of situational awareness.
+  source: Study Guide p. 63
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.V.D.K3
+- id: adm-saturation
+  type: fact
+  text: Too much workload can lead to {{c1::task saturation}} and errors.
+  source: Study Guide pp. 63–64
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.V.D.K1b
+- id: adm-crm
+  type: concept
+  prompt: What is crew resource management for a drone crew?
+  answer: Using all available resources (crew, VOs, equipment, information) through clear roles, briefings
+    and communication.
+  source: Study Guide ch. 10; 14 CFR 107.33
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.V.D.K2
+- id: phys-meds
+  type: fact
+  text: Wait at least {{c1::48 hours}} after starting a new medication before flying.
+  source: Study Guide pp. 48–49
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.V.E.K3
+- id: phys-hypervent
+  type: concept
+  prompt: What is hyperventilation, and how do you fix it?
+  answer: Breathing too fast or deep, lowering CO₂ in the blood. Breathe slowly and normally; talking
+    aloud or breathing into a paper bag helps.
+  source: Study Guide p. 46
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.V.E.K4
+- id: phys-stress
+  type: concept
+  prompt: 'Acute vs chronic stress: which should keep you from flying?'
+  answer: Chronic stress (beyond your ability to cope). Don't fly, and consult a physician. Acute stress
+    is short-term.
+  source: Study Guide p. 46
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.V.E.K5
+- id: phys-fatigue
+  type: fact
+  text: Acute fatigue is cured by {{c1::rest}}; a fatigued pilot shouldn't fly.
+  source: Study Guide pp. 46–47
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.V.E.K5
+- id: phys-water
+  type: fact
+  text: As a guide, drink about {{c1::2 to 4 quarts}} of water per 24 hours.
+  source: Study Guide pp. 47–48
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.V.E.K1
+- id: phys-diuretics
+  type: fact
+  text: '{{c1::Caffeine and alcohol}} are diuretics that speed dehydration.'
+  source: Study Guide p. 48
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.V.E.K1
+- id: phys-scan-sector
+  type: fact
+  text: When scanning for traffic, use sectors of about {{c1::30°}}, spending {{c2::2–3 seconds}} on each.
+  source: Study Guide p. 50
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.V.E.K6
+- id: phys-scan-overlap
+  type: fact
+  text: Each scan sector should overlap the previous one by about {{c1::10°}}.
+  source: Study Guide p. 50
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.V.E.K6
+- id: phys-alcohol-conservative
+  type: concept
+  prompt: The rule says 8 hours bottle-to-throttle. Is that enough?
+  answer: It's a legal minimum. Even small amounts impair judgment, and effects can last longer, so be
+    more conservative.
+  source: Study Guide pp. 49–50
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.V.E.K2
+- id: mx-schedule
+  type: fact
+  text: Follow the manufacturer's maintenance schedule; if there isn't one, build your own from logged
+    {{c1::repairs and time-in-service}}.
+  source: AC 107-2A 7.2.1
+  source_url: https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentNumber/107-2A
+  acs: UA.V.F.K1
+- id: mx-unscheduled
+  type: fact
+  text: If preflight finds a component needing service, don't fly until it's {{c1::corrected}}.
+  source: AC 107-2A 7.2.2
+  source_url: https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentNumber/107-2A
+  acs: UA.V.F.K3
+- id: mx-records
+  type: fact
+  text: Maintenance records for a small UAS are {{c1::recommended but not required}} under Part 107.
+  source: AC 107-2A 7.3.5
+  source_url: https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentNumber/107-2A
+  acs: UA.V.F.K4
+- id: mx-who
+  type: concept
+  prompt: Who may maintain a small UAS?
+  answer: The operator, following the manufacturer's instructions; some work may need the manufacturer.
+    If it can't be repaired to a safe condition, replace it.
+  source: AC 107-2A 7.2.3
+  source_url: https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentNumber/107-2A
+  acs: UA.V.F.K5
+- id: mx-preflight-items
+  type: concept
+  prompt: Name five items on a small UAS preflight inspection.
+  answer: 'Any five of: airframe and props for damage, control link, GPS lock, battery levels (aircraft
+    and controller), compass calibration, secure payload, low-altitude control check, anti-collision lights
+    for twilight/night.'
+  source: AC 107-2A 7.3.4
+  source_url: https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentNumber/107-2A
+  acs: UA.V.F.K2
+- id: mx-night-light
+  type: fact
+  text: For civil twilight or night flight, the preflight must confirm the {{c1::anti-collision light}}
+    works.
+  source: AC 107-2A 7.3.4
+  source_url: https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentNumber/107-2A
+  acs: UA.V.F.K6
+- id: mx-doc
+  type: concept
+  prompt: Before flying a Category 2 or 3 aircraft over people, what must you verify?
+  answer: It's in the right category, properly labeled, and listed on an FAA-accepted declaration of compliance.
+  source: AC 107-2A 8.11–8.13
+  source_url: https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentNumber/107-2A
+  acs: UA.V.F.K7

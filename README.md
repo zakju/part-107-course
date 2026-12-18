@@ -33,7 +33,8 @@ python build/build_deck.py   # → dist/part107.apkg
 
 - [x] Methodology and structure
 - [x] Research summaries (all five ACS areas)
-- [ ] Cards, area by area
+- [x] First full card set: 330 notes / 348 cards across all five ACS areas, incl. 18 decode cards from real METARs/TAFs
+- [ ] Chart image cards (need current sectional files)
 - [ ] Practice-exam tracking
 - [ ] Test result
 
