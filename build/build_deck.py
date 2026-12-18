@@ -14,14 +14,15 @@ import genanki
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
-AREAS = [
-    "01-regulations",
-    "02-airspace",
-    "03-weather",
-    "04-loading-performance",
-    "05-operations",
-]
-DECK_ID = 1_710_700_107_000  # fixed forever; changing it creates a new deck
+# Folder -> subdeck name. Each area is its own subdeck under the parent deck.
+AREAS = {
+    "01-regulations": "01 Regulations",
+    "02-airspace": "02 Airspace",
+    "03-weather": "03 Weather",
+    "04-loading-performance": "04 Loading and Performance",
+    "05-operations": "05 Operations",
+}
+DECK_ID = 1_710_700_107_000  # fixed forever; area subdecks use DECK_ID + 1..5
 DECK_NAME = "Part 107 Remote Pilot"
 
 CSS = """
@@ -126,11 +127,13 @@ def load_notes(area: str, errors: list) -> list:
 
 
 def build(out: Path) -> int:
-    deck = genanki.Deck(DECK_ID, DECK_NAME)
+    decks = [genanki.Deck(DECK_ID, DECK_NAME)]  # parent, so it exists even if empty
     media, errors, seen = [], [], set()
     count = 0
 
-    for area in AREAS:
+    for i, (area, sub) in enumerate(AREAS.items(), start=1):
+        deck = genanki.Deck(DECK_ID + i, f"{DECK_NAME}::{sub}")
+        decks.append(deck)
         for n in load_notes(area, errors):
             where = f"{n['_file']} id={n.get('id')!r}"
             ntype = n.get("type")
@@ -179,7 +182,7 @@ def build(out: Path) -> int:
     if errors:
         print("Build failed:\n  " + "\n  ".join(errors), file=sys.stderr)
         return 1
-    pkg = genanki.Package(deck)
+    pkg = genanki.Package(decks)
     pkg.media_files = media
     pkg.write_to_file(out)
     print(f"Wrote {count} notes to {out}")
