@@ -23,7 +23,7 @@ Every note needs:
 | `source_url` | recommended | Deep link to the source |
 | `acs` | yes | ACS code, e.g. `UA.I.B.K21b` |
 | `extra` | no | Shown on the back |
-| `tags` | no | Extra tags, e.g. `[from-miss]` |
+| `tags` | no | Extra tags, e.g. `[hard]` |
 
 Type-specific fields:
 

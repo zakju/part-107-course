@@ -22,7 +22,6 @@ PAGES = [
     "README.md",
     "lessons/*.md",
     "docs/*.md",
-    "06-practice-log/README.md",
     "build/README.md",
 ]
 ASSETS = ["lessons/images/*.svg"]

@@ -17,7 +17,7 @@ All primary sources are U.S. government works. Listed in order of authority; whe
 
 ## Practice material (outside Anki)
 
-- FAA UAG sample questions: [PDF](https://www.faa.gov/sites/faa.gov/files/training_testing/testing/test_questions/uag_questions.pdf). Use for diagnosis only, never as cards.
+- FAA UAG sample questions: [PDF](https://www.faa.gov/sites/faa.gov/files/training_testing/testing/test_questions/uag_questions.pdf). Use for readiness checks only, never as cards.
 - Current VFR sectional charts (source of chart-card crops): [FAA VFR charts](https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/vfr/)
 - Real METARs/TAFs (source of decode cards): [aviationweather.gov](https://aviationweather.gov)
 

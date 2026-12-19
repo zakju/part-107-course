@@ -55,8 +55,6 @@ nav:
       - "III. Weather": lessons/03-weather.md
       - "IV. Loading and performance": lessons/04-loading-performance.md
       - "V. Operations": lessons/05-operations.md
-  - Practice:
-      - Practice log: 06-practice-log/README.md
   - About:
       - Methodology: docs/methodology.md
       - Sources: docs/sources.md
