@@ -1,13 +1,449 @@
 # Cards for ACS Area II. Airspace Classification and Operating Requirements
-# Add notes under `notes:`; uncomment and adapt the example. Schema: build/README.md
-notes: []
-# notes:
-#  - id: chart-classc-shelf-001
-#    type: chart
-#    image: charts/classc-shelf-001.png
-#    question: "What airspace overlies the marked point?"
-#    answer: "Class C from 1,200 to 4,000 ft above the airport (shelf); below the shelf, whatever the chart shows there (e.g. Class E or G)."
-#    chart: "<Sectional name>, edition <effective date>"
-#    source: "AIM 3-2-4"
-#    source_url: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_2.html
-#    acs: UA.II.A.K1b
+# Schema: build/README.md. Each note cites its source and ACS code.
+notes:
+- id: as-classa
+  type: fact
+  text: Class A airspace runs from {{c1::18,000 ft MSL}} up to and including FL600.
+  source: AIM 3-2-2
+  source_url: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_2.html
+  acs: UA.II.A.K1
+- id: as-classb-shape
+  type: fact
+  text: Class B generally extends from the surface to {{c1::10,000 ft MSL}} around the busiest airports.
+  source: AIM 3-2-3
+  source_url: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_2.html
+  acs: UA.II.A.K1a
+- id: as-classb-depict
+  type: fact
+  text: Class B is depicted on sectionals with {{c1::solid blue}} lines.
+  source: CUG p. 16
+  source_url: https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/
+  acs: UA.II.A.K1a
+- id: as-classc-core
+  type: fact
+  text: Class C typically has a {{c1::5 NM}} core from the surface and a {{c2::10 NM}} shelf.
+  source: AIM 3-2-4; Study Guide p. 6
+  source_url: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_2.html
+  acs: UA.II.A.K1b
+- id: as-classc-alt
+  type: fact
+  text: Class C generally extends to {{c1::4,000 ft above airport elevation}}; the shelf starts at {{c2::1,200
+    ft}} above the airport.
+  source: AIM 3-2-4
+  source_url: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_2.html
+  acs: UA.II.A.K1b
+- id: as-classc-depict
+  type: fact
+  text: Class C is depicted on sectionals with {{c1::solid magenta}} lines.
+  source: CUG p. 16
+  source_url: https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/
+  acs: UA.II.A.K1b
+- id: as-classd-alt
+  type: fact
+  text: Class D generally extends from the surface to {{c1::2,500 ft above airport elevation}} around
+    towered airports.
+  source: AIM 3-2-5
+  source_url: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_2.html
+  acs: UA.II.A.K1c
+- id: as-classd-depict
+  type: fact
+  text: Class D is depicted with a {{c1::dashed blue}} line.
+  source: CUG p. 16; AIM 3-2-5
+  source_url: https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/
+  acs: UA.II.A.K1c
+- id: as-classe-sfc-depict
+  type: fact
+  text: A Class E surface area is depicted with a {{c1::dashed magenta}} line.
+  source: CUG p. 17
+  source_url: https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/
+  acs: UA.II.A.K1d
+- id: as-classe-700
+  type: fact
+  text: A {{c1::magenta}} vignette marks Class E starting at 700 ft AGL.
+  source: CUG p. 17
+  source_url: https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/
+  acs: UA.II.A.K1d
+- id: as-classe-1200
+  type: fact
+  text: Class E exists from {{c1::1,200 ft AGL}} unless designated otherwise; floors other than 700 ft
+    next to Class G use a {{c2::blue}} vignette.
+  source: CUG p. 17
+  source_url: https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/
+  acs: UA.II.A.K1d
+- id: as-classe-14500
+  type: fact
+  text: Where no lower floor is charted, Class E begins at {{c1::14,500 ft MSL}}.
+  source: CUG p. 17; PHAK p. 15-2
+  source_url: https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/
+  acs: UA.II.A.K1d
+- id: as-airways
+  type: fact
+  text: Federal airways are Class E starting at {{c1::1,200 ft AGL}}.
+  source: AIM 3-2-6; Study Guide p. 6
+  source_url: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_2.html
+  acs: UA.II.A.K1d
+- id: as-classg
+  type: fact
+  text: Class G is {{c1::uncontrolled}} airspace from the surface to the floor of the overlying Class
+    E.
+  source: Study Guide p. 6
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.II.A.K1e
+- id: as-auth-which
+  type: concept
+  prompt: Which airspace classes require ATC authorization for a Part 107 flight?
+  answer: Class B, C, D, and the surface area of Class E designated for an airport. Class G and Class
+    E above the surface don't.
+  source: 14 CFR 107.41
+  source_url: https://www.ecfr.gov/current/title-14/section-107.41
+  acs: UA.II.B.K2
+- id: as-partime-tower
+  type: concept
+  prompt: A Class D airport's tower closes for the night. What happens to the airspace?
+  answer: It reverts to Class E surface area or Class G, as noted in the Chart Supplement. Check what
+    applies before flying.
+  source: AIM 3-2-5
+  source_url: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_2.html
+  acs: UA.II.A.K1c
+- id: as-why-e-700
+  type: concept
+  prompt: Why do 700 ft AGL Class E floors (magenta vignettes) usually exist?
+  answer: They're transition areas around airports with instrument approaches, giving controlled airspace
+    closer to the ground for arriving IFR traffic.
+  source: AIM 3-2-6
+  source_url: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_2.html
+  acs: UA.II.A.K1d
+- id: label-hundreds
+  type: fact
+  text: Class B and C altitudes on a sectional are shown in {{c1::hundreds of feet MSL}}, ceiling over
+    floor.
+  source: CUG p. 16
+  source_url: https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/
+  acs: UA.II.A.K1
+- id: label-70-30
+  type: concept
+  prompt: A Class B sector is labeled 70 over 30. What does that mean?
+  answer: Class B from 3,000 ft MSL up to 7,000 ft MSL. Below 3,000 ft MSL you're under the Class B shelf,
+    not in it.
+  source: CUG p. 16
+  source_url: https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/
+  acs: UA.II.A.K1a
+- id: label-plus
+  type: fact
+  text: A {{c1::+}} before a Class B floor means the floor is "upward from above" that altitude; at and
+    below it you're outside Class B.
+  source: CUG p. 16
+  source_url: https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/
+  acs: UA.II.A.K1a
+- id: label-T
+  type: fact
+  text: A Class C ceiling of {{c1::T}} means up to, but not including, the floor of the overlying Class
+    B.
+  source: CUG p. 16
+  source_url: https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/
+  acs: UA.II.A.K1b
+- id: label-minus
+  type: fact
+  text: A {{c1::minus sign}} before a Class D ceiling (e.g. -25) means from the surface up to, but not
+    including, that altitude.
+  source: CUG p. 16
+  source_url: https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/
+  acs: UA.II.A.K1c
+- id: label-sfc
+  type: fact
+  text: '{{c1::SFC}} as a floor value means the airspace starts at the surface.'
+  source: CUG p. 16
+  source_url: https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/
+  acs: UA.II.A.K1
+- id: label-msl-to-agl
+  type: concept
+  prompt: A Class C shelf floor is labeled 40 (hundreds ft MSL). The ground below is 1,800 ft MSL. How
+    high AGL does the shelf start?
+  answer: 2,200 ft AGL (4,000 MSL minus 1,800 ground elevation). Chart labels are MSL; Part 107's 400
+    ft limit is AGL.
+  source: CUG p. 16
+  source_url: https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/
+  acs: UA.II.A.K1b
+- id: sua-prohibited
+  type: fact
+  text: Prohibited areas are labeled {{c1::P-}} plus a number, e.g. P-40.
+  source: PHAK p. 15-3
+  source_url: https://www.faa.gov/sites/faa.gov/files/17_phak_ch15.pdf
+  acs: UA.II.A.K2
+- id: sua-restricted
+  type: fact
+  text: Restricted areas are labeled {{c1::R-}} plus a number, e.g. R-4401.
+  source: PHAK p. 15-3
+  source_url: https://www.faa.gov/sites/faa.gov/files/17_phak_ch15.pdf
+  acs: UA.II.A.K2
+- id: sua-restricted-hazard
+  type: concept
+  prompt: Why are restricted areas dangerous, and how can a remote pilot fly in one?
+  answer: They may contain invisible hazards like artillery, guided missiles or aerial gunnery. You need
+    permission from the using or controlling agency (§107.45).
+  source: Study Guide pp. 7–8; 14 CFR 107.45
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.II.A.K2
+- id: sua-warning
+  type: fact
+  text: Warning areas start {{c1::3 NM}} off the U.S. coast and extend outward.
+  source: PHAK p. 15-4
+  source_url: https://www.faa.gov/sites/faa.gov/files/17_phak_ch15.pdf
+  acs: UA.II.A.K2
+- id: sua-moa-info
+  type: fact
+  text: MOA times, altitudes and controlling agency are printed on the {{c1::back of the sectional}}.
+  source: PHAK p. 15-3; Study Guide p. 8
+  source_url: https://www.faa.gov/sites/faa.gov/files/17_phak_ch15.pdf
+  acs: UA.II.A.K2
+- id: sua-moa-name
+  type: fact
+  text: MOAs are identified by {{c1::name}}, not by number.
+  source: PHAK p. 15-5
+  source_url: https://www.faa.gov/sites/faa.gov/files/17_phak_ch15.pdf
+  acs: UA.II.A.K2
+- id: sua-alert
+  type: fact
+  text: '{{c1::Alert}} areas (A- plus a number) warn of high-volume pilot training or unusual aerial activity.'
+  source: PHAK p. 15-5
+  source_url: https://www.faa.gov/sites/faa.gov/files/17_phak_ch15.pdf
+  acs: UA.II.A.K2
+- id: sua-cfa
+  type: concept
+  prompt: Why aren't controlled firing areas charted?
+  answer: Their activity is suspended immediately when an aircraft might approach, so nonparticipating
+    aircraft never need to change course.
+  source: CUG p. 17
+  source_url: https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/
+  acs: UA.II.A.K2
+- id: mtr-4digit
+  type: fact
+  text: A military training route with a {{c1::four-digit}} number (e.g. VR1007) has no segment above
+    1,500 ft AGL.
+  source: CUG p. 18
+  source_url: https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/
+  acs: UA.II.A.K3
+- id: mtr-3digit
+  type: fact
+  text: A military training route with {{c1::three or fewer digits}} (e.g. IR21) has at least one segment
+    above 1,500 ft AGL.
+  source: CUG p. 18
+  source_url: https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/
+  acs: UA.II.A.K3
+- id: mtr-why-care
+  type: concept
+  prompt: Why should a drone pilot care about MTRs with four-digit numbers?
+  answer: They're flown at or below 1,500 ft AGL, often fast and low, and route width can extend several
+    miles either side of the charted line.
+  source: CUG pp. 18–19
+  source_url: https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/
+  acs: UA.II.A.K3
+- id: tfr-notam
+  type: fact
+  text: TFRs are issued as {{c1::FDC NOTAMs}}.
+  source: Study Guide pp. 10–11; PHAK p. 15-6
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.II.A.K3
+- id: tfr-charted
+  type: concept
+  prompt: Can you rely on a sectional to show all TFRs?
+  answer: No. Only national-security TFRs are charted (broken blue line). All others are only in NOTAMs,
+    so check tfr.faa.gov before every flight.
+  source: CUG p. 18
+  source_url: https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/
+  acs: UA.II.A.K3
+- id: nsa
+  type: fact
+  text: Pilots are asked to {{c1::voluntarily avoid}} National Security Areas; flight there may be temporarily
+    prohibited.
+  source: Study Guide p. 11
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.II.A.K3
+- id: trsa
+  type: fact
+  text: In a TRSA, the primary airport is Class {{c1::D}} and participation in the TRSA is voluntary.
+  source: PHAK p. 15-7
+  source_url: https://www.faa.gov/sites/faa.gov/files/17_phak_ch15.pdf
+  acs: UA.II.A.K3
+- id: wildlife-areas
+  type: fact
+  text: Manned aircraft are asked to stay at least {{c1::2,000 ft AGL}} above national parks and wildlife
+    refuges.
+  source: Study Guide pp. 9–11
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.II.A.K3
+- id: chart-scale
+  type: fact
+  text: A sectional chart's scale is {{c1::1:500,000}}.
+  source: CUG p. 10
+  source_url: https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/
+  acs: UA.V.B.K6a
+- id: chart-airport-color
+  type: fact
+  text: On a sectional, towered airports are shown in {{c1::blue}} and all others in {{c2::magenta}}.
+  source: CUG p. 15
+  source_url: https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/
+  acs: UA.V.B.K6a
+- id: chart-ct-star
+  type: fact
+  text: A star next to the CT frequency in an airport data block means the tower is {{c1::part-time}}.
+  source: CUG p. 15
+  source_url: https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/
+  acs: UA.V.B.K6a
+- id: chart-rwy-length
+  type: fact
+  text: The runway figure in an airport data block is the longest runway in {{c1::hundreds of feet}}.
+  source: CUG p. 15
+  source_url: https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/
+  acs: UA.V.B.K6a
+- id: chart-rwy-rounding
+  type: concept
+  prompt: How is an 8,070 ft runway charted? An 8,069 ft runway?
+  answer: 81 and 80. Lengths are rounded to the nearest 100 ft using 70 as the rounding point.
+  source: CUG p. 15
+  source_url: https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/
+  acs: UA.V.B.K6a
+- id: chart-elev
+  type: fact
+  text: Airport elevation is the {{c1::highest point}} on the usable landing area.
+  source: CUG p. 15
+  source_url: https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/
+  acs: UA.V.B.K6a
+- id: chart-rp
+  type: fact
+  text: '{{c1::RP}} followed by a runway number in a data block means a right traffic pattern for that
+    runway.'
+  source: CUG p. 16
+  source_url: https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/
+  acs: UA.V.B.K4
+- id: chart-starL
+  type: fact
+  text: '{{c1::*L}} in a data block means runway lighting has limitations; see the Chart Supplement.'
+  source: CUG p. 15
+  source_url: https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/
+  acs: UA.V.B.K8
+- id: chart-obst-agl
+  type: fact
+  text: On an obstruction label, the number in {{c1::parentheses}} is height AGL; the number above it
+    is elevation MSL.
+  source: CUG p. 11
+  source_url: https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/
+  acs: UA.II.B.K7
+- id: chart-obst-example
+  type: concept
+  prompt: An obstruction is labeled 1549 with (1203) below it. What do the numbers mean?
+  answer: The top is 1,549 ft MSL; the structure is 1,203 ft tall (AGL). So the ground there is about
+    346 ft MSL.
+  source: CUG p. 11
+  source_url: https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/
+  acs: UA.II.B.K7
+- id: chart-obst-threshold
+  type: fact
+  text: Sectionals typically show man-made obstacles taller than {{c1::200 ft AGL}}.
+  source: CUG p. 11
+  source_url: https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/
+  acs: UA.II.B.K7
+- id: chart-uc
+  type: fact
+  text: '{{c1::UC}} next to an obstacle means under construction or reported but not verified.'
+  source: CUG p. 11
+  source_url: https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/
+  acs: UA.II.B.K7
+- id: chart-wind-turbine
+  type: fact
+  text: Wind turbine farms are charted as hatched areas, and blade tips are {{c1::not lighted}}.
+  source: CUG p. 11
+  source_url: https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/
+  acs: UA.II.B.K8
+- id: chart-mef
+  type: fact
+  text: The Maximum Elevation Figure shows the highest {{c1::terrain or obstacle}} elevation in its quadrant,
+    rounded {{c2::up}} to the next 100 ft.
+  source: CUG p. 12
+  source_url: https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/
+  acs: UA.V.B.K6a
+- id: chart-mef-quadrant
+  type: fact
+  text: An MEF quadrant is bounded by ticked lines every {{c1::30 minutes}} of latitude and longitude.
+  source: CUG p. 12
+  source_url: https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/
+  acs: UA.V.B.K6a
+- id: chart-contours
+  type: fact
+  text: Basic contour lines on sectionals are spaced at {{c1::500 ft}} intervals.
+  source: CUG p. 10
+  source_url: https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/
+  acs: UA.V.B.K6a
+- id: chart-wx-camera
+  type: fact
+  text: Since March 2026, lower-48 sectionals also show {{c1::weather camera}} locations.
+  source: CUG p. 8
+  source_url: https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/
+  acs: UA.III.A.K1
+- id: chart-latlong
+  type: fact
+  text: The 48 contiguous states lie between {{c1::25° and 49° N}} latitude and 67° and 125° W longitude.
+  source: Study Guide pp. 68–69
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.V.B.K6a
+- id: chart-isogonic
+  type: fact
+  text: '{{c1::Isogonic lines}} show magnetic variation, the angle between true and magnetic north.'
+  source: Study Guide p. 69; CUG p. 32
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.V.B.K6a
+- id: chart-tower-dist
+  type: fact
+  text: Stay at least {{c1::2,000 ft}} horizontally from skeletal towers; guy wires can extend about {{c2::1,500
+    ft}}.
+  source: Study Guide pp. 69–70
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.II.B.K4g
+- id: chart-supplement
+  type: fact
+  text: The {{c1::Chart Supplement}} gives the most complete airport information and is revised every
+    56 days.
+  source: Study Guide p. 66
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.V.B.K6b
+- id: beacon-civil
+  type: fact
+  text: A civilian land airport's rotating beacon flashes {{c1::white and green}}.
+  source: AIM 2-1-9
+  source_url: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_1.html
+  acs: UA.II.B.K7
+- id: beacon-water
+  type: fact
+  text: A water airport's beacon flashes {{c1::white and yellow}}.
+  source: AIM 2-1-9
+  source_url: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_1.html
+  acs: UA.II.B.K7
+- id: beacon-heli
+  type: fact
+  text: A heliport's beacon flashes {{c1::green, yellow and white}}.
+  source: AIM 2-1-9
+  source_url: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_1.html
+  acs: UA.II.B.K7
+- id: beacon-mil
+  type: fact
+  text: A military airport's beacon flashes white and green with {{c1::two quick white flashes}} between
+    the greens.
+  source: AIM 2-1-9
+  source_url: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_1.html
+  acs: UA.II.B.K7
+- id: beacon-day
+  type: concept
+  prompt: What may a rotating beacon on during daylight mean in a surface area?
+  answer: Often that visibility is under 3 miles and/or the ceiling under 1,000 ft. Don't rely on it alone;
+    some beacons run on timers.
+  source: AIM 2-1-9
+  source_url: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_1.html
+  acs: UA.II.B.K7
+- id: wire-environment
+  type: concept
+  prompt: Why is the wire environment a major hazard at drone altitudes?
+  answer: Wires and guy wires are thin and hard to see, especially against terrain or in low light, and
+    they sit right at the altitudes drones fly.
+  source: SAFO 10015 (ACS ref.)
+  source_url: https://www.faa.gov/training_testing/testing/acs/uas_acs.pdf
+  acs: UA.II.B.K4g

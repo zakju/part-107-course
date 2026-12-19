@@ -53,11 +53,12 @@ python build/build_deck.py   # → dist/part107.apkg
 ## Status
 
 - [x] Methodology and structure
-- [x] Research summaries (all five ACS areas)
+- [x] Research summaries (now part of the lessons)
 - [x] Lessons with diagrams (all five ACS areas)
-- [ ] Cards, area by area
+- [x] First full card set: 330 notes / 348 cards across all five ACS areas, incl. 18 decode cards from real METARs/TAFs
+- [ ] Chart image cards (need current sectional files)
 - [ ] Practice-exam tracking
 - [ ] Test result
 - [ ] Six-month retention check
 
-*Study aid only, not legal advice. 14 CFR is authoritative. Research drafted with AI assistance; see [docs/ai-use.md](docs/ai-use.md).*
+*Study aid only, not legal advice. 14 CFR is authoritative. Lessons drafted with AI assistance; see [docs/ai-use.md](docs/ai-use.md).*

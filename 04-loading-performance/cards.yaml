@@ -1,11 +1,111 @@
 # Cards for ACS Area IV. Loading and Performance
-# Add notes under `notes:`; uncomment and adapt the example. Schema: build/README.md
-notes: []
-# notes:
-#  - id: load-factor-turn
-#    type: concept
-#    prompt: "Why does a steep turn raise stall speed?"
-#    answer: "Load factor rises with bank (2 G at 60°), and stall speed rises with the square root of load factor."
-#    source: "Remote Pilot Study Guide p. 31"
-#    source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
-#    acs: UA.IV.A.K1
+# Schema: build/README.md. Each note cites its source and ACS code.
+notes:
+- id: lp-cg-forward
+  type: fact
+  text: If the CG is forward of the center of pressure, the aircraft tends to pitch {{c1::nose down}}.
+  source: Study Guide p. 29
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.IV.A.K1b
+- id: lp-cp-forward
+  type: fact
+  text: If the center of pressure is forward of the CG, the aircraft tends to pitch {{c1::nose up}}.
+  source: Study Guide p. 29
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.IV.A.K1b
+- id: lp-payload-cg
+  type: concept
+  prompt: You mount a heavy camera off-center on a quadcopter. What happens and why does it matter?
+  answer: 'The CG shifts, so some motors work harder to hold level: less control margin, shorter flight
+    time, and possible instability. Payloads must be secure and not affect controllability (§107.49(e)).'
+  source: Study Guide p. 29; 14 CFR 107.49(e)
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.IV.A.K1b
+- id: lp-overweight
+  type: concept
+  prompt: List the effects of operating overweight.
+  answer: 'Higher takeoff speed, longer takeoff run, reduced climb rate, shorter range and endurance,
+    longer landing roll. For a multirotor: weaker climb, shorter flight time, more motor and battery strain.'
+  source: Study Guide p. 33
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.IV.A.K1a
+- id: lp-load-factor-def
+  type: fact
+  text: Load factor is the total load on the structure divided by the aircraft's {{c1::weight}}, expressed
+    in G.
+  source: Study Guide p. 30
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.IV.A.K1a
+- id: lp-60deg
+  type: fact
+  text: In a level, coordinated 60° bank the load factor is {{c1::2 G}}.
+  source: Study Guide p. 31
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.IV.A.K1a
+- id: lp-72deg
+  type: fact
+  text: A bank of about {{c1::72°}} produces a load factor of 3 G.
+  source: Study Guide p. 32
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.IV.A.K1a
+- id: lp-80deg
+  type: fact
+  text: In an 80° bank the load factor is {{c1::5.76 G}}.
+  source: Study Guide p. 31
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.IV.A.K1a
+- id: lp-stall-sqrt
+  type: fact
+  text: Stall speed increases with the {{c1::square root}} of the load factor.
+  source: Study Guide p. 31
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.IV.A.K1a
+- id: lp-stall-example
+  type: concept
+  prompt: An aircraft stalls at 50 kt in level flight. What's its stall speed at 4 G?
+  answer: '100 kt: 50 × √4 = 50 × 2.'
+  source: Study Guide p. 31
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.IV.A.K1a
+- id: lp-load-calc
+  type: concept
+  prompt: A 33 lb aircraft is in a level 60° banked turn. What total load must its structure support?
+  answer: 66 lb (33 lb × 2 G). Read the load factor from the supplement's load factor chart.
+  source: Study Guide p. 31; Testing Supplement load factor chart
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.IV.A.K1a
+- id: lp-why-turn-load
+  type: concept
+  prompt: Why does a level turn increase load factor?
+  answer: Lift must both hold the aircraft up and pull it around the turn, so total lift (and the load
+    on the structure) is greater than the weight.
+  source: Study Guide pp. 30–31
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.IV.A.K1a
+- id: lp-density-temp
+  type: fact
+  text: At constant pressure, air density {{c1::decreases}} as temperature rises.
+  source: Study Guide p. 43
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.IV.A.K2
+- id: lp-humidity
+  type: fact
+  text: Humidity is usually a {{c1::contributing}} factor to performance loss, not the main one.
+  source: Study Guide p. 43
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.IV.A.K2
+- id: lp-no-data
+  type: concept
+  prompt: Your drone's manufacturer publishes no performance data. Where should you get it?
+  answer: From data published by other users of the same model. Manufacturer data isn't standardized.
+  source: Study Guide p. 43
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.IV.A.K2
+- id: lp-power-check
+  type: concept
+  prompt: How do you meet the preflight requirement for enough power?
+  answer: Confirm there's enough battery to finish the flight and land normally, using the manufacturer's
+    power tables or the aircraft's low-battery alert.
+  source: 14 CFR 107.49(d); AC 107-2A 5.11.1
+  source_url: https://www.ecfr.gov/current/title-14/section-107.49
+  acs: UA.IV.A.K2

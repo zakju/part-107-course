@@ -1,13 +1,487 @@
 # Cards for ACS Area III. Weather
-# Add notes under `notes:`; uncomment and adapt the example. Schema: build/README.md
-notes: []
-# notes:
-#  - id: metar-ceiling-001
-#    type: decode
-#    raw: "METAR KXXX 161753Z 14021G26KT 3/4SM +TSRA BR BKN008 OVC012CB 18/17 A2970"
-#    question: "What is the ceiling?"
-#    answer: "800 ft AGL (lowest broken layer)."
-#    origin: "aviationweather.gov, <station>, <date>"
-#    source: "Remote Pilot Study Guide p. 28"
-#    source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
-#    acs: UA.III.A.K2
+# Schema: build/README.md. Each note cites its source and ACS code.
+notes:
+- id: wx-metar-speci
+  type: fact
+  text: '{{c1::SPECI}} is a special weather report issued when conditions change significantly between
+    routine METARs.'
+  source: Study Guide p. 16
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.A.K2
+- id: wx-taf-radius
+  type: fact
+  text: A TAF covers about a {{c1::5 statute mile}} radius around the airport.
+  source: Study Guide p. 18
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.A.K3
+- id: wx-taf-valid
+  type: fact
+  text: TAFs are valid for {{c1::24 or 30 hours}} and issued four times a day at 00, 06, 12 and 18Z.
+  source: Study Guide p. 18
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.A.K3
+- id: wx-asos-12000
+  type: fact
+  text: Automated stations (ASOS/AWOS) don't report clouds above {{c1::12,000 ft}}.
+  source: PHAK p. 13-7; Study Guide p. 17
+  source_url: https://www.faa.gov/sites/faa.gov/files/15_phak_ch13.pdf
+  acs: UA.III.A.K5
+- id: wx-briefing
+  type: fact
+  text: A Flight Service preflight weather briefing is available 24 hours at {{c1::1-800-WX-BRIEF}}.
+  source: PHAK p. 13-4
+  source_url: https://www.faa.gov/sites/faa.gov/files/15_phak_ch13.pdf
+  acs: UA.III.A.K1
+- id: wx-zulu
+  type: fact
+  text: METAR and TAF times are in {{c1::UTC (Zulu)}}.
+  source: Study Guide p. 16
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.A.K2
+- id: wx-wind-true
+  type: fact
+  text: METAR wind direction is given in degrees {{c1::true}}, speed in {{c2::knots}}.
+  source: Study Guide p. 16
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.A.K2
+- id: wx-vis-sm
+  type: fact
+  text: METAR visibility is given in {{c1::statute miles}}.
+  source: Study Guide p. 16
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.A.K2
+- id: wx-sky-hundreds
+  type: fact
+  text: METAR cloud heights are in {{c1::hundreds of feet AGL}}.
+  source: Study Guide p. 17
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.A.K2
+- id: wx-temp-c
+  type: fact
+  text: METAR temperature and dew point are in {{c1::degrees Celsius}}; M means minus.
+  source: Study Guide p. 17
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.A.K2
+- id: wx-altimeter
+  type: fact
+  text: In a METAR, A3002 means an altimeter setting of {{c1::30.02 inches of mercury}}.
+  source: Study Guide p. 17
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.A.K2
+- id: wx-few
+  type: fact
+  text: FEW means {{c1::1/8 to 2/8}} sky coverage.
+  source: PHAK p. 13-7
+  source_url: https://www.faa.gov/sites/faa.gov/files/15_phak_ch13.pdf
+  acs: UA.III.A.K2
+- id: wx-sct
+  type: fact
+  text: SCT means {{c1::3/8 to 4/8}} sky coverage.
+  source: PHAK p. 13-7
+  source_url: https://www.faa.gov/sites/faa.gov/files/15_phak_ch13.pdf
+  acs: UA.III.A.K2
+- id: wx-bkn
+  type: fact
+  text: BKN means {{c1::5/8 to 7/8}} sky coverage.
+  source: PHAK p. 13-7
+  source_url: https://www.faa.gov/sites/faa.gov/files/15_phak_ch13.pdf
+  acs: UA.III.A.K2
+- id: wx-ovc
+  type: fact
+  text: OVC means {{c1::8/8}} sky coverage.
+  source: PHAK p. 13-7
+  source_url: https://www.faa.gov/sites/faa.gov/files/15_phak_ch13.pdf
+  acs: UA.III.A.K2
+- id: wx-ceiling
+  type: fact
+  text: The ceiling is the lowest {{c1::broken or overcast}} layer, or vertical visibility into an obscuration.
+  source: Study Guide p. 28
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.B.K1j
+- id: wx-vv
+  type: fact
+  text: '{{c1::VV}} in a METAR is vertical visibility into an obscuration, an indefinite ceiling.'
+  source: PHAK p. 13-7
+  source_url: https://www.faa.gov/sites/faa.gov/files/15_phak_ch13.pdf
+  acs: UA.III.A.K2
+- id: wx-vc
+  type: fact
+  text: '{{c1::VC}} means in the vicinity, 5 to 10 miles from the airport.'
+  source: PHAK p. 13-6
+  source_url: https://www.faa.gov/sites/faa.gov/files/15_phak_ch13.pdf
+  acs: UA.III.A.K2
+- id: wx-intensity
+  type: fact
+  text: In METAR weather, {{c1::-}} means light, no sign means moderate, and {{c2::+}} means heavy.
+  source: PHAK p. 13-6
+  source_url: https://www.faa.gov/sites/faa.gov/files/15_phak_ch13.pdf
+  acs: UA.III.A.K2
+- id: wx-br
+  type: fact
+  text: '{{c1::BR}} is mist; FG is fog; HZ is haze.'
+  source: PHAK p. 13-7
+  source_url: https://www.faa.gov/sites/faa.gov/files/15_phak_ch13.pdf
+  acs: UA.III.A.K2
+- id: wx-auto
+  type: fact
+  text: '{{c1::AUTO}} in a METAR means a fully automated report; COR means a corrected report.'
+  source: Study Guide p. 16
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.A.K2
+- id: wx-rmk
+  type: fact
+  text: Remarks begin with {{c1::RMK}}; PRESRR and PRESFR mean pressure rising or falling rapidly.
+  source: Study Guide pp. 17–18
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.A.K2
+- id: dec-dtw-ceiling
+  type: decode
+  raw: METAR KDTW 180253Z 22008KT 2 1/2SM -SN BR OVC006 01/00 A2997
+  question: What is the ceiling, and can a drone legally fly at 200 ft AGL here?
+  answer: Ceiling 600 ft AGL (OVC006). Visibility is 2 1/2 SM, below the 3 SM minimum, so no, regardless
+    of altitude.
+  origin: aviationweather.gov, KDTW, 18 Dec 2026 (real report; remarks trimmed)
+  source: 14 CFR 107.51; Study Guide pp. 15–18; PHAK pp. 13-6 to 13-7
+  source_url: https://www.ecfr.gov/current/title-14/section-107.51
+  acs: UA.III.A.K2
+- id: dec-dtw-wx
+  type: decode
+  raw: METAR KDTW 180253Z 22008KT 2 1/2SM -SN BR OVC006 01/00 A2997
+  question: Decode the weather and temperature groups.
+  answer: '-SN BR: light snow and mist. 01/00: temperature 1 °C, dew point 0 °C (a 1 °C spread, so saturated
+    air).'
+  origin: aviationweather.gov, KDTW, 18 Dec 2026 (real report; remarks trimmed)
+  source: Study Guide pp. 15–18; PHAK pp. 13-6 to 13-7
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.A.K2
+- id: dec-geg-type
+  type: decode
+  raw: SPECI KGEG 171630Z 15005KT 1SM R21/P6000FT BR OVC003 M01/M01 A3025
+  question: What kind of report is this, and what is R21/P6000FT?
+  answer: 'A SPECI (special report for changing conditions). R21/P6000FT is runway visual range for runway
+    21: more than 6,000 ft.'
+  origin: aviationweather.gov, KGEG, 17 Dec 2026 (real report; remarks trimmed)
+  source: Study Guide pp. 15–18; PHAK pp. 13-6 to 13-7
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.A.K2
+- id: dec-geg-fog
+  type: decode
+  raw: SPECI KGEG 171630Z 15005KT 1SM R21/P6000FT BR OVC003 M01/M01 A3025
+  question: Why is this report a fog/low-cloud situation, and what's the ceiling?
+  answer: Temperature and dew point are both -1 °C (no spread), so the air is saturated. Ceiling 300 ft
+    overcast, visibility 1 SM in mist.
+  origin: aviationweather.gov, KGEG, 17 Dec 2026 (real report; remarks trimmed)
+  source: Study Guide p. 25
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.B.K1i
+- id: dec-den-wind
+  type: decode
+  raw: METAR KDEN 180053Z 33021G31KT 10SM FEW090 FEW140 03/M14 A3010 RMK AO2 PK WND 30039/0028 PRESRR
+  question: Decode the wind, and the PK WND remark.
+  answer: Wind from 330° true at 21 kt gusting to 31 kt. Peak wind 39 kt from 300° at 0028Z.
+  origin: aviationweather.gov, KDEN, 18 Dec 2026 (real report; remarks trimmed)
+  source: Study Guide pp. 15–18; PHAK pp. 13-6 to 13-7
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.A.K2
+- id: dec-den-ceiling
+  type: decode
+  raw: METAR KDEN 180053Z 33021G31KT 10SM FEW090 FEW140 03/M14 A3010 RMK AO2 PK WND 30039/0028 PRESRR
+  question: Is there a ceiling? What does PRESRR mean?
+  answer: 'No ceiling: only FEW layers (FEW and SCT are never ceilings). PRESRR = pressure rising rapidly.'
+  origin: aviationweather.gov, KDEN, 18 Dec 2026 (real report; remarks trimmed)
+  source: Study Guide pp. 15–18; PHAK pp. 13-6 to 13-7
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.A.K2
+- id: dec-mia-ceiling
+  type: decode
+  raw: METAR KMIA 180253Z 04010KT 10SM -RA FEW008 BKN012 OVC027 22/21 A3003
+  question: What is the ceiling, and what's the highest legal altitude for a drone under it?
+  answer: 'Ceiling 1,200 ft broken (FEW008 isn''t a ceiling). But cloud clearance applies to every cloud:
+    with clouds at 800 ft overhead, stay at or below 300 ft AGL.'
+  origin: aviationweather.gov, KMIA, 18 Dec 2026 (real report; remarks trimmed)
+  extra: Cloud clearance applies to any cloud, not just the ceiling.
+  source: 14 CFR 107.51; Study Guide pp. 15–18; PHAK pp. 13-6 to 13-7
+  source_url: https://www.ecfr.gov/current/title-14/section-107.51
+  acs: UA.III.A.K2
+- id: dec-tpa-vrb
+  type: decode
+  raw: METAR KTPA 172153Z VRB03KT 10SM BKN047 17/11 A3015
+  question: What does VRB03KT mean?
+  answer: Wind variable in direction at 3 knots.
+  origin: aviationweather.gov, KTPA, 17 Dec 2026 (real report; remarks trimmed)
+  source: Study Guide pp. 15–18; PHAK pp. 13-6 to 13-7
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.A.K2
+- id: dec-pajn
+  type: decode
+  raw: METAR PAJN 171753Z COR 12022G30KT 10SM -RA FEW017 BKN032 OVC065 06/03 A2889
+  question: Where is this station, and what does COR mean?
+  answer: PA = Alaska (Juneau). COR = corrected report.
+  origin: aviationweather.gov, PAJN, 17 Dec 2026 (real report; remarks trimmed)
+  source: Study Guide p. 16
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.A.K2
+- id: dec-btv-temp
+  type: decode
+  raw: METAR KBTV 180254Z 13005KT 10SM SCT043 M06/M07 A3010
+  question: Decode the temperature group.
+  answer: Temperature -6 °C, dew point -7 °C (M = minus).
+  origin: aviationweather.gov, KBTV, 18 Dec 2026 (real report; remarks trimmed)
+  source: Study Guide p. 17
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.A.K2
+- id: dec-las-calm
+  type: decode
+  raw: METAR KLAS 180056Z 00000KT 10SM FEW250 13/M07 A3018
+  question: What do 00000KT and FEW250 mean?
+  answer: Calm wind. Few clouds at 25,000 ft.
+  origin: aviationweather.gov, KLAS, 18 Dec 2026 (real report; remarks trimmed)
+  source: Study Guide pp. 15–18; PHAK pp. 13-6 to 13-7
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.A.K2
+- id: dec-sea-alt
+  type: decode
+  raw: METAR KSEA 180253Z 16015KT 8SM -RA OVC038 08/06 A3011
+  question: What's the ceiling and altimeter setting?
+  answer: Ceiling 3,800 ft overcast. Altimeter 30.11 inHg.
+  origin: aviationweather.gov, KSEA, 18 Dec 2026 (real report; remarks trimmed)
+  source: Study Guide pp. 15–18; PHAK pp. 13-6 to 13-7
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.A.K2
+- id: dec-geg-legal
+  type: decode
+  raw: METAR KGEG 171553Z 16006KT 1/2SM R21/P6000FT BR OVC002 M01/M01 A3024
+  question: Can you fly a Part 107 mission here? Why or why not?
+  answer: No. Visibility 1/2 SM is below the 3 SM minimum, and a 200 ft overcast leaves no room for 500
+    ft cloud clearance.
+  origin: aviationweather.gov, KGEG, 17 Dec 2026 (real report; remarks trimmed)
+  source: 14 CFR 107.51
+  source_url: https://www.ecfr.gov/current/title-14/section-107.51
+  acs: UA.III.A.K2
+- id: dec-dtw-vis3
+  type: decode
+  raw: METAR KDTW 172353Z 23008KT 3SM -SN BR BKN008 OVC024 01/M01 A2998
+  question: Visibility, ceiling, and the max altitude allowed by cloud clearance?
+  answer: 3 SM (meets the minimum exactly). Ceiling 800 ft broken. Max 300 ft AGL (500 ft below the cloud
+    base).
+  origin: aviationweather.gov, KDTW, 17 Dec 2026 (real report; remarks trimmed)
+  source: 14 CFR 107.51
+  source_url: https://www.ecfr.gov/current/title-14/section-107.51
+  acs: UA.III.A.K2
+- id: dec-bil
+  type: decode
+  raw: METAR KBIL 171953Z 33019G29KT 10SM BKN055 OVC080 05/M06 A3008 RMK AO2 PK WND 32029/1951 VIRGA SHSN
+    DSNT ALQDS
+  question: Decode the wind and the remarks VIRGA and SHSN DSNT ALQDS.
+  answer: Wind 330° at 19 gusting 29 kt. Virga (precipitation not reaching the ground); snow showers distant
+    in all quadrants.
+  origin: aviationweather.gov, KBIL, 17 Dec 2026 (real report; remarks trimmed)
+  source: Study Guide pp. 15–18; PHAK pp. 13-6 to 13-7
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.A.K2
+- id: taf-fm
+  type: fact
+  text: '{{c1::FM}} in a TAF marks a rapid, significant change, usually within an hour, starting at the
+    stated time.'
+  source: Study Guide pp. 18–19; PHAK p. 13-9
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.A.K3
+- id: taf-tempo
+  type: fact
+  text: '{{c1::TEMPO}} in a TAF means temporary fluctuations expected to last less than 1 hour.'
+  source: Study Guide pp. 18–19; PHAK p. 13-9
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.A.K3
+- id: taf-prob30
+  type: fact
+  text: '{{c1::PROB30}} means a 30% chance of thunderstorms or precipitation; it isn''t used in the first
+    6 hours.'
+  source: Study Guide pp. 18–19; PHAK p. 13-9
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.A.K3
+- id: taf-p6sm
+  type: fact
+  text: '{{c1::P6SM}} in a TAF means visibility greater than 6 statute miles.'
+  source: Study Guide pp. 18–19; PHAK p. 13-9
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.A.K3
+- id: taf-cb-only
+  type: fact
+  text: The only cloud type forecast in a TAF is {{c1::CB}} (cumulonimbus).
+  source: Study Guide pp. 18–19; PHAK p. 13-9
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.A.K3
+- id: dec-taf-valid
+  type: decode
+  raw: "TAF KDTW 130311Z 1303/1406 18014G22KT P6SM -SHRA BKN060 OVC100\n  FM130600 21016G25KT P6SM -SHRA\
+    \ BKN035 BKN050\n  FM131000 22015G23KT P6SM SCT010 OVC020\n  FM131400 26010KT P6SM BKN028 BKN250\n\
+    \  FM131800 25009KT P6SM SCT040 BKN250"
+  question: When was this TAF issued, and what's its valid period?
+  answer: Issued the 13th at 0311Z. Valid from the 13th at 03Z to the 14th at 06Z.
+  origin: aviationweather.gov, KDTW, 13 Dec 2026 (real report; remarks trimmed)
+  source: Study Guide pp. 18–19; PHAK p. 13-9
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.A.K3
+- id: dec-taf-ceiling
+  type: decode
+  raw: "TAF KDTW 130311Z 1303/1406 18014G22KT P6SM -SHRA BKN060 OVC100\n  FM130600 21016G25KT P6SM -SHRA\
+    \ BKN035 BKN050\n  FM131000 22015G23KT P6SM SCT010 OVC020\n  FM131400 26010KT P6SM BKN028 BKN250\n\
+    \  FM131800 25009KT P6SM SCT040 BKN250"
+  question: What's the forecast ceiling from 10Z to 14Z on the 13th?
+  answer: 2,000 ft overcast (OVC020); the SCT010 layer at 1,000 ft isn't a ceiling.
+  origin: aviationweather.gov, KDTW, 13 Dec 2026 (real report; remarks trimmed)
+  source: Study Guide pp. 18–19; PHAK p. 13-9
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.A.K3
+- id: dec-taf-first
+  type: decode
+  raw: "TAF KDTW 130311Z 1303/1406 18014G22KT P6SM -SHRA BKN060 OVC100\n  FM130600 21016G25KT P6SM -SHRA\
+    \ BKN035 BKN050\n  FM131000 22015G23KT P6SM SCT010 OVC020\n  FM131400 26010KT P6SM BKN028 BKN250\n\
+    \  FM131800 25009KT P6SM SCT040 BKN250"
+  question: Decode the first forecast group's wind and weather.
+  answer: Wind 180° at 14 kt gusting 22 kt, visibility over 6 SM, light rain showers, broken 6,000 ft,
+    overcast 10,000 ft.
+  origin: aviationweather.gov, KDTW, 13 Dec 2026 (real report; remarks trimmed)
+  source: Study Guide pp. 18–19; PHAK p. 13-9
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.A.K3
+- id: da-def
+  type: fact
+  text: High density altitude means {{c1::thinner air}} and worse aircraft performance.
+  source: Study Guide pp. 21–22
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.B.K1a
+- id: da-factors
+  type: concept
+  prompt: What four conditions raise density altitude?
+  answer: High elevation, low pressure, high temperature and high humidity.
+  source: Study Guide p. 21
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.B.K1a
+- id: da-humid
+  type: concept
+  prompt: Is humid air more or less dense than dry air, and what does that do to performance?
+  answer: Less dense (water vapor is lighter than dry air), so density altitude rises and performance
+    drops.
+  source: Study Guide pp. 21–22, 43
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.B.K1a
+- id: da-drone-effect
+  type: concept
+  prompt: How does high density altitude affect a multirotor?
+  answer: 'Propellers produce less thrust per RPM, so motors work harder: slower climb, less payload,
+    shorter battery life.'
+  source: Study Guide p. 43
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.B.K1a
+- id: wind-obstruct
+  type: fact
+  text: Buildings, trees and terrain cause {{c1::gusty, rapidly changing}} winds near the ground.
+  source: Study Guide p. 23
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.B.K1b
+- id: windshear-def
+  type: fact
+  text: Wind shear is a sudden change in wind {{c1::speed or direction}} over a short distance; it's most
+    dangerous near the ground.
+  source: Study Guide p. 23
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.B.K1b
+- id: microburst
+  type: fact
+  text: A microburst is about {{c1::1–2 miles}} across and usually lasts {{c2::5–15 minutes}}.
+  source: Study Guide p. 24
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.B.K1b
+- id: mtn-wind
+  type: fact
+  text: Winds above {{c1::25 kt}} at mountaintop level suggest turbulence.
+  source: Study Guide p. 26
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.B.K1b
+- id: stable-vs-unstable
+  type: concept
+  prompt: Give the cloud type, precipitation and turbulence for stable vs unstable air.
+  answer: 'Stable: stratiform clouds and fog, continuous precipitation, smooth air. Unstable: cumuliform
+    clouds, showery precipitation, turbulence.'
+  source: Study Guide p. 26
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.B.K1c
+- id: inversion
+  type: fact
+  text: In a temperature {{c1::inversion}}, temperature rises with altitude, trapping haze and moisture
+    near the ground.
+  source: Study Guide p. 24
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.B.K1c
+- id: inversion-night
+  type: fact
+  text: Surface inversions commonly form on {{c1::clear, cool nights}}.
+  source: Study Guide p. 24
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.B.K1c
+- id: front
+  type: fact
+  text: A {{c1::front}} is the boundary between two air masses, with quick changes in temperature, humidity
+    and wind.
+  source: Study Guide p. 26
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.B.K1d
+- id: dewpoint
+  type: fact
+  text: Dew point is the temperature at which air becomes {{c1::saturated}}.
+  source: Study Guide p. 25
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.B.K1i
+- id: spread-fog
+  type: concept
+  prompt: Temperature 4 °C, dew point 3 °C, and cooling at dusk. What should you expect?
+  answer: 'Fog or low clouds: the spread is small and closing as the air cools toward saturation.'
+  source: Study Guide p. 25
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.B.K1i
+- id: saturate-ways
+  type: concept
+  prompt: What are the four ways air becomes saturated?
+  answer: Warm air moving over a cold surface, mixing of cold and warm air, nighttime cooling, and lifting.
+  source: Study Guide p. 25
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.B.K1i
+- id: frost
+  type: fact
+  text: Frost on an aircraft disrupts airflow, reducing {{c1::lift}} and increasing drag; remove it before
+    flight.
+  source: Study Guide p. 25
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.B.K1g
+- id: ts-ingredients
+  type: concept
+  prompt: What three ingredients does a thunderstorm need?
+  answer: Sufficient moisture, unstable air, and a lifting action (heating, fronts or terrain).
+  source: PHAK ch. 12 (Weather Theory)
+  source_url: https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak
+  acs: UA.III.B.K1e
+- id: ts-cumulus
+  type: fact
+  text: The {{c1::cumulus}} stage of a thunderstorm is dominated by updrafts.
+  source: Study Guide pp. 26–27
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.B.K1e
+- id: ts-mature
+  type: fact
+  text: The {{c1::mature}} stage has both updrafts and downdrafts, precipitation begins, and hazards peak.
+  source: Study Guide p. 27
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.B.K1e
+- id: ts-dissipating
+  type: fact
+  text: The {{c1::dissipating}} stage is dominated by downdrafts.
+  source: Study Guide p. 27
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.B.K1e
+- id: icing
+  type: fact
+  text: Structural icing needs {{c1::visible moisture}} and an aircraft surface at {{c2::0 °C or colder}}.
+  source: Study Guide p. 26
+  source_url: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
+  acs: UA.III.B.K1g

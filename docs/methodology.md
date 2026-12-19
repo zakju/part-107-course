@@ -23,7 +23,7 @@
 1. **Study:** read the lesson in `lessons/0X-*.md` and the linked primary sources for detail.
 2. **Card:** write notes in `0X-<area>/cards.yaml`, tagged with ACS code and source.
 3. **Build:** `python build/build_deck.py` → import the `.apkg` into Anki.
-4. **Review** daily. Unsuspend each area as it's studied.
+4. **Review** daily. Each ACS area is its own subdeck (`Part 107 Remote Pilot::01 Regulations` …); study the subdeck for the area you've covered.
 5. **Diagnose** weekly with a timed practice exam (outside Anki). Log misses in `06-practice-log/`, tag each by ACS code, and turn each miss into 1–2 new cards tagged `from-miss`.
 
 ## Ready criteria and measures

@@ -7,7 +7,9 @@ pip install -r build/requirements.txt
 python build/build_deck.py
 ```
 
-Import the `.apkg` into Anki. Re-importing updates existing notes (matched by `id`) instead of duplicating them.
+Import the `.apkg` into Anki. It creates a parent deck **Part 107 Remote Pilot** with one subdeck per ACS area (`01 Regulations` … `05 Operations`).
+
+Re-importing updates existing notes (matched by `id`) instead of duplicating them, and keeps review history. It does **not** move existing cards between decks; use Browse → Change Deck for that.
 
 ## Note schema
 

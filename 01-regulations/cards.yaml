@@ -1,11 +1,682 @@
 # Cards for ACS Area I. Regulations
-# Add notes under `notes:`; uncomment and adapt the example. Schema: build/README.md
-notes: []
-# notes:
-#  - id: reg-altitude-max
-#    type: fact
-#    text: "Part 107 max altitude is {{c1::400 ft AGL}}, unless within {{c2::400 ft}} of a structure."
-#    extra: "Then no higher than 400 ft above the structure's top."
-#    source: "14 CFR 107.51(b)"
-#    source_url: https://www.ecfr.gov/current/title-14/section-107.51
-#    acs: UA.I.B.K21b
+# Schema: build/README.md. Each note cites its source and ACS code.
+notes:
+- id: reg-sua-weight
+  type: fact
+  text: A small unmanned aircraft weighs {{c1::less than 55 lb}} at takeoff, including everything on board
+    or attached.
+  source: 14 CFR 107.3
+  source_url: https://www.ecfr.gov/current/title-14/section-107.3
+  acs: UA.I.A.K2
+- id: reg-suas-def
+  type: fact
+  text: A small UAS is the aircraft plus its {{c1::control station, communication links and other elements}}
+    needed to fly it safely.
+  source: 14 CFR 107.3
+  source_url: https://www.ecfr.gov/current/title-14/section-107.3
+  acs: UA.I.A.K2
+- id: reg-vo-def
+  type: fact
+  text: A visual observer is designated by the {{c1::remote PIC}} to help see and avoid other traffic
+    and hazards.
+  source: 14 CFR 107.3
+  source_url: https://www.ecfr.gov/current/title-14/section-107.3
+  acs: UA.I.A.K2
+- id: reg-corrective-lenses
+  type: fact
+  text: Under Part 107, "corrective lenses" means only {{c1::glasses or contact lenses}}.
+  extra: Binoculars and FPV goggles don't count toward visual line of sight.
+  source: 14 CFR 107.3
+  source_url: https://www.ecfr.gov/current/title-14/section-107.3
+  acs: UA.I.A.K2
+- id: reg-applicability-exclusions
+  type: fact
+  text: Part 107 does not apply to {{c1::air carrier}} operations, recreational flying under 49 U.S.C.
+    44809, or Part 91 operations with an airworthiness-certificated UAS.
+  source: 14 CFR 107.1
+  source_url: https://www.ecfr.gov/current/title-14/section-107.1
+  acs: UA.I.A.K1
+- id: reg-carry-cert
+  type: fact
+  text: When flying under Part 107 you must have your {{c1::remote pilot certificate}} and {{c2::identification}}
+    in your physical possession.
+  source: 14 CFR 107.7(a)
+  source_url: https://www.ecfr.gov/current/title-14/section-107.7
+  acs: UA.I.A.K5
+- id: reg-present-cert
+  type: fact
+  text: You must present your certificate on request to the FAA, NTSB, TSA, or {{c1::any federal, state
+    or local law enforcement officer}}.
+  source: 14 CFR 107.7(a)(2)
+  source_url: https://www.ecfr.gov/current/title-14/section-107.7
+  acs: UA.I.A.K5
+- id: reg-accident-days
+  type: fact
+  text: A reportable accident must be reported to the FAA within {{c1::10 calendar days}}.
+  source: 14 CFR 107.9
+  source_url: https://www.ecfr.gov/current/title-14/section-107.9
+  acs: UA.I.A.K4
+- id: reg-accident-injury
+  type: fact
+  text: An accident is reportable if it causes {{c1::serious injury}} or {{c2::any loss of consciousness}}.
+  extra: AC 107-2A defines serious injury as AIS Level 3 or higher.
+  source: 14 CFR 107.9(a)
+  source_url: https://www.ecfr.gov/current/title-14/section-107.9
+  acs: UA.I.A.K4
+- id: reg-accident-property
+  type: fact
+  text: Damage to property other than the drone is reportable unless repair cost or fair market value
+    is {{c1::$500 or less}}.
+  source: 14 CFR 107.9(b)
+  source_url: https://www.ecfr.gov/current/title-14/section-107.9
+  acs: UA.I.A.K4
+- id: reg-accident-drone-only
+  type: concept
+  prompt: Your drone crashes and is destroyed. Nothing else is damaged and no one is hurt. Must you report
+    it to the FAA?
+  answer: No. Damage to the small UA itself is never reportable; only serious injury, loss of consciousness,
+    or other property damage over $500.
+  source: 14 CFR 107.9
+  source_url: https://www.ecfr.gov/current/title-14/section-107.9
+  acs: UA.I.A.K4
+- id: reg-inspection-who
+  type: concept
+  prompt: Who can require you to let them inspect or test your small UAS and records?
+  answer: The FAA (Administrator). You must allow it on request, along with making required records available.
+  source: 14 CFR 107.7(b)
+  source_url: https://www.ecfr.gov/current/title-14/section-107.7
+  acs: UA.I.A.K5
+- id: reg-registration
+  type: fact
+  text: A small UA must be registered under Part {{c1::47 or 48}} before flying under Part 107.
+  extra: Part 48 is the online registration at FAADroneZone.
+  source: 14 CFR 107.13; AC 107-2A 5.4
+  source_url: https://www.ecfr.gov/current/title-14/section-107.13
+  acs: UA.I.B.K1
+- id: reg-safe-condition
+  type: fact
+  text: The remote PIC must check that the small UAS is in a condition for safe operation {{c1::before
+    each flight}}.
+  source: 14 CFR 107.15
+  source_url: https://www.ecfr.gov/current/title-14/section-107.15
+  acs: UA.I.B.K2
+- id: reg-unsafe-midflight
+  type: concept
+  prompt: During flight you realize a motor is failing. What does Part 107 require?
+  answer: 'Stop the flight: no one may continue flying once they know, or have reason to know, the system
+    is no longer safe.'
+  source: 14 CFR 107.15(b)
+  source_url: https://www.ecfr.gov/current/title-14/section-107.15
+  acs: UA.I.B.K2
+- id: reg-medical
+  type: fact
+  text: No one may act as remote PIC, manipulator or VO if they know of a {{c1::physical or mental condition}}
+    that would interfere with safe operation.
+  extra: There is no FAA medical certificate requirement for Part 107.
+  source: 14 CFR 107.17
+  source_url: https://www.ecfr.gov/current/title-14/section-107.17
+  acs: UA.I.B.K3
+- id: reg-rpic-authority
+  type: fact
+  text: The remote PIC is {{c1::directly responsible for and the final authority}} over the operation.
+  source: 14 CFR 107.19
+  source_url: https://www.ecfr.gov/current/title-14/section-107.19
+  acs: UA.I.B.K4
+- id: reg-rpic-designated
+  type: fact
+  text: A remote PIC must be designated {{c1::before or during}} the flight.
+  source: 14 CFR 107.19(a)
+  source_url: https://www.ecfr.gov/current/title-14/section-107.19
+  acs: UA.I.B.K4
+- id: reg-supervised-flying
+  type: fact
+  text: A person without a certificate may fly only under the direct supervision of a remote PIC who can
+    {{c1::immediately take direct control}}.
+  source: 14 CFR 107.12
+  source_url: https://www.ecfr.gov/current/title-14/section-107.12
+  acs: UA.I.B.K4a
+- id: reg-emergency-deviation
+  type: fact
+  text: In an in-flight emergency the remote PIC may deviate from Part 107 {{c1::to the extent necessary}}
+    to meet it.
+  source: 14 CFR 107.21
+  source_url: https://www.ecfr.gov/current/title-14/section-107.21
+  acs: UA.I.B.K5
+- id: reg-emergency-report
+  type: fact
+  text: After deviating from Part 107 in an emergency, a written report is required {{c1::only if the
+    FAA requests it}}.
+  source: 14 CFR 107.21(b)
+  source_url: https://www.ecfr.gov/current/title-14/section-107.21
+  acs: UA.I.B.K5
+- id: reg-careless
+  type: fact
+  text: No one may operate a small UAS in a {{c1::careless or reckless}} manner that endangers life or
+    property.
+  source: 14 CFR 107.23(a)
+  source_url: https://www.ecfr.gov/current/title-14/section-107.23
+  acs: UA.I.B.K6a
+- id: reg-drop-objects
+  type: fact
+  text: Dropping an object from a small UA is allowed only if it doesn't create an {{c1::undue hazard}}
+    to people or property.
+  source: 14 CFR 107.23(b)
+  source_url: https://www.ecfr.gov/current/title-14/section-107.23
+  acs: UA.I.B.K6b
+- id: reg-moving-aircraft
+  type: fact
+  text: Operating a small UAS from a moving {{c1::aircraft}} is never allowed without a waiver.
+  source: 14 CFR 107.25(a)
+  source_url: https://www.ecfr.gov/current/title-14/section-107.25
+  acs: UA.I.B.K7
+- id: reg-moving-vehicle
+  type: concept
+  prompt: When may you fly from a moving car or boat?
+  answer: Only over a sparsely populated area, and not while carrying another person's property for compensation
+    or hire.
+  source: 14 CFR 107.25(b)
+  source_url: https://www.ecfr.gov/current/title-14/section-107.25
+  acs: UA.I.B.K7
+- id: reg-alcohol-hours
+  type: fact
+  text: You may not act as remote PIC, manipulator or VO within {{c1::8 hours}} of drinking alcohol.
+  source: 14 CFR 107.27 / 91.17; Study Guide p. 45
+  source_url: https://www.ecfr.gov/current/title-14/section-107.27
+  acs: UA.I.B.K8
+- id: reg-alcohol-bac
+  type: fact
+  text: You may not fly with a blood alcohol concentration of {{c1::0.04%}} or greater.
+  source: 14 CFR 107.27 / 91.17; Study Guide p. 45
+  source_url: https://www.ecfr.gov/current/title-14/section-107.27
+  acs: UA.I.B.K8
+- id: reg-vlos-unaided
+  type: fact
+  text: Visual line of sight must be kept with {{c1::unaided vision}} (corrective lenses allowed).
+  source: 14 CFR 107.31
+  source_url: https://www.ecfr.gov/current/title-14/section-107.31
+  acs: UA.I.B.K10
+- id: reg-vlos-who
+  type: concept
+  prompt: Who must be able to see the aircraft to meet the visual line of sight rule?
+  answer: Either the remote PIC and the person manipulating the controls, or a visual observer.
+  source: 14 CFR 107.31(b)
+  source_url: https://www.ecfr.gov/current/title-14/section-107.31
+  acs: UA.I.B.K10
+- id: reg-vlos-purpose
+  type: concept
+  prompt: What must the VLOS observer be able to tell about the aircraft?
+  answer: Its location, attitude, altitude and direction of flight; and watch for other traffic and hazards
+    so it doesn't endanger anyone.
+  source: 14 CFR 107.31(a)
+  source_url: https://www.ecfr.gov/current/title-14/section-107.31
+  acs: UA.I.B.K10
+- id: reg-vo-communicate
+  type: fact
+  text: When a VO is used, the remote PIC, manipulator and VO must be able to {{c1::communicate effectively
+    at all times}}.
+  source: 14 CFR 107.33(a)
+  source_url: https://www.ecfr.gov/current/title-14/section-107.33
+  acs: UA.I.B.K11
+- id: reg-multiple-aircraft
+  type: fact
+  text: A person may act as remote PIC, manipulator or VO for {{c1::only one}} unmanned aircraft at a
+    time.
+  extra: Automation doesn't change this (AC 107-2A 5.2.3.1).
+  source: 14 CFR 107.35
+  source_url: https://www.ecfr.gov/current/title-14/section-107.35
+  acs: UA.I.B.K12
+- id: reg-hazmat
+  type: fact
+  text: A small UA may not carry {{c1::hazardous materials}} (as defined in 49 CFR 171.8).
+  source: 14 CFR 107.36
+  source_url: https://www.ecfr.gov/current/title-14/section-107.36
+  acs: UA.I.B.K13
+- id: reg-row
+  type: fact
+  text: A small UA must yield right-of-way to {{c1::all aircraft}}, airborne vehicles and launch/reentry
+    vehicles.
+  source: 14 CFR 107.37(a)
+  source_url: https://www.ecfr.gov/current/title-14/section-107.37
+  acs: UA.I.B.K14
+- id: reg-row-clear
+  type: fact
+  text: When yielding, a small UA may not pass over, under or ahead of another aircraft unless {{c1::well
+    clear}}.
+  source: 14 CFR 107.37(a)
+  source_url: https://www.ecfr.gov/current/title-14/section-107.37
+  acs: UA.I.B.K14a
+- id: reg-over-people-baseline
+  type: concept
+  prompt: Without a category under Subpart D, over whom may you fly?
+  answer: Only people directly participating in the operation, or people under a covered structure or
+    inside a stationary vehicle that protects them.
+  source: 14 CFR 107.39
+  source_url: https://www.ecfr.gov/current/title-14/section-107.39
+  acs: UA.I.B.K15
+- id: reg-direct-participant
+  type: fact
+  text: A direct participant is a person whose involvement is {{c1::necessary for the safe operation}}
+    of the small UAS.
+  source: AC 107-2A 5.1
+  source_url: https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentNumber/107-2A
+  acs: UA.I.B.K15
+- id: reg-controlled-airspace
+  type: fact
+  text: Prior ATC authorization is required in Class {{c1::B, C and D}} airspace and in {{c2::Class E
+    surface areas}}.
+  source: 14 CFR 107.41
+  source_url: https://www.ecfr.gov/current/title-14/section-107.41
+  acs: UA.I.B.K16
+- id: reg-classg-auth
+  type: concept
+  prompt: Do you need ATC authorization to fly at 300 ft AGL in Class G airspace? In Class E that starts
+    at 700 ft AGL?
+  answer: No to both. Only Class B, C, D and Class E surface areas require authorization; Class E starting
+    above the surface doesn't affect flight below its floor.
+  source: 14 CFR 107.41
+  source_url: https://www.ecfr.gov/current/title-14/section-107.41
+  acs: UA.I.B.K16
+- id: reg-airport-interfere
+  type: fact
+  text: A small UAS may not interfere with operations and {{c1::traffic patterns}} at any airport, heliport
+    or seaplane base.
+  source: 14 CFR 107.43
+  source_url: https://www.ecfr.gov/current/title-14/section-107.43
+  acs: UA.I.B.K17
+- id: reg-restricted-permission
+  type: fact
+  text: Flying in a prohibited or restricted area requires permission from the {{c1::using or controlling
+    agency}}.
+  source: 14 CFR 107.45
+  source_url: https://www.ecfr.gov/current/title-14/section-107.45
+  acs: UA.I.B.K18
+- id: reg-notam
+  type: fact
+  text: Remote pilots must comply with TFRs and NOTAM-designated areas in §§ {{c1::91.137–91.145}} and
+    99.7.
+  source: 14 CFR 107.47
+  source_url: https://www.ecfr.gov/current/title-14/section-107.47
+  acs: UA.I.B.K19
+- id: reg-preflight-list
+  type: concept
+  prompt: List the six preflight requirements of §107.49.
+  answer: 1) Assess the environment (weather, airspace, people/property, ground hazards). 2) Brief participants.
+    3) Check control links. 4) Check enough power. 5) Check objects are secure. 6) For flight over people,
+    check the aircraft's category eligibility.
+  source: 14 CFR 107.49
+  source_url: https://www.ecfr.gov/current/title-14/section-107.49
+  acs: UA.I.B.K20
+- id: reg-preflight-brief
+  type: fact
+  text: Before flight the remote PIC must brief all participants on conditions, {{c1::emergency procedures}},
+    roles and hazards.
+  source: 14 CFR 107.49(b)
+  source_url: https://www.ecfr.gov/current/title-14/section-107.49
+  acs: UA.I.B.K20
+- id: reg-max-speed
+  type: fact
+  text: Maximum groundspeed under Part 107 is {{c1::87 knots (100 mph)}}.
+  source: 14 CFR 107.51(a)
+  source_url: https://www.ecfr.gov/current/title-14/section-107.51
+  acs: UA.I.B.K21a
+- id: reg-speed-ground-vs-air
+  type: concept
+  prompt: Is the 87 kt Part 107 speed limit airspeed or groundspeed? Why does that matter with a tailwind?
+  answer: Groundspeed. A tailwind adds to groundspeed, so you can exceed the limit even if airspeed is
+    lower.
+  source: 14 CFR 107.51(a)
+  source_url: https://www.ecfr.gov/current/title-14/section-107.51
+  acs: UA.I.B.K21a
+- id: reg-max-alt
+  type: fact
+  text: Maximum altitude under Part 107 is {{c1::400 ft AGL}}.
+  source: 14 CFR 107.51(b)
+  source_url: https://www.ecfr.gov/current/title-14/section-107.51
+  acs: UA.I.B.K21b
+- id: reg-structure-alt
+  type: fact
+  text: You may fly above 400 ft AGL if within a {{c1::400 ft radius}} of a structure and no higher than
+    {{c2::400 ft above its top}}.
+  source: 14 CFR 107.51(b)
+  source_url: https://www.ecfr.gov/current/title-14/section-107.51
+  acs: UA.I.B.K21b
+- id: reg-structure-example
+  type: concept
+  prompt: You're inspecting a 1,000 ft AGL tower. What's the highest you may fly, and how close must you
+    stay?
+  answer: Up to 1,400 ft AGL, while staying within 400 ft laterally of the tower.
+  source: 14 CFR 107.51(b)
+  source_url: https://www.ecfr.gov/current/title-14/section-107.51
+  acs: UA.I.B.K21b
+- id: reg-visibility
+  type: fact
+  text: Minimum flight visibility, measured from the control station, is {{c1::3 statute miles}}.
+  source: 14 CFR 107.51(c)
+  source_url: https://www.ecfr.gov/current/title-14/section-107.51
+  acs: UA.I.B.K21c
+- id: reg-cloud-below
+  type: fact
+  text: A small UA must stay at least {{c1::500 ft below}} clouds.
+  source: 14 CFR 107.51(d)
+  source_url: https://www.ecfr.gov/current/title-14/section-107.51
+  acs: UA.I.B.K21d
+- id: reg-cloud-horiz
+  type: fact
+  text: A small UA must stay at least {{c1::2,000 ft horizontally}} from clouds.
+  source: 14 CFR 107.51(d)
+  source_url: https://www.ecfr.gov/current/title-14/section-107.51
+  acs: UA.I.B.K21d
+- id: reg-low-ceiling
+  type: concept
+  prompt: The ceiling is 600 ft AGL. What's the highest you can fly?
+  answer: 100 ft AGL, because you must stay 500 ft below the clouds.
+  source: 14 CFR 107.51(d)
+  source_url: https://www.ecfr.gov/current/title-14/section-107.51
+  acs: UA.I.B.K21d
+- id: reg-certificate-needed
+  type: fact
+  text: To act as remote PIC you need a remote pilot certificate with a {{c1::small UAS rating}}.
+  source: 14 CFR 107.12
+  source_url: https://www.ecfr.gov/current/title-14/section-107.12
+  acs: UA.I.B.K22
+- id: reg-automated
+  type: concept
+  prompt: Under automated flight, what must the remote PIC still be able to do?
+  answer: 'Directly intervene at any time: change course, climb/descend, land, or return home. Automation
+    doesn''t allow controlling multiple aircraft.'
+  source: AC 107-2A 5.2.3
+  source_url: https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentNumber/107-2A
+  acs: UA.I.B.K23
+- id: reg-twilight-def
+  type: fact
+  text: Civil twilight (outside Alaska) is from {{c1::30 minutes before}} official sunrise to sunrise,
+    and from sunset to {{c2::30 minutes after}} official sunset.
+  source: 14 CFR 107.29(c)
+  source_url: https://www.ecfr.gov/current/title-14/section-107.29
+  acs: UA.I.B.K24
+- id: reg-twilight-lights
+  type: fact
+  text: Operating in civil twilight requires anti-collision lighting visible for at least {{c1::3 statute
+    miles}}.
+  source: 14 CFR 107.29(b)
+  source_url: https://www.ecfr.gov/current/title-14/section-107.29
+  acs: UA.I.B.K24
+- id: reg-night-requirements
+  type: concept
+  prompt: What two things are required to fly at night under Part 107?
+  answer: 1) Initial knowledge test or training completed after April 6, 2021 (or recurrent training covering
+    night ops). 2) Anti-collision lighting visible for 3 SM with a flash rate sufficient to avoid collision.
+  source: 14 CFR 107.29(a)
+  source_url: https://www.ecfr.gov/current/title-14/section-107.29
+  acs: UA.I.B.K25
+- id: reg-night-dim
+  type: fact
+  text: For safety, the remote PIC may {{c1::dim}} the anti-collision lights but may not turn them off.
+  source: 14 CFR 107.29(a)
+  source_url: https://www.ecfr.gov/current/title-14/section-107.29
+  acs: UA.I.B.K25
+- id: reg-property-transport
+  type: concept
+  prompt: What limits apply when carrying property for compensation under Part 107?
+  answer: Total weight under 55 lb including the cargo, within one state, VLOS, and not from a moving
+    vehicle or aircraft.
+  source: AC 107-2A 5.15
+  source_url: https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentNumber/107-2A
+  acs: UA.I.B.K26
+- id: reg-transponder
+  type: fact
+  text: A small UA may not operate with a {{c1::transponder}} or {{c2::ADS-B Out}} turned on unless the
+    FAA authorizes it.
+  source: 14 CFR 107.52–107.53
+  source_url: https://www.ecfr.gov/current/title-14/section-107.52
+  acs: UA.I.B.K27
+- id: cert-age
+  type: fact
+  text: Minimum age for a remote pilot certificate is {{c1::16}}.
+  source: 14 CFR 107.61(a)
+  source_url: https://www.ecfr.gov/current/title-14/section-107.61
+  acs: UA.I.C.K3
+- id: cert-english
+  type: fact
+  text: Applicants must be able to {{c1::read, speak, write and understand English}}.
+  source: 14 CFR 107.61(b)
+  source_url: https://www.ecfr.gov/current/title-14/section-107.61
+  acs: UA.I.C.K3
+- id: cert-two-paths
+  type: concept
+  prompt: What are the two ways to show aeronautical knowledge for a remote pilot certificate?
+  answer: Pass the initial knowledge test, or hold a Part 61 pilot certificate (not student) with a current
+    flight review and complete the §107.74 training.
+  source: 14 CFR 107.61(d)
+  source_url: https://www.ecfr.gov/current/title-14/section-107.61
+  acs: UA.I.C.K3
+- id: cert-recency
+  type: fact
+  text: To exercise remote PIC privileges you must have passed the initial test or completed recurrent
+    training within the previous {{c1::24 calendar months}}.
+  source: 14 CFR 107.65
+  source_url: https://www.ecfr.gov/current/title-14/section-107.65
+  acs: UA.I.C.K4
+- id: cert-temp
+  type: fact
+  text: A temporary remote pilot certificate is valid for up to {{c1::120 calendar days}}.
+  source: 14 CFR 107.64
+  source_url: https://www.ecfr.gov/current/title-14/section-107.64
+  acs: UA.I.C.K3
+- id: cert-retest
+  type: fact
+  text: After failing the knowledge test you must wait {{c1::14 calendar days}} to retest.
+  source: 14 CFR 107.71
+  source_url: https://www.ecfr.gov/current/title-14/section-107.71
+  acs: UA.I.C.K3
+- id: cert-drug-conviction
+  type: fact
+  text: A drug-related conviction is grounds for denying an application for up to {{c1::1 year}} after
+    the final conviction.
+  source: 14 CFR 107.57(a)
+  source_url: https://www.ecfr.gov/current/title-14/section-107.57
+  acs: UA.I.C.K1
+- id: cert-refuse-test
+  type: fact
+  text: Refusing a requested alcohol test is grounds for denial for up to {{c1::1 year}}, or suspension
+    or revocation.
+  source: 14 CFR 107.59
+  source_url: https://www.ecfr.gov/current/title-14/section-107.59
+  acs: UA.I.C.K2
+- id: cert-address
+  type: fact
+  text: After changing address, you can't use your certificate after {{c1::30 days}} unless you've notified
+    the FAA.
+  source: 14 CFR 107.77(b)
+  source_url: https://www.ecfr.gov/current/title-14/section-107.77
+  acs: UA.I.C.K3
+- id: cert-iacra
+  type: fact
+  text: Remote pilot certificate applications are filed through IACRA on FAA Form {{c1::8710-13}}.
+  source: AC 107-2A 6.2–6.6
+  source_url: https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentNumber/107-2A
+  acs: UA.I.C.K3
+- id: cert-tsa
+  type: fact
+  text: Before a temporary remote pilot certificate is issued, the applicant is vetted by the {{c1::TSA}}.
+  source: AC 107-2A 6.5
+  source_url: https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentNumber/107-2A
+  acs: UA.I.C.K3
+- id: cert-cheating
+  type: fact
+  text: Cheating on the knowledge test bars you from applying for any certificate or test for {{c1::1
+    year}}.
+  source: 14 CFR 107.69
+  source_url: https://www.ecfr.gov/current/title-14/section-107.69
+  acs: UA.I.C.K3
+- id: waiver-request
+  type: fact
+  text: A waiver request must include a {{c1::complete description}} of the proposed operation and why
+    it can be done safely.
+  source: 14 CFR 107.200
+  source_url: https://www.ecfr.gov/current/title-14/section-107.200
+  acs: UA.I.D.K1
+- id: waiver-list
+  type: concept
+  prompt: Name the Part 107 rules that can be waived.
+  answer: 107.25 moving vehicle/aircraft; 107.29 anti-collision lighting; 107.31 VLOS; 107.33 VO; 107.35
+    multiple aircraft; 107.37(a) right-of-way; 107.39 over people; 107.41 airspace; 107.51 operating limits;
+    107.145 over moving vehicles.
+  source: 14 CFR 107.205
+  source_url: https://www.ecfr.gov/current/title-14/section-107.205
+  acs: UA.I.D.K1
+- id: waiver-not
+  type: concept
+  prompt: Can you get a waiver to carry hazardous materials, fly after drinking, or fly carelessly?
+  answer: No. §§107.36, 107.27 and 107.23 aren't on the waivable list.
+  source: 14 CFR 107.205
+  source_url: https://www.ecfr.gov/current/title-14/section-107.205
+  acs: UA.I.D.K1
+- id: waiver-property-hire
+  type: fact
+  text: Waivers of §107.25 (moving vehicle) and §107.31 (VLOS) won't allow carrying {{c1::another person's
+    property for compensation or hire}}.
+  source: 14 CFR 107.205
+  source_url: https://www.ecfr.gov/current/title-14/section-107.205
+  acs: UA.I.D.K1
+- id: waiver-altitude
+  type: fact
+  text: To fly above 400 ft AGL away from a structure you need a waiver of §{{c1::107.51}}.
+  source: 14 CFR 107.205
+  source_url: https://www.ecfr.gov/current/title-14/section-107.205
+  acs: UA.I.D.K1
+- id: oop-cat1-weight
+  type: fact
+  text: Category 1 aircraft weigh {{c1::0.55 lb or less}} including everything on board or attached.
+  source: 14 CFR 107.110
+  source_url: https://www.ecfr.gov/current/title-14/section-107.110
+  acs: UA.I.E.K3a
+- id: oop-cat1-parts
+  type: fact
+  text: Category 1 aircraft must have no {{c1::exposed rotating parts}} that would lacerate human skin.
+  source: 14 CFR 107.110
+  source_url: https://www.ecfr.gov/current/title-14/section-107.110
+  acs: UA.I.E.K17
+- id: oop-cat2-ke
+  type: fact
+  text: Category 2 aircraft may not cause injury worse than a {{c1::11 ft-lb}} kinetic energy transfer
+    from a rigid object.
+  source: 14 CFR 107.120(a)
+  source_url: https://www.ecfr.gov/current/title-14/section-107.120
+  acs: UA.I.E.K16
+- id: oop-cat3-ke
+  type: fact
+  text: Category 3 aircraft may not cause injury worse than a {{c1::25 ft-lb}} kinetic energy transfer
+    from a rigid object.
+  source: 14 CFR 107.130(a)
+  source_url: https://www.ecfr.gov/current/title-14/section-107.130
+  acs: UA.I.E.K16
+- id: oop-cat23-docs
+  type: concept
+  prompt: What makes an aircraft eligible for Category 2 or 3 operations?
+  answer: It meets the injury, rotating-parts and safety-defect requirements, is listed on an FAA-accepted
+    declaration of compliance, and is labeled with its category.
+  source: 14 CFR 107.115, 107.125
+  source_url: https://www.ecfr.gov/current/title-14/section-107.115
+  acs: UA.I.E.K13
+- id: oop-cat3-limits
+  type: concept
+  prompt: Where can Category 3 aircraft fly over people?
+  answer: Never over open-air assemblies. Only within a closed or restricted-access site with everyone
+    on notice, or without sustained flight over anyone who isn't participating or protected.
+  source: 14 CFR 107.125
+  source_url: https://www.ecfr.gov/current/title-14/section-107.125
+  acs: UA.I.E.K3c
+- id: oop-cat4
+  type: fact
+  text: Category 4 aircraft need a {{c1::Part 21 airworthiness certificate}} and a flight manual that
+    doesn't prohibit flight over people.
+  source: 14 CFR 107.140
+  source_url: https://www.ecfr.gov/current/title-14/section-107.140
+  acs: UA.I.E.K3d
+- id: oop-open-air
+  type: concept
+  prompt: For Categories 1, 2 and 4, what's required for sustained flight over an open-air assembly?
+  answer: Compliance with Remote ID (standard Remote ID or a broadcast module, §89.110 or §89.115(a)).
+  source: 14 CFR 107.110, 107.115, 107.140
+  source_url: https://www.ecfr.gov/current/title-14/section-107.115
+  acs: UA.I.E.K1
+- id: oop-label
+  type: fact
+  text: If a Category 2 or 3 label is damaged or missing, the remote PIC must {{c1::relabel the aircraft}}
+    before flying over people.
+  source: 14 CFR 107.135
+  source_url: https://www.ecfr.gov/current/title-14/section-107.135
+  acs: UA.I.E.K10
+- id: oop-moving-vehicles
+  type: concept
+  prompt: When may Category 1–3 aircraft fly over people in moving vehicles?
+  answer: Within a closed or restricted-access site with occupants on notice, or without sustained flight
+    over the moving vehicles.
+  source: 14 CFR 107.145
+  source_url: https://www.ecfr.gov/current/title-14/section-107.145
+  acs: UA.I.E.K6
+- id: oop-night
+  type: concept
+  prompt: Do the operations-over-people categories change at night?
+  answer: No. The same category rules apply, plus the night requirements (lighting and night training).
+  source: AC 107-2A 8.14
+  source_url: https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentNumber/107-2A
+  acs: UA.I.E.K2
+- id: rid-date
+  type: fact
+  text: Remote ID operating requirements have applied since {{c1::September 16, 2023}}.
+  source: 14 CFR 89.105
+  source_url: https://www.ecfr.gov/current/title-14/section-89.105
+  acs: UA.I.F.K1
+- id: rid-three-ways
+  type: concept
+  prompt: What are the three ways to comply with Remote ID?
+  answer: Standard Remote ID built into the aircraft; a Remote ID broadcast module; or flying within an
+    FAA-recognized identification area (FRIA).
+  source: 14 CFR 89.110, 89.115
+  source_url: https://www.ecfr.gov/current/title-14/section-89.115
+  acs: UA.I.F.K1
+- id: rid-broadcast-stop
+  type: fact
+  text: If Remote ID broadcasting stops in flight, the operator must {{c1::land as soon as practicable}}.
+  source: 14 CFR 89.110, 89.115(a)
+  source_url: https://www.ecfr.gov/current/title-14/section-89.110
+  acs: UA.I.F.K1
+- id: rid-module-vlos
+  type: fact
+  text: When using a Remote ID broadcast module, the pilot must keep the aircraft {{c1::within visual
+    line of sight}} at all times.
+  source: 14 CFR 89.115(a)
+  source_url: https://www.ecfr.gov/current/title-14/section-89.115
+  acs: UA.I.F.K2
+- id: rid-fria
+  type: concept
+  prompt: What must you do to fly without broadcasting Remote ID?
+  answer: Fly within an FAA-recognized identification area (FRIA), with both aircraft and pilot inside
+    its boundaries and the aircraft in VLOS.
+  source: 14 CFR 89.115(b)
+  source_url: https://www.ecfr.gov/current/title-14/section-89.115
+  acs: UA.I.F.K1
+- id: rid-location-diff
+  type: concept
+  prompt: Which location does standard Remote ID broadcast that a broadcast module doesn't, and vice versa?
+  answer: Standard Remote ID sends the control station (pilot) location and emergency status; a module
+    sends the takeoff location instead.
+  source: 14 CFR 89.305, 89.315
+  source_url: https://www.ecfr.gov/current/title-14/section-89.305
+  acs: UA.I.F.K6
+- id: rid-standard-elements
+  type: concept
+  prompt: List the standard Remote ID message elements.
+  answer: Aircraft ID (serial or session ID), control station lat/long and altitude, aircraft lat/long
+    and altitude, velocity, time mark, emergency status.
+  source: 14 CFR 89.305
+  source_url: https://www.ecfr.gov/current/title-14/section-89.305
+  acs: UA.I.F.K6
+- id: rid-adsb
+  type: fact
+  text: '{{c1::ADS-B Out}} can''t be used to meet Remote ID requirements.'
+  source: 14 CFR 89.125
+  source_url: https://www.ecfr.gov/current/title-14/section-89.125
+  acs: UA.I.F.K4
