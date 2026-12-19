@@ -44,6 +44,7 @@ Can short lessons and a spaced-repetition deck built from primary sources, plus 
 ```
 docs/                     methodology, sources, AI use
 lessons/                  short lessons with diagrams by ACS area
+practice/                 METAR and TAF trainer (website page and script)
 01-regulations/           cards + images for ACS Area I
 02-airspace/              ...Area II (chart crops in charts/)
 03-weather/               ...Area III
