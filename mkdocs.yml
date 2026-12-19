@@ -46,6 +46,9 @@ markdown_extensions:
 extra_css:
   - stylesheets/extra.css
 
+extra_javascript:
+  - practice/metar-trainer.js
+
 nav:
   - Overview: index.md
   - Lessons:
@@ -54,6 +57,8 @@ nav:
       - "III. Weather": lessons/03-weather.md
       - "IV. Loading and performance": lessons/04-loading-performance.md
       - "V. Operations": lessons/05-operations.md
+  - Practice:
+      - METAR and TAF trainer: practice/metar-taf.md
   - About:
       - Methodology: docs/methodology.md
       - Sources: docs/sources.md

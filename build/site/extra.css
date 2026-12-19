@@ -11,3 +11,28 @@
   background: var(--md-code-bg-color);
   padding: 0.4em 1em;
 }
+/* METAR and TAF trainer (practice/metar-trainer.js) */
+.wxt-tabs, .wxt-actions { display: flex; flex-wrap: wrap; gap: 0.5em; margin: 0.6em 0; }
+.md-typeset .wxt .md-button { margin: 0; padding: 0.35em 1.1em; font-size: 0.8rem; cursor: pointer; }
+.wxt-paste { border: 1px solid var(--md-default-fg-color--lightest); border-radius: 6px; padding: 0.2em 1em 0.6em; margin: 0.6em 0; }
+.wxt-paste textarea, .wxt input, .wxt select {
+  font: inherit; color: var(--md-default-fg-color); background: var(--md-default-bg-color);
+  border: 1px solid var(--md-default-fg-color--lighter); border-radius: 4px; padding: 0.3em 0.5em;
+}
+.wxt-paste textarea { width: 100%; font-family: var(--md-code-font-family); }
+.wxt-row { display: flex; gap: 1em; align-items: center; flex-wrap: wrap; }
+.wxt-icao { width: 6em; text-transform: uppercase; }
+.md-typeset .wxt-raw { display: block; font-size: 1rem; line-height: 2; padding: 0.6em 0.8em; word-break: normal; }
+.wxt-g { border-radius: 3px; padding: 0.1em 0.15em; transition: background 0.15s; }
+.wxt-focus { background: var(--md-accent-fg-color--transparent); outline: 2px solid var(--md-accent-fg-color); }
+.wxt-message { font-weight: 600; }
+.wxt-q { margin: 0.5em 0; padding: 0.4em 0.6em; border-left: 4px solid transparent; }
+.wxt-q label { display: block; margin-bottom: 0.2em; }
+.wxt-q input { width: 12em; }
+.wxt-q select { max-width: 100%; }
+.wxt-good { border-left-color: #2e7d32; }
+.wxt-bad { border-left-color: #c62828; }
+.wxt-message.wxt-bad { color: #c62828; border: 0; }
+.wxt-feedback { font-size: 0.85em; margin-top: 0.3em; }
+.wxt-feedback code { margin-right: 0.3em; }
+.wxt-unknown td { opacity: 0.6; font-style: italic; }

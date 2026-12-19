@@ -44,7 +44,7 @@ The build fails (and lists every problem) if a note is missing its id, source, A
 
 ## Website
 
-The lessons and docs are also published as a website, built with [MkDocs](https://www.mkdocs.org/) and the [Material theme](https://squidfunk.github.io/mkdocs-material/) from `mkdocs.yml`. The repository's markdown stays the single source: `make_site.py` copies the pages into `build/site_src/`, points links to files the site doesn't include (cards, area folders) at GitHub, and turns the hidden self-check answers into collapsible boxes. `site/extra.css` keeps the white diagrams readable in dark mode.
+The lessons and docs are also published as a website, built with [MkDocs](https://www.mkdocs.org/) and the [Material theme](https://squidfunk.github.io/mkdocs-material/) from `mkdocs.yml`. The repository's markdown stays the single source: `make_site.py` copies the pages into `build/site_src/`, points links to files the site doesn't include (cards, area folders) at GitHub, turns the hidden self-check answers into collapsible boxes, and copies the trainer script in `practice/` next to its page. `site/extra.css` keeps the white diagrams readable in dark mode.
 
 ```sh
 pip install "mkdocs-material>=9.5"

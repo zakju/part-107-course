@@ -4,7 +4,7 @@ Lessons and an Anki deck for passing the FAA Part 107 Remote Pilot (UAG) knowled
 
 ## 👉 [Open the course website](https://zakju.github.io/part-107-course/)
 
-The website has the five lessons with diagrams, search, dark mode and self-check questions.
+The website has the five lessons with diagrams, search, dark mode and self-check questions, plus a [METAR and TAF trainer](https://zakju.github.io/part-107-course/practice/metar-taf/) for decoding weather reports.
 
 ## Goal
 
@@ -31,6 +31,7 @@ The website has the five lessons with diagrams, search, dark mode and self-check
 | Folder | Contents |
 |---|---|
 | [lessons/](lessons/README.md) | The lessons (the website's source) |
+| [practice/](practice/metar-taf.md) | The METAR and TAF trainer (a page and its script) |
 | `01`–`05` | Anki cards for each test area |
 | [docs/](docs/methodology.md) | Methodology, sources, AI use |
 | [build/](build/README.md) | Deck and website build |

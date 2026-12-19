@@ -6,7 +6,7 @@ ACS Area III, tasks UA.III.A–B. Read this before the cards in [03-weather/](..
 
 Facts marked † still need a page check ([why](README.md#sources-and-accuracy)).
 
-Decoding reports is a skill: practise on many real reports from [aviationweather.gov](https://aviationweather.gov), not one example.
+Decoding reports is a skill: practise on many reports, not one example. The [METAR and TAF trainer](../practice/metar-taf.md) checks each decode, with practice reports or real ones from [aviationweather.gov](https://aviationweather.gov).
 
 Primary sources: [Remote Pilot Study Guide](https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf) chs. 3–4 (pp. 15–28) · [PHAK Ch. 13 Weather Services](https://www.faa.gov/sites/faa.gov/files/15_phak_ch13.pdf) · Aviation Weather Handbook (FAA-H-8083-28)
 
