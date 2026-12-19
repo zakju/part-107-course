@@ -1,6 +1,6 @@
 # 02-airspace — ACS Area II. Airspace Classification and Operating Requirements
 
-1. Study [research/02-airspace.md](../research/02-airspace.md) and its linked primary sources.
+1. Read the lesson [lessons/02-airspace.md](../lessons/02-airspace.md) and its linked primary sources.
 2. Write notes in [`cards.yaml`](cards.yaml) (schema: [build/README.md](../build/README.md)).
 3. Build the deck and study this area's subdeck in Anki.
 

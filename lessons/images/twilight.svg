@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 200" width="760" height="200"><rect width="100%" height="100%" fill="#fff"/><style>text{font-family:Helvetica,Arial,sans-serif;fill:#222}.t{font-size:15px}.s{font-size:13px;fill:#555}.b{font-weight:bold}.w{fill:#fff}</style>
+<text x="380" y="20" text-anchor="middle" class="t b">Day, civil twilight and night (§107.29)</text>
+<rect x="20" y="40" width="120" height="50" fill="#1f2d4d"/>
+<rect x="140" y="40" width="110" height="50" fill="#8e7cc3"/>
+<rect x="250" y="40" width="260" height="50" fill="#f9e79f"/>
+<rect x="510" y="40" width="110" height="50" fill="#8e7cc3"/>
+<rect x="620" y="40" width="120" height="50" fill="#1f2d4d"/>
+<text x="80" y="70" text-anchor="middle" class="t b w">Night</text>
+<text x="195" y="62" text-anchor="middle" class="t b w">Twilight</text><text x="195" y="80" text-anchor="middle" class="s w">30 min</text>
+<text x="380" y="70" text-anchor="middle" class="t b">Day</text>
+<text x="565" y="62" text-anchor="middle" class="t b w">Twilight</text><text x="565" y="80" text-anchor="middle" class="s w">30 min</text>
+<text x="680" y="70" text-anchor="middle" class="t b w">Night</text>
+<line x1="250" y1="36" x2="250" y2="100" stroke="#444" stroke-width="2"/><text x="250" y="114" text-anchor="middle" class="s">sunrise</text>
+<line x1="510" y1="36" x2="510" y2="100" stroke="#444" stroke-width="2"/><text x="510" y="114" text-anchor="middle" class="s">sunset</text>
+<text x="80" y="140" text-anchor="middle" class="s">anti-collision light</text><text x="80" y="156" text-anchor="middle" class="s">visible 3 SM</text><text x="80" y="172" text-anchor="middle" class="s"><tspan class="b" style="fill:#222">+</tspan> training or test</text><text x="80" y="188" text-anchor="middle" class="s">after 6 April 2021</text>
+<text x="195" y="140" text-anchor="middle" class="s">anti-collision light</text><text x="195" y="156" text-anchor="middle" class="s">visible 3 SM</text>
+<text x="380" y="140" text-anchor="middle" class="s">no extra requirement</text>
+<text x="565" y="140" text-anchor="middle" class="s">anti-collision light</text><text x="565" y="156" text-anchor="middle" class="s">visible 3 SM</text>
+<text x="680" y="140" text-anchor="middle" class="s">anti-collision light</text><text x="680" y="156" text-anchor="middle" class="s">visible 3 SM</text><text x="680" y="172" text-anchor="middle" class="s"><tspan class="b" style="fill:#222">+</tspan> training or test</text><text x="680" y="188" text-anchor="middle" class="s">after 6 April 2021</text>
+</svg>
