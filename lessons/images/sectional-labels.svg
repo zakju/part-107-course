@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 470" width="780" height="470"><rect width="100%" height="100%" fill="#fff"/><style>text{font-family:Helvetica,Arial,sans-serif;fill:#222}.t{font-size:15px}.s{font-size:12.5px;fill:#444}.b{font-weight:bold}.lab{font-size:16px;font-weight:bold}.mono{font-family:Helvetica,Arial,sans-serif;font-size:12.5px;font-weight:bold}</style>
+<defs>
+<radialGradient id="vm" cx="0.5" cy="0.5" r="0.5"><stop offset="0.70" stop-color="#b0306f" stop-opacity="0"/><stop offset="0.86" stop-color="#b0306f" stop-opacity="0.45"/><stop offset="0.88" stop-color="#b0306f" stop-opacity="0"/></radialGradient>
+<radialGradient id="vb" cx="0.5" cy="0.5" r="0.5"><stop offset="0.70" stop-color="#2471a3" stop-opacity="0"/><stop offset="0.86" stop-color="#2471a3" stop-opacity="0.45"/><stop offset="0.88" stop-color="#2471a3" stop-opacity="0"/></radialGradient>
+</defs>
+<text x="390" y="20" text-anchor="middle" class="t b">Reading sectional chart labels (redrawn examples, not real airports)</text>
+<g stroke="#ddd" fill="none"><rect x="10" y="34" width="250" height="210"/><rect x="265" y="34" width="250" height="210"/><rect x="520" y="34" width="250" height="210"/><rect x="10" y="250" width="250" height="210"/><rect x="265" y="250" width="250" height="210"/><rect x="520" y="250" width="250" height="210"/></g>
+<!-- Class B -->
+<path d="M50 160 A85 85 0 0 1 220 160" fill="none" stroke="#2471a3" stroke-width="3"/>
+<text x="135" y="112" text-anchor="middle" class="lab" style="fill:#2471a3">70</text><line x1="120" y1="118" x2="150" y2="118" stroke="#2471a3" stroke-width="2"/><text x="135" y="136" text-anchor="middle" class="lab" style="fill:#2471a3">30</text>
+<text x="135" y="54" text-anchor="middle" class="t b">Class B: solid blue</text>
+<text x="20" y="176" class="s">70 over 30: ceiling 7,000 ft MSL,</text><text x="20" y="192" class="s">floor 3,000 ft MSL (hundreds of feet).</text>
+<text x="20" y="212" class="s"><tspan class="b">+45</tspan> floor: starts just above 4,500;</text><text x="20" y="228" class="s">at or below 4,500 is outside Class B.</text>
+<!-- Class C -->
+<path d="M305 160 A85 85 0 0 1 475 160" fill="none" stroke="#b0306f" stroke-width="3"/>
+<text x="390" y="112" text-anchor="middle" class="lab" style="fill:#b0306f">40</text><line x1="375" y1="118" x2="405" y2="118" stroke="#b0306f" stroke-width="2"/><text x="390" y="136" text-anchor="middle" class="lab" style="fill:#b0306f">12</text>
+<text x="390" y="54" text-anchor="middle" class="t b">Class C: solid magenta</text>
+<text x="275" y="176" class="s">40 over 12: 4,000 down to 1,200 MSL</text><text x="275" y="192" class="s">(the outer shelf). SFC = surface.</text>
+<text x="275" y="212" class="s"><tspan class="b">T</tspan> as ceiling: up to, not including,</text><text x="275" y="228" class="s">the Class B floor above it.</text>
+<!-- Class D -->
+<circle cx="645" cy="118" r="52" fill="none" stroke="#2471a3" stroke-width="3" stroke-dasharray="9,6"/>
+<rect x="623" y="104" width="44" height="26" fill="#fff" stroke="#2471a3" stroke-width="1.5" stroke-dasharray="4,3"/><text x="645" y="123" text-anchor="middle" class="lab" style="fill:#2471a3">-25</text>
+<text x="645" y="56" text-anchor="middle" class="t b">Class D: dashed blue</text>
+<text x="530" y="196" class="s">Minus sign: surface up to but not</text><text x="530" y="212" class="s">including 2,500 ft MSL.</text><text x="530" y="228" class="s">Blue airport symbol = control tower.</text>
+<!-- Class E -->
+<circle cx="135" cy="345" r="80" fill="url(#vm)"/>
+<circle cx="135" cy="345" r="30" fill="none" stroke="#b0306f" stroke-width="3" stroke-dasharray="9,6"/>
+<text x="135" y="272" text-anchor="middle" class="t b">Class E</text>
+<text x="20" y="420" class="s">Dashed magenta: E from the <tspan class="b">surface</tspan>.</text><text x="20" y="436" class="s">Fuzzy magenta band: E floor <tspan class="b">700 ft AGL</tspan>.</text><text x="20" y="452" class="s">Fuzzy blue band: floor above 700 ft AGL.</text>
+<!-- Obstruction -->
+<path d="M375 385 L390 335 L405 385" fill="none" stroke="#222" stroke-width="2.5"/><circle cx="390" cy="372" r="3" fill="#222"/>
+<text x="425" y="345" class="lab">1549</text><text x="425" y="368" class="lab">(1049)</text>
+<text x="390" y="272" text-anchor="middle" class="t b">Obstruction (tower)</text>
+<text x="275" y="420" class="s">Top number: top of tower, ft <tspan class="b">MSL</tspan>.</text><text x="275" y="436" class="s">In parentheses: height, ft <tspan class="b">AGL</tspan>.</text><text x="275" y="452" class="s">1549 − 1049 = ground at 500 ft MSL.</text>
+<!-- Airport data block -->
+<text x="645" y="272" text-anchor="middle" class="t b">Airport data block</text>
+<text x="645" y="300" text-anchor="middle" class="mono" style="fill:#2471a3">EXAMPLE (XMP)</text>
+<text x="645" y="318" text-anchor="middle" class="mono" style="fill:#2471a3">CT - 118.3 ★  ATIS 125.6</text>
+<text x="645" y="336" text-anchor="middle" class="mono" style="fill:#2471a3">285  L  72  122.95</text>
+<text x="645" y="354" text-anchor="middle" class="mono" style="fill:#2471a3">RP 23</text>
+<text x="530" y="382" class="s"><tspan class="b">CT</tspan> tower frequency, ★ part-time tower</text>
+<text x="530" y="398" class="s"><tspan class="b">285</tspan> airport elevation, ft MSL</text>
+<text x="530" y="414" class="s"><tspan class="b">L</tspan> lighting · <tspan class="b">72</tspan> longest runway 7,200 ft</text>
+<text x="530" y="430" class="s"><tspan class="b">122.95</tspan> UNICOM</text>
+<text x="530" y="446" class="s"><tspan class="b">RP 23</tspan> right traffic pattern, runway 23</text>
+</svg>

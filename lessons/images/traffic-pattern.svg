@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340"><rect width="100%" height="100%" fill="#fff"/><style>text{font-family:Helvetica,Arial,sans-serif;fill:#222}.t{font-size:15px}.s{font-size:13px;fill:#555}.b{font-weight:bold}.leg{font-size:14px;font-weight:bold;fill:#2471a3}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#2471a3"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#1e8449"/></marker><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#444"/></marker></defs>
+<text x="380" y="20" text-anchor="middle" class="t b">Standard left-hand traffic pattern, landing on runway 9 (heading east)</text>
+<!-- runway -->
+<rect x="220" y="236" width="320" height="28" fill="#7f8c8d"/>
+<line x1="270" y1="250" x2="490" y2="250" stroke="#fff" stroke-width="2" stroke-dasharray="14,10"/>
+<text x="240" y="256" text-anchor="middle" class="t b" style="fill:#fff" transform="rotate(90 240 251)">9</text>
+<text x="520" y="256" text-anchor="middle" class="t b" style="fill:#fff" transform="rotate(-90 520 251)">27</text>
+<!-- pattern -->
+<path d="M140 250 H218" fill="none" stroke="#2471a3" stroke-width="3" marker-end="url(#a)"/>
+<path d="M540 250 H620" fill="none" stroke="#2471a3" stroke-width="3" marker-end="url(#a)"/>
+<path d="M620 250 V112" fill="none" stroke="#2471a3" stroke-width="3" marker-end="url(#a)"/>
+<path d="M620 110 H142" fill="none" stroke="#2471a3" stroke-width="3" marker-end="url(#a)"/>
+<path d="M140 110 V248" fill="none" stroke="#2471a3" stroke-width="3" marker-end="url(#a)"/>
+<text x="178" y="282" text-anchor="middle" class="leg">Final</text>
+<text x="585" y="282" text-anchor="middle" class="leg">Upwind / departure</text>
+<text x="630" y="185" class="leg">Crosswind</text>
+<text x="290" y="100" text-anchor="middle" class="leg">Downwind</text>
+<text x="130" y="185" text-anchor="end" class="leg">Base</text>
+<!-- 45 degree entry -->
+<path d="M470 30 L382 108" fill="none" stroke="#1e8449" stroke-width="3" stroke-dasharray="7,4" marker-end="url(#g)"/>
+<text x="478" y="44" class="s"><tspan class="b" style="fill:#1e8449">Entry:</tspan> 45° to downwind, at midfield</text>
+<!-- windsock -->
+<line x1="720" y1="300" x2="720" y2="226" stroke="#444" stroke-width="3"/>
+<path d="M720 228 L675 236 L675 244 L720 254 Z" fill="#e67e22" stroke="#a04000"/>
+<text x="752" y="318" text-anchor="end" class="s">Wind from the east:</text><text x="752" y="333" text-anchor="end" class="s">big end into the wind</text>
+<!-- north -->
+<line x1="50" y1="80" x2="50" y2="40" stroke="#444" stroke-width="2" marker-end="url(#k)"/><text x="50" y="98" text-anchor="middle" class="t b">N</text>
+<text x="340" y="318" text-anchor="middle" class="s">All turns are to the left. "Left downwind, runway 9" = north of the field, flying west.</text>
+<text x="340" y="333" text-anchor="middle" class="s">Runway 9 ≈ 090° magnetic; the other end is 27 (270°).</text>
+</svg>
