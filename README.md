@@ -35,4 +35,8 @@ The website has the five lessons with diagrams, search, dark mode and self-check
 | [docs/](docs/methodology.md) | Methodology, sources, AI use |
 | [build/](build/README.md) | Deck and website build |
 
+## License
+
+Original work licensed [CC BY-NC-ND 4.0](LICENSE): free to study and share unchanged with credit, not for commercial use or modified versions. Official sources stay public domain.
+
 *Study aid only, not legal advice. 14 CFR is authoritative. Drafted with AI assistance ([docs/ai-use.md](docs/ai-use.md)).*

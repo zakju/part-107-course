@@ -1,0 +1,31 @@
+# Part 107 Course: Instructions for Claude
+
+Lessons and an Anki deck for the FAA Part 107 Remote Pilot knowledge test, organized by the Airman Certification Standards (ACS) areas. The structure is set by the study goals, not the engineering methodology of the project repositories.
+
+## Working rules
+
+- **Commits:** author `zakju <366307772+zakju@users.noreply.github.com>`; end every commit message with `Co-authored-by: Claude <noreply@anthropic.com>`.
+- **Pushing:** commit locally, then wait. Push only when the owner says "push".
+- **Records are the owner's:** log only what the owner reported or what a source states. Never fill in practice-exam scores, test results or retention figures that weren't given; write "Not recorded" instead.
+- **Decisions change:** when the owner revises a decision, update every place that states it and note what it replaced. Don't add tools, topics or options the owner hasn't considered.
+
+## Writing
+
+- **No first person** anywhere in the repository (no "I", "my", "we", "our"). Write in plain, professional third person.
+- **One fact, one place:** state each fact once and link to it elsewhere; avoid repeating content across files.
+- **Cite sources** for every lesson and card, using [docs/sources.md](docs/sources.md).
+- Before committing, check that every relative link resolves and that no file contradicts another.
+
+## Publishing safely
+
+The repository is public, so nothing goes in that could be used against the owner or the project:
+
+- No FAA registration, Remote ID or certificate numbers, account names, addresses, locations or other personal information
+- Third-party material is linked, not copied, unless it is a U.S. government work or its license allows it, with the source credited
+- All original work is licensed CC BY-NC-ND 4.0; see [LICENSE](LICENSE).
+
+## Repository-specific rules
+
+- **Official sources first:** 14 CFR Part 107, the ACS and FAA publications are the primary sources; link them on the cards and in the lessons.
+- **No multiple-choice question banks in the deck;** practice exams stay outside Anki ([methodology](docs/methodology.md#principles)).
+- **Cards** live in each area's `0X-<area>/cards.yaml`, tagged with an ACS code and a source; `build/build_deck.py` builds the deck.
