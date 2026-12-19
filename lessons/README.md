@@ -12,11 +12,12 @@ Short lessons that teach the material most likely to be tested, before the cards
 
 Each lesson starts with what it teaches, works through examples in the style of test questions, and ends with a must-know summary, five self-check questions and its related cards.
 
-## How lessons relate to research
+## Sources and accuracy
 
-- [research/](../research/) is the reference: every fact with its CFR section, ACS code or page number, including details too fine for a lesson.
-- Lessons pick out what matters for the test and teach it in plain language. Each section matches a section of the research file of the same number, which carries the sources.
-- If a lesson and the research file disagree, the research file (and above it, the CFR) wins, and the lesson needs fixing.
+- Every fact carries its source: a CFR section link, an ACS code, or a page or paragraph number. Each lesson lists its primary sources at the top.
+- **Authority order:** 14 CFR, then the ACS, then the testing supplement, then AC 107-2A, the AIM and the PHAK, then the 2016 study guide ([docs/sources.md](../docs/sources.md)). The study guide predates the 2021 rule changes, so the CFR wins any conflict.
+- Facts marked **†** came from an audit against every ACS knowledge element and have no page reference yet. Check them against the source before making cards from them.
+- If a lesson disagrees with the CFR, the lesson is wrong.
 
 ## Conventions
 
