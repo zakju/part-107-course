@@ -47,9 +47,8 @@ extra_css:
   - stylesheets/extra.css
 
 nav:
-  - Home: README.md
+  - Overview: index.md
   - Lessons:
-      - Overview: lessons/README.md
       - "I. Regulations": lessons/01-regulations.md
       - "II. Airspace": lessons/02-airspace.md
       - "III. Weather": lessons/03-weather.md
