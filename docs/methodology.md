@@ -4,7 +4,7 @@
 
 ## Principles
 
-1. **Understand first, then make cards.** Anki is for retention, not first exposure. Study a section in `research/` and its primary source before making cards for it.
+1. **Understand first, then make cards.** Anki is for retention, not first exposure. Read the lesson in `lessons/`, then the matching section in `research/` and its primary source, before making cards for it.
 2. **Official sources only, always linked.** Every card cites a CFR section, a document paragraph, or a page number.
 3. **No multiple-choice question banks in the deck.** Recognizing answer strings isn't knowledge. Practice exams stay outside Anki.
 4. **Match the card to the kind of knowledge:**
@@ -20,7 +20,7 @@
 
 ## Workflow (per ACS area, in folder order)
 
-1. **Study:** read `research/0X-*.md` and the linked primary source.
+1. **Study:** read the lesson in `lessons/0X-*.md`, then `research/0X-*.md` and the linked primary source for detail.
 2. **Card:** write notes in `0X-<area>/cards.yaml`, tagged with ACS code and source.
 3. **Build:** `python build/build_deck.py` → import the `.apkg` into Anki.
 4. **Review** daily. Unsuspend each area as it's studied.
@@ -42,6 +42,7 @@
 
 ```
 docs/                     methodology, sources, AI use
+lessons/                  short lessons with diagrams by ACS area
 research/                 source summaries by ACS area
 01-regulations/           cards + images for ACS Area I
 02-airspace/              ...Area II (chart crops in charts/)

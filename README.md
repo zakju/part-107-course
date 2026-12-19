@@ -17,7 +17,8 @@ See [docs/methodology.md](docs/methodology.md) for the full approach.
 | Folder | Contents |
 |---|---|
 | [docs/](docs/) | Methodology, sources, AI use |
-| [research/](research/) | Source summaries by ACS area: start here |
+| [lessons/](lessons/) | Short lessons with diagrams, one per ACS area: start here |
+| [research/](research/) | Source summaries by ACS area, with every citation |
 | `01`–`05` | Cards for each ACS area (Regulations, Airspace, Weather, Loading & Performance, Operations) |
 | [06-practice-log/](06-practice-log/) | Practice-exam scores and misses → new cards |
 | [build/](build/) | Deck build script and card schema |
@@ -33,6 +34,7 @@ python build/build_deck.py   # → dist/part107.apkg
 
 - [x] Methodology and structure
 - [x] Research summaries (all five ACS areas)
+- [x] Lessons with diagrams (all five ACS areas)
 - [ ] Cards, area by area
 - [ ] Practice-exam tracking
 - [ ] Test result

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" width="720" height="280"><rect width="100%" height="100%" fill="#fff"/><style>text{font-family:Helvetica,Arial,sans-serif;fill:#222}.t{font-size:15px}.s{font-size:13px;fill:#555}.b{font-weight:bold}</style>
+<defs><marker id="u" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#c0392b"/></marker><marker id="d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#2471a3"/></marker></defs>
+<text x="360" y="20" text-anchor="middle" class="t b">Thunderstorm life cycle</text>
+<line x1="20" y1="230" x2="700" y2="230" stroke="#444" stroke-width="2"/>
+<!-- cumulus -->
+<path d="M70 200 q-10 -40 30 -50 q0 -50 40 -50 q40 0 40 50 q40 10 30 50 z" fill="#eef3f8" stroke="#7f8c8d" stroke-width="1.5"/>
+<line x1="120" y1="225" x2="120" y2="110" stroke="#c0392b" stroke-width="3" marker-end="url(#u)"/>
+<line x1="160" y1="225" x2="160" y2="120" stroke="#c0392b" stroke-width="3" marker-end="url(#u)"/>
+<text x="140" y="252" text-anchor="middle" class="t b">1. Cumulus</text><text x="140" y="270" text-anchor="middle" class="s">updrafts only</text>
+<!-- mature -->
+<path d="M270 200 q-15 -45 30 -55 q-5 -60 60 -80 l-30 -15 h170 l-35 15 q50 20 45 80 q45 10 30 55 z" fill="#d5dbe3" stroke="#566573" stroke-width="1.5"/>
+<line x1="320" y1="225" x2="320" y2="80" stroke="#c0392b" stroke-width="3" marker-end="url(#u)"/>
+<line x1="400" y1="70" x2="400" y2="225" stroke="#2471a3" stroke-width="3" marker-end="url(#d)"/>
+<line x1="400" y1="226" x2="450" y2="226" stroke="#2471a3" stroke-width="3" marker-end="url(#d)"/>
+<line x1="400" y1="226" x2="350" y2="226" stroke="#2471a3" stroke-width="3" marker-end="url(#d)"/>
+<path d="M430 120 l-10 25 h12 l-10 28" fill="none" stroke="#d4ac0d" stroke-width="3"/>
+<text x="370" y="252" text-anchor="middle" class="t b">2. Mature</text><text x="370" y="270" text-anchor="middle" class="s">up and downdrafts, rain begins, worst hazards</text>
+<!-- dissipating -->
+<path d="M560 200 q-10 -35 30 -40 q10 -30 50 -25 q40 -5 45 30 q30 10 15 35 z" fill="#eef3f8" stroke="#7f8c8d" stroke-width="1.5"/>
+<line x1="600" y1="150" x2="600" y2="225" stroke="#2471a3" stroke-width="3" marker-end="url(#d)"/>
+<line x1="645" y1="150" x2="645" y2="225" stroke="#2471a3" stroke-width="3" marker-end="url(#d)"/>
+<text x="620" y="252" text-anchor="middle" class="t b">3. Dissipating</text><text x="620" y="270" text-anchor="middle" class="s">downdrafts only</text>
+<text x="30" y="50" class="s"><tspan style="fill:#c0392b" class="b">red</tspan> = updraft</text><text x="30" y="68" class="s"><tspan style="fill:#2471a3" class="b">blue</tspan> = downdraft</text>
+</svg>
