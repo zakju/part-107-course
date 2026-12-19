@@ -1,6 +1,6 @@
 # Methodology
 
-**Goal:** pass the FAA Part 107 (UAG) knowledge test comfortably and keep the knowledge afterwards, using official sources and spaced repetition instead of memorizing question banks.
+How the course works toward its [goal](../README.md#goal): official sources and spaced repetition instead of memorizing question banks.
 
 ## Principles
 
@@ -24,11 +24,20 @@
 2. **Card:** write notes in `0X-<area>/cards.yaml`, tagged with ACS code and source.
 3. **Build:** `python build/build_deck.py` → import the `.apkg` into Anki.
 4. **Review** daily. Each ACS area is its own subdeck (`Part 107 Remote Pilot::01 Regulations` …); study the subdeck for the area you've covered.
-5. **Diagnose** weekly with a timed practice exam (outside Anki). Log misses in `06-practice-log/`, tag each by ACS code, and turn each miss into 1–2 new cards tagged `from-miss`.
+5. **Check** readiness with a timed practice exam (outside Anki) before booking the test.
 
 ## Ready criteria and measures
 
-See [How effectiveness is measured](../README.md#how-effectiveness-is-measured) in the README.
+See [How progress is measured](../README.md#how-progress-is-measured) in the README.
+
+## The experiment
+
+Can short lessons and a spaced-repetition deck built from primary sources, plus targeted practice exams, beat commercial study apps for passing the test *and* keeping the knowledge afterwards? The measures in the README answer it.
+
+## Open items
+
+- Chart image cards: need crops from current sectional files.
+- The test result and the six-month retention check: not recorded yet.
 
 ## Repo layout
 
@@ -40,6 +49,5 @@ lessons/                  short lessons with diagrams by ACS area
 03-weather/               ...Area III
 04-loading-performance/   ...Area IV
 05-operations/            ...Area V
-06-practice-log/          practice-exam misses → new cards
 build/                    deck build script
 ```

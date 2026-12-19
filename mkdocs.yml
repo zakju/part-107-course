@@ -1,0 +1,62 @@
+# Website for the course. Source pages are assembled by build/make_site.py.
+site_name: Part 107 Course
+site_description: Lessons for the FAA Part 107 Remote Pilot knowledge test, built from official FAA sources.
+site_url: https://zakju.github.io/part-107-course/
+repo_url: https://github.com/zakju/part-107-course
+repo_name: zakju/part-107-course
+edit_uri: edit/main/
+docs_dir: build/site_src
+site_dir: site
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.footer
+    - navigation.top
+    - search.highlight
+    - search.suggest
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+
+extra_css:
+  - stylesheets/extra.css
+
+nav:
+  - Home: README.md
+  - Lessons:
+      - Overview: lessons/README.md
+      - "I. Regulations": lessons/01-regulations.md
+      - "II. Airspace": lessons/02-airspace.md
+      - "III. Weather": lessons/03-weather.md
+      - "IV. Loading and performance": lessons/04-loading-performance.md
+      - "V. Operations": lessons/05-operations.md
+  - About:
+      - Methodology: docs/methodology.md
+      - Sources: docs/sources.md
+      - AI use: docs/ai-use.md
+      - Build: build/README.md
