@@ -1,8 +1,5 @@
 # 01-regulations — ACS Area I. Regulations
 
-1. Read the lesson [lessons/01-regulations.md](../lessons/01-regulations.md) and its linked primary sources.
-2. Write notes in [`cards.yaml`](cards.yaml) (schema: [build/README.md](../build/README.md)).
-3. Build the deck and study this area's subdeck in Anki.
+Anki cards for this test area, in [`cards.yaml`](cards.yaml). Read the lesson first: [lessons/01-regulations.md](../lessons/01-regulations.md), also on the [website](https://zakju.github.io/part-107-course/lessons/01-regulations/).
 
-Contents:
-- `cards.yaml`: notes for this area
+Card format: [build/README.md](../build/README.md).

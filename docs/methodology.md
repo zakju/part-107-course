@@ -1,6 +1,6 @@
 # Methodology
 
-**Goal:** pass the FAA Part 107 (UAG) knowledge test comfortably and keep the knowledge afterwards, using official sources and spaced repetition instead of memorizing question banks.
+How the course works toward its [goal](../README.md#goal): official sources and spaced repetition instead of memorizing question banks.
 
 ## Principles
 
@@ -28,7 +28,16 @@
 
 ## Ready criteria and measures
 
-See [How effectiveness is measured](../README.md#how-effectiveness-is-measured) in the README.
+See [How progress is measured](../README.md#how-progress-is-measured) in the README.
+
+## The experiment
+
+Can short lessons and a spaced-repetition deck built from primary sources, plus targeted practice exams, beat commercial study apps for passing the test *and* keeping the knowledge afterwards? The measures in the README answer it.
+
+## Open items
+
+- Chart image cards: need crops from current sectional files.
+- Practice-exam tracking, the test result and the six-month retention check: not recorded yet.
 
 ## Repo layout
 

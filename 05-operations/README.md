@@ -1,8 +1,5 @@
 # 05-operations — ACS Area V. Operations
 
-1. Read the lesson [lessons/05-operations.md](../lessons/05-operations.md) and its linked primary sources.
-2. Write notes in [`cards.yaml`](cards.yaml) (schema: [build/README.md](../build/README.md)).
-3. Build the deck and study this area's subdeck in Anki.
+Anki cards for this test area, in [`cards.yaml`](cards.yaml). Read the lesson first: [lessons/05-operations.md](../lessons/05-operations.md), also on the [website](https://zakju.github.io/part-107-course/lessons/05-operations/).
 
-Contents:
-- `cards.yaml`: notes for this area
+Card format: [build/README.md](../build/README.md).
