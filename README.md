@@ -2,6 +2,8 @@
 
 An Anki deck for the FAA Part 107 Remote Pilot (UAG) knowledge test, built from official FAA sources and organized by the [Airman Certification Standards](https://www.faa.gov/training_testing/testing/acs/uas_acs.pdf).
 
+**[Read the lessons as a website →](https://zakju.github.io/part-107-course/)** Search, dark mode, diagrams and collapsible self-check answers. How it is built: [build/README.md](build/README.md#website).
+
 ## Goal
 
 **Pass the FAA Part 107 Remote Pilot (UAG) knowledge test** comfortably, and keep the knowledge afterwards for real flying.

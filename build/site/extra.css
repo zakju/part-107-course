@@ -1,0 +1,13 @@
+/* Diagrams are drawn on white; keep them readable in dark mode. */
+.md-typeset img[src$=".svg"] {
+  background: #fff;
+  border-radius: 6px;
+  padding: 4px;
+  max-width: 100%;
+}
+/* The "Must know" quote box reads as a summary card. */
+.md-typeset blockquote {
+  border-left: 4px solid var(--md-accent-fg-color);
+  background: var(--md-code-bg-color);
+  padding: 0.4em 1em;
+}
