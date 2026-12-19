@@ -45,9 +45,11 @@ markdown_extensions:
 
 extra_css:
   - stylesheets/extra.css
+  - stylesheets/flashcards.css
 
 extra_javascript:
   - practice/metar-trainer.js
+  - javascripts/flashcards.js
 
 nav:
   - Overview: index.md
@@ -59,6 +61,7 @@ nav:
       - "V. Operations": lessons/05-operations.md
   - Practice:
       - METAR and TAF trainer: practice/metar-taf.md
+      - Flashcards: flashcards.md
   - About:
       - Methodology: docs/methodology.md
       - Sources: docs/sources.md

@@ -8,6 +8,7 @@ site shows into build/site_src/ (gitignored) and adapts them for MkDocs:
 - the lessons overview (lessons/README.md) is the home page; the repository README is not part of the site
 - <details> answer blocks become collapsible admonitions
 - the practice pages' scripts (practice/*.js) are copied next to them
+- the cards become the Flashcards page (build/flashcards.py)
 
 Then run:  mkdocs build   (or mkdocs serve for a live preview)
 """
@@ -15,6 +16,9 @@ import posixpath
 import re
 import shutil
 from pathlib import Path
+
+import flashcards
+from build_deck import AREAS
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "build" / "site_src"
@@ -71,6 +75,13 @@ def details_to_admonition(match):
     return f'??? success "{title}"\n\n{indented}\n'
 
 
+def flashcard_decks():
+    """The Anki deck's subdecks (build_deck.AREAS), in deck order, for the Flashcards page."""
+    return [{"path": [name], "lesson": flashcards.lesson_for(ROOT, area[:2]),
+             "notes": flashcards.load(ROOT / area / "cards.yaml"), "card_dir": ROOT / area}
+            for area, name in AREAS.items()]
+
+
 def main():
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -89,6 +100,11 @@ def main():
             shutil.copy2(src, dest)
     (OUT / "stylesheets").mkdir(exist_ok=True)
     shutil.copy2(ROOT / "build" / "site" / "extra.css", OUT / "stylesheets" / "extra.css")
+    shutil.copy2(ROOT / "build" / "site" / "flashcards.css", OUT / "stylesheets" / "flashcards.css")
+    (OUT / "javascripts").mkdir(exist_ok=True)
+    shutil.copy2(ROOT / "build" / "site" / "flashcards.js", OUT / "javascripts" / "flashcards.js")
+    n = flashcards.write(OUT, flashcard_decks())
+    print(f"{n} flashcards written to {OUT.relative_to(ROOT)}/flashcards.md")
     print(f"{len(pages)} pages written to {OUT.relative_to(ROOT)}")
 
 
