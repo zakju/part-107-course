@@ -45,13 +45,11 @@ markdown_extensions:
 
 extra_css:
   - stylesheets/extra.css
-  - stylesheets/flashcards.css
 
 extra_javascript:
   - practice/metar-trainer.js
   - practice/sectional-figures.js
   - practice/sectional-trainer.js
-  - javascripts/flashcards.js
 
 nav:
   - Home: index.md
