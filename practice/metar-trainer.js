@@ -5,7 +5,7 @@
  * the learner; the same parser decodes both, and the questions are built from what it finds.
  * Code meanings follow the PHAK, chapter 13, and the Aviation Weather Handbook (FAA-H-8083-28).
  *
- * Licensed CC BY-NC-ND 4.0, like the rest of the course.
+ * Licensed MIT, like the rest of the course's code (see LICENSE).
  */
 (function () {
   "use strict";

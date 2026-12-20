@@ -54,6 +54,6 @@ The deck has one subdeck per test area, `01 Regulations` to `05 Operations`, in 
 
 ## License
 
-Original work licensed [CC BY-NC-ND 4.0](LICENSE): free to study and share unchanged with credit, not for commercial use or modified versions. Official sources stay public domain.
+Free and open: content is licensed [CC BY-SA 4.0](LICENSE) and code [MIT](LICENSE). Both allow sharing, changing and reuse, including commercial, with credit; adapted content must keep the same license. Official sources stay public domain.
 
 *Study aid only, not legal advice. 14 CFR is authoritative. Drafted with AI assistance ([docs/ai-use.md](docs/ai-use.md)).*

@@ -12,7 +12,7 @@
  *   Questions  exam-style questions about the figure, answered by reading the chart
  *   Legend     chart symbols without a chart
  *
- * Licensed CC BY-NC-ND 4.0, like the rest of the course.
+ * Licensed MIT, like the rest of the course's code (see LICENSE).
  */
 (function () {
   "use strict";

@@ -22,8 +22,8 @@ The repository is public, so nothing goes in that could be used against the owne
 
 - No FAA registration, Remote ID or certificate numbers, account names, addresses, locations or other personal information
   - Exception (owner's decision, 2026-12-20): the "free resource" note on the website's home page (`lessons/README.md`) credits the owner by the GitHub handle `zakju`. This applies to that note only; it replaced the anonymous "its author".
-- Third-party material is linked, not copied, unless it is a U.S. government work or its license allows it, with the source credited
-- All original work is licensed CC BY-NC-ND 4.0; see [LICENSE](LICENSE).
+- Third-party material is linked, not copied, unless it is a U.S. government work or its license allows it: public domain, CC0, CC BY or CC BY-SA for content; MIT, BSD, Apache or similar for code, with the source credited. Non-commercial (NC) or no-derivatives (ND) material is linked only
+- Original content is licensed CC BY-SA 4.0 and code MIT; see [LICENSE](LICENSE). (Owner's decision, 2026-12-20, so the courses are free and open and can reuse other open material; it replaced CC BY-NC-ND 4.0.)
 
 ## Repository-specific rules
 

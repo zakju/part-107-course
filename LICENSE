@@ -1,22 +1,42 @@
 Copyright (c) 2026 zakju
 
-All original work in this repository (lessons, cards, diagrams,
-documents and code, including build/) is licensed under the
-Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International
-License (CC BY-NC-ND 4.0).
+This repository uses two licenses.
 
-It may be read, used and shared in unchanged form, provided that:
-  - appropriate credit is given to this repository, with a link to the
-    license;
-  - it is not used for commercial purposes, including selling it or
-    anything made from it;
-  - no modified versions or works based on it are distributed.
+CONTENT: lessons, Anki cards, diagrams, documents and website pages, including
+the practice pages, is licensed under the Creative Commons
+Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
+It may be shared and adapted for any purpose, including commercially,
+provided that credit is given with a link to the license, changes are
+indicated, and adapted versions are shared under the same license.
+Summary: https://creativecommons.org/licenses/by-sa/4.0/
+Legal code: https://creativecommons.org/licenses/by-sa/4.0/legalcode
 
-Summary: https://creativecommons.org/licenses/by-nc-nd/4.0/
-Full legal text: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+CODE: the source code in build/, practice/*.js and .github/, is licensed under the
+MIT License, below.
 
-The license covers only the original work. 14 CFR, the Airman Certification
-Standards and other FAA publications are U.S. government works and are not
-covered by this license. Sources are listed in docs/sources.md.
+The FAA chart figures in practice/charts/ are U.S. government works in the public
+domain; see docs/sources.md.
 
-This license was chosen on 2026-12-19; the repository had no license before.
+-------------------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2026 zakju
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
