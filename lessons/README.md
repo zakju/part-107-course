@@ -4,7 +4,7 @@
 
 Five lessons for passing the FAA Part 107 Remote Pilot knowledge test, one for each area of the Airman Certification Standards (ACS), plus practice tools for the skills the test checks most: reading weather reports and sectional charts. Everything is built from 14 CFR Part 107, the ACS and other FAA publications.
 
-> **A free resource for learners.** This course is free to use, made to help people learn to fly drones safely and pass the Part 107 test. Its author created it with AI: Claude (Anthropic) drafted the lessons, diagrams and practice tools from the official FAA sources, and the author set the scope, the study method and what goes in the deck, and reviews each lesson while studying it. [AI use](../docs/ai-use.md) gives the details and how to report an error.
+> **A free resource for learners.** This course is free to use, made to help people learn to fly drones safely and pass the Part 107 test. Created by zakju using AI: Claude (Anthropic) drafted the lessons, diagrams and practice tools from the official FAA sources, and zakju set the scope, the study method and what goes in the deck, and reviews each lesson while studying it. [AI use](../docs/ai-use.md) gives the details and how to report an error.
 
 ## How to study
 
