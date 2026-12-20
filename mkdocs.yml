@@ -54,7 +54,7 @@ extra_javascript:
   - javascripts/flashcards.js
 
 nav:
-  - Overview: index.md
+  - Home: index.md
   - Lessons:
       - "I. Regulations": lessons/01-regulations.md
       - "II. Airspace": lessons/02-airspace.md
