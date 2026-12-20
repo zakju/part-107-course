@@ -20,6 +20,7 @@ All primary sources are U.S. government works. Listed in order of authority; whe
 - FAA UAG sample questions: [PDF](https://www.faa.gov/sites/faa.gov/files/training_testing/testing/test_questions/uag_questions.pdf). Use for readiness checks only, never as cards.
 - Current VFR sectional charts (source of chart-card crops): [FAA VFR charts](https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/vfr/)
 - Real METARs/TAFs (source of decode cards): [aviationweather.gov](https://aviationweather.gov)
+- Testing supplement Figures 20, 21 and 25 (source of the [sectional chart trainer](../practice/sectional-chart.md) charts): source 3 above
 
 ## Test changes to track
 

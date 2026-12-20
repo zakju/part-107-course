@@ -36,3 +36,47 @@
 .wxt-feedback { font-size: 0.85em; margin-top: 0.3em; }
 .wxt-feedback code { margin-right: 0.3em; }
 .wxt-unknown td { opacity: 0.6; font-style: italic; }
+/* Sectional chart trainer (practice/sectional-trainer.js) */
+.sct-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5em; }
+.sct-tabs, .sct-actions, .sct-zoom, .sct-choices { display: flex; flex-wrap: wrap; gap: 0.5em; margin: 0.6em 0; }
+.md-typeset .sct .md-button { margin: 0; padding: 0.35em 1.1em; font-size: 0.8rem; cursor: pointer; }
+.md-typeset .sct .sct-choice { text-align: left; font-weight: 500; }
+.md-typeset .sct .sct-choice.sct-good { border-color: #2e7d32; background: rgba(46, 125, 50, 0.15); color: inherit; }
+.md-typeset .sct .sct-choice.sct-bad { border-color: #c62828; background: rgba(198, 40, 40, 0.15); color: inherit; }
+.sct select, .sct input[type="text"] {
+  font: inherit; color: var(--md-default-fg-color); background: var(--md-default-bg-color);
+  border: 1px solid var(--md-default-fg-color--lighter); border-radius: 4px; padding: 0.3em 0.5em; max-width: 100%;
+}
+.sct-score { font-weight: 600; }
+.sct-chart { position: relative; }
+.sct-view {
+  position: relative; overflow: hidden; height: min(70vh, 640px); background: #dfe6ea;
+  border: 1px solid var(--md-default-fg-color--lightest); border-radius: 6px;
+  touch-action: none; cursor: grab; user-select: none;
+}
+.sct-view:active { cursor: grabbing; }
+@media (max-width: 600px) { .sct-view { height: 55vh; } }
+.sct-view:focus-visible { outline: 2px solid var(--md-accent-fg-color); }
+.sct-stage { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+.md-typeset .sct-img { display: block; max-width: none; pointer-events: none; }
+.sct-overlay { position: absolute; left: 0; top: 0; overflow: visible; pointer-events: none; }
+.sct-mark { fill: none; stroke-width: calc(3px / var(--sct-scale, 1)); }
+.sct-hot { stroke: rgba(255, 145, 0, 0.9); stroke-dasharray: calc(8px / var(--sct-scale, 1)) calc(5px / var(--sct-scale, 1)); }
+.sct-target { stroke: #ff6d00; fill: rgba(255, 109, 0, 0.12); stroke-width: calc(4px / var(--sct-scale, 1)); }
+.sct-mark.sct-good { stroke: #2e7d32; fill: rgba(46, 125, 50, 0.15); stroke-width: calc(4px / var(--sct-scale, 1)); }
+.sct-mark.sct-bad { stroke: #c62828; fill: rgba(198, 40, 40, 0.12); }
+.sct-dot.sct-bad { fill: #c62828; stroke: #fff; stroke-width: 2; }
+.sct-full { position: fixed; inset: 0; z-index: 10; background: var(--md-default-bg-color); padding: 0.5em; display: flex; flex-direction: column; }
+.sct-full .sct-view { flex: 1; height: auto; }
+.sct-panel { margin-top: 0.4em; }
+.sct-prompt { font-weight: 600; font-size: 1.05em; }
+.sct-counter, .sct-credit, .sct-ref { font-size: 0.8em; opacity: 0.8; }
+.sct-ok { color: #2e7d32; font-weight: 600; }
+.sct-no { color: #c62828; font-weight: 600; }
+.sct-answer input { width: 12em; }
+.sct-check { display: block; margin: 0.4em 0; }
+.sct-symbol svg { background: #fff; border-radius: 6px; border: 1px solid var(--md-default-fg-color--lightest); }
+.sct-sheet { display: grid; grid-template-columns: repeat(auto-fill, minmax(9em, 1fr)); gap: 0.8em; margin-top: 1em; }
+.md-typeset .sct-sheet figure { margin: 0; text-align: center; }
+.sct-sheet svg { background: #fff; border-radius: 6px; }
+.md-typeset .sct-sheet figcaption { font-size: 0.75em; margin-top: 0.2em; max-width: none; }

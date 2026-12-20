@@ -7,7 +7,7 @@ site shows into build/site_src/ (gitignored) and adapts them for MkDocs:
 - links to a folder point to that folder's README
 - the lessons overview (lessons/README.md) is the home page; the repository README is not part of the site
 - <details> answer blocks become collapsible admonitions
-- the practice pages' scripts (practice/*.js) are copied next to them
+- the practice pages' scripts (practice/*.js) and chart images (practice/charts/) are copied next to them
 - the cards become the Flashcards page (build/flashcards.py)
 
 Then run:  mkdocs build   (or mkdocs serve for a live preview)
@@ -31,7 +31,7 @@ PAGES = [
     "docs/*.md",
     "build/README.md",
 ]
-ASSETS = ["lessons/images/*.svg", "practice/*.js"]
+ASSETS = ["lessons/images/*.svg", "practice/*.js", "practice/charts/*.jpg"]
 
 LINK = re.compile(r"(\]\()([^)\s]+)(\))")
 DETAILS = re.compile(
