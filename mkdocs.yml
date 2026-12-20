@@ -65,7 +65,6 @@ nav:
       - Flashcards: flashcards.md
   - Taking the test: docs/taking-the-test.md
   - About:
-      - Methodology: docs/methodology.md
       - Sources: docs/sources.md
       - AI use: docs/ai-use.md
       - Build: build/README.md

@@ -12,8 +12,6 @@ Five lessons for passing the FAA Part 107 Remote Pilot knowledge test, one for e
 2. **Practice and review:** use the trainers below for weather and charts, and review the area on the [Flashcards](https://zakju.github.io/part-107-course/flashcards/) page or in the [Anki deck](../README.md#how-to-study).
 3. **Check readiness** with a timed practice exam before [booking the test](../docs/taking-the-test.md) ([ready criteria](../README.md#how-progress-is-measured)).
 
-The full workflow is in the [methodology](../docs/methodology.md).
-
 ## The lessons
 
 <div class="grid cards" markdown>

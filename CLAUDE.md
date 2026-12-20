@@ -28,5 +28,5 @@ The repository is public, so nothing goes in that could be used against the owne
 ## Repository-specific rules
 
 - **Official sources first:** 14 CFR Part 107, the ACS and FAA publications are the primary sources; link them on the cards and in the lessons.
-- **No multiple-choice question banks in the deck;** practice exams stay outside Anki ([methodology](docs/methodology.md#principles)).
+- **No multiple-choice question banks in the deck;** recognizing answer strings isn't knowledge, so practice exams stay outside Anki.
 - **Cards** live in each area's `0X-<area>/cards.yaml`, tagged with an ACS code and a source; `build/build_deck.py` builds the deck.

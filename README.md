@@ -33,7 +33,7 @@ The website has the five lessons with diagrams, search, dark mode and self-check
 | [lessons/](lessons/README.md) | The lessons (the website's source) |
 | [practice/](practice/) | The METAR and TAF trainer and the sectional chart trainer (pages, scripts and chart images) |
 | `01`–`05` | Anki cards for each test area |
-| [docs/](docs/methodology.md) | Methodology, sources, AI use, [taking the test](docs/taking-the-test.md) |
+| [docs/](docs/) | [Sources](docs/sources.md), [AI use](docs/ai-use.md), [taking the test](docs/taking-the-test.md) |
 | [build/](build/README.md) | Deck and website build |
 
 ## License

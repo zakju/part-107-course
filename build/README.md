@@ -34,6 +34,8 @@ Type-specific fields:
 | `chart` | `image`, `question`, `answer`, `chart` | `image` is relative to the area folder (e.g. `charts/x.png`); `chart` = sectional name + edition |
 | `decode` | `raw`, `question`, `answer`, `origin` | `raw` is a real METAR/TAF; `origin` = where and when it was pulled |
 
+Chart and decode cards use many different real examples per skill, so the skill is learned rather than particular cards. The deck has no chart cards yet; they need crops from current sectional chart files.
+
 ## Tags added automatically
 
 - `ACS::<code>`: filter by test area/task in the browser
