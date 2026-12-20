@@ -5,7 +5,7 @@ Lessons and an Anki deck for the FAA Part 107 Remote Pilot knowledge test, organ
 ## Working rules
 
 - **Commits:** author `zakju <366307772+zakju@users.noreply.github.com>`; end every commit message with `Co-authored-by: Claude <noreply@anthropic.com>`.
-- **Pushing:** commit locally, then wait. Push only when the owner says "push".
+- **Pushing:** commit locally, then wait. When the owner says "push", push the commits straight to `main`, with no pull request and no manual merge, so the site deploys. (Owner's decision, 2026-12-20; it replaced pushing a branch and opening a pull request for the owner to merge.)
 - **Records are the owner's:** log only what the owner reported or what a source states. Never fill in practice-exam scores, test results or retention figures that weren't given; write "Not recorded" instead.
 - **Decisions change:** when the owner revises a decision, update every place that states it and note what it replaced. Don't add tools, topics or options the owner hasn't considered.
 
