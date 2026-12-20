@@ -20,6 +20,12 @@
     b.addEventListener("click", onClick);
     return b;
   }
+  function plain(label, cls, onClick) {
+    var b = el("button", cls, label);
+    b.type = "button";
+    b.addEventListener("click", onClick);
+    return b;
+  }
   function typeset(node) {
     // Pages with MathJax (pymdownx.arithmatex) typeset only elements with the arithmatex class.
     if (window.MathJax && MathJax.startup && MathJax.startup.promise) {
@@ -41,100 +47,114 @@
     try { localStorage.setItem(STORE, JSON.stringify(s)); } catch (e) { /* private mode */ }
   }
 
-  // Lesson picker
+  // Deck picker: one tile per deck, grouped under its parent deck when there is one.
   function picker() {
     var s = saved(), chosen = s.groups || data.groups.map(function (g) { return g.key; });
+    var order = s.shuffle === false ? "order" : "shuffle";
+    var tiles = [], sections = [];
     root.innerHTML = "";
-    var form = el("form", "fc-picker");
-    var list = el("div", "fc-groups");
-    var boxes = [], parent = null;
-    function checkbox(checked, onChange) {
-      var box = el("input");
-      box.type = "checkbox";
-      box.checked = checked;
-      box.addEventListener("change", onChange);
-      return box;
-    }
-    function syncParent(p) {
-      var on = p.children.filter(function (b) { return b.checked; }).length;
-      p.box.checked = on > 0 && on === p.children.length;
-      p.box.indeterminate = on > 0 && on < p.children.length;
-    }
-    data.groups.forEach(function (g) {
-      // Subdecks two levels deep sit under their parent deck, which toggles them all.
-      if (g.path.length > 1 && (!parent || parent.name !== g.path[0])) {
-        var block = el("div", "fc-parent");
-        var head = el("label", "fc-group fc-parent-name");
-        var p = { name: g.path[0], children: [], list: el("div", "fc-children") };
-        p.box = checkbox(false, function () {
-          p.children.forEach(function (b) { b.checked = p.box.checked; });
-          count();
-        });
-        head.appendChild(p.box);
-        head.appendChild(document.createTextNode(" " + g.path[0]));
-        block.appendChild(head);
-        block.appendChild(p.list);
-        list.appendChild(block);
-        parent = p;
-      } else if (g.path.length === 1) {
-        parent = null;
-      }
-      var label = el("label", "fc-group" + (g.cards.length ? "" : " fc-empty"));
-      var box = checkbox(chosen.indexOf(g.key) >= 0 && g.cards.length > 0, count);
-      box.value = g.key;
-      box.disabled = !g.cards.length;
-      label.appendChild(box);
-      label.appendChild(document.createTextNode(" " + g.path[g.path.length - 1] + " "));
-      label.appendChild(el("span", "fc-muted", "(" + g.cards.length + ")"));
-      if (parent) {
-        if (!box.disabled) parent.children.push(box);
-        box.parentDeck = parent;
-        parent.list.appendChild(label);
-      } else {
-        list.appendChild(label);
-      }
-      boxes.push(box);
-    });
-    var all = el("div", "fc-row");
-    all.appendChild(button("All", "fc-small", function () { set(true); }));
-    all.appendChild(button("None", "fc-small", function () { set(false); }));
-    var mix = el("label", "fc-group");
-    var shuf = el("input");
-    shuf.type = "checkbox";
-    shuf.checked = s.shuffle !== false;
-    mix.appendChild(shuf);
-    mix.appendChild(document.createTextNode(" Shuffle"));
-    var start = button("Start", "md-button--primary", function () {});
-    start.type = "submit";
-    form.appendChild(all);
-    form.appendChild(list);
-    form.appendChild(mix);
-    form.appendChild(el("div", "fc-row")).appendChild(start);
-    root.appendChild(form);
+    var box = el("div", "fc-picker");
 
-    function picked() { return boxes.filter(function (b) { return b.checked; }).map(function (b) { return b.value; }); }
-    function set(v) { boxes.forEach(function (b) { if (!b.disabled) b.checked = v; }); count(); }
-    function count() {
-      var keys = picked(), n = 0;
-      boxes.forEach(function (b) { if (b.parentDeck) syncParent(b.parentDeck); });
-      data.groups.forEach(function (g) { if (keys.indexOf(g.key) >= 0) n += g.cards.length; });
-      start.innerHTML = n ? "Start (" + n + " cards)" : "Start";
+    var head = el("div", "fc-toolbar");
+    head.appendChild(el("span", "fc-toolbar-title", "Choose decks"));
+    head.appendChild(el("span", "fc-spacer"));
+    head.appendChild(plain("Select all", "fc-link", function () { set(tiles, true); }));
+    head.appendChild(plain("Clear", "fc-link", function () { set(tiles, false); }));
+    box.appendChild(head);
+
+    var grid = null, section = null;
+    data.groups.forEach(function (g) {
+      if (g.path.length > 1 && (!section || section.name !== g.path[0])) {
+        section = { name: g.path[0], tiles: [] };
+        var wrap = el("section", "fc-section");
+        var bar = el("div", "fc-section-head");
+        bar.appendChild(el("h3", "", ""));
+        bar.firstChild.textContent = g.path[0];
+        section.count = el("span", "fc-muted");
+        bar.appendChild(section.count);
+        bar.appendChild(el("span", "fc-spacer"));
+        section.toggle = plain("Select all", "fc-link", (function (sec) {
+          return function () { set(sec.tiles, !allOn(sec.tiles)); };
+        })(section));
+        bar.appendChild(section.toggle);
+        wrap.appendChild(bar);
+        grid = el("div", "fc-tiles");
+        wrap.appendChild(grid);
+        box.appendChild(wrap);
+        sections.push(section);
+      } else if (g.path.length === 1 && (section || !grid)) {
+        section = null;
+        grid = el("div", "fc-tiles");
+        box.appendChild(grid);
+      }
+      var name = g.path[g.path.length - 1], m = /^(\d+)\s+(.*)$/.exec(name);
+      var t = el("button", "fc-tile");
+      t.type = "button";
+      t.group = g;
+      t.appendChild(el("span", "fc-tile-num", m ? m[1] : ""));
+      var text = el("span", "fc-tile-text");
+      text.appendChild(el("span", "fc-tile-name"));
+      text.firstChild.textContent = m ? m[2] : name;
+      text.appendChild(el("span", "fc-tile-count", g.cards.length ? g.cards.length + (g.cards.length === 1 ? " card" : " cards") : "No cards"));
+      t.appendChild(text);
+      t.appendChild(el("span", "fc-tick", "&#10003;"));
+      t.disabled = !g.cards.length;
+      t.on = !t.disabled && chosen.indexOf(g.key) >= 0;
+      t.addEventListener("click", function () { t.on = !t.on; update(); });
+      grid.appendChild(t);
+      tiles.push(t);
+      if (section) section.tiles.push(t);
+    });
+
+    var foot = el("div", "fc-startbar");
+    var seg = el("div", "fc-seg");
+    seg.setAttribute("role", "group");
+    seg.setAttribute("aria-label", "Card order");
+    var opts = [["shuffle", "Shuffled"], ["order", "Deck order"]].map(function (o) {
+      var b = plain(o[1], "", function () { order = o[0]; update(); });
+      b.value = o[0];
+      seg.appendChild(b);
+      return b;
+    });
+    foot.appendChild(seg);
+    foot.appendChild(el("span", "fc-spacer"));
+    var summary = el("span", "fc-summary");
+    foot.appendChild(summary);
+    var start = button("Start", "md-button--primary", begin);
+    foot.appendChild(start);
+    box.appendChild(foot);
+    root.appendChild(box);
+
+    function usable(list) { return list.filter(function (t) { return !t.disabled; }); }
+    function allOn(list) { return usable(list).every(function (t) { return t.on; }); }
+    function set(list, v) { usable(list).forEach(function (t) { t.on = v; }); update(); }
+    function picked() { return tiles.filter(function (t) { return t.on; }); }
+    function update() {
+      tiles.forEach(function (t) { t.setAttribute("aria-pressed", t.on ? "true" : "false"); });
+      opts.forEach(function (b) { b.setAttribute("aria-pressed", b.value === order ? "true" : "false"); });
+      sections.forEach(function (sec) {
+        var on = sec.tiles.filter(function (t) { return t.on; }).length;
+        sec.count.textContent = on + " of " + sec.tiles.length + " selected";
+        sec.toggle.textContent = allOn(sec.tiles) ? "Clear" : "Select all";
+      });
+      var p = picked(), n = 0;
+      p.forEach(function (t) { n += t.group.cards.length; });
+      summary.textContent = n ? n + (n === 1 ? " card" : " cards") + " from " + p.length + (p.length === 1 ? " deck" : " decks") : "No decks selected";
       start.disabled = !n;
     }
-    count();
-    form.addEventListener("submit", function (ev) {
-      ev.preventDefault();
-      var keys = picked();
-      save({ groups: keys, shuffle: shuf.checked });
+    update();
+
+    function begin() {
+      var p = picked();
+      save({ groups: p.map(function (t) { return t.group.key; }), shuffle: order === "shuffle" });
       queue = [];
-      data.groups.forEach(function (g) {
-        if (keys.indexOf(g.key) < 0) return;
-        g.cards.forEach(function (c) { queue.push({ card: c, group: g }); });
+      p.forEach(function (t) {
+        t.group.cards.forEach(function (c) { queue.push({ card: c, group: t.group }); });
       });
-      if (shuf.checked) shuffle(queue);
+      if (order === "shuffle") shuffle(queue);
       done = 0; again = 0;
       next();
-    });
+    }
   }
 
   // Review
