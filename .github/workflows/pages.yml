@@ -1,4 +1,5 @@
-# Builds the course website with MkDocs and publishes it to GitHub Pages on every push to main.
+# Checks the links and the deck, builds the course website with MkDocs and publishes it to
+# GitHub Pages on every push to main.
 name: Website
 
 on:
@@ -24,6 +25,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install "mkdocs-material>=9.5" -r build/requirements.txt
+      - run: python build/check_links.py
+      - run: python build/build_deck.py
       - run: python build/make_site.py
       - run: mkdocs build --strict
       - uses: actions/upload-pages-artifact@v3

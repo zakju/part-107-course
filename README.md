@@ -2,29 +2,45 @@
 
 Lessons and an Anki deck for passing the FAA Part 107 Remote Pilot (UAG) knowledge test.
 
-## 👉 [Open the course website](https://zakju.github.io/part-107-course/)
+## 📖 [Open the course website](https://zakju.github.io/part-107-course/)
 
-The website has the five lessons with diagrams, search, dark mode and self-check questions, plus a [METAR and TAF trainer](https://zakju.github.io/part-107-course/practice/metar-taf/) for decoding weather reports and a [sectional chart trainer](https://zakju.github.io/part-107-course/practice/sectional-chart/) on the testing supplement's chart figures.
+The website has the five lessons with diagrams, search, dark mode and self-check questions, plus a [METAR and TAF trainer](https://zakju.github.io/part-107-course/practice/metar-taf/) for decoding weather reports and a [sectional chart trainer](https://zakju.github.io/part-107-course/practice/sectional-chart/) on the testing supplement's chart figures. Its home page explains [how to study](https://zakju.github.io/part-107-course/#how-to-study); the Anki settings are under [Using the deck](#using-the-deck).
 
 ## Goal
 
 **Pass the Part 107 knowledge test** comfortably and keep the knowledge for real flying.
 
-## How to study
-
-1. **Read** a lesson on the [website](https://zakju.github.io/part-107-course/), one per test area: Regulations, Airspace, Weather, Loading and performance, Operations.
-2. **Drill** the same area in Anki. Build the deck with `pip install -r build/requirements.txt && python build/build_deck.py`, then import `dist/part107.apkg`.
-3. **Check** readiness with a timed practice exam before booking the test.
-
 ## How progress is measured
 
-**Ready to book the test** when all three hold: 85% or more on two unseen practice exams in a row, chart drills passed on unseen charts, and 90% or more mature-card retention in Anki.
+The course's [ready criteria](docs/taking-the-test.md#1-before-booking) decide when to book the test. Results are recorded here as they come in.
 
-| Measure | Shows |
-|---|---|
-| Anki retention and review time | How much study the course costs |
-| Final test score against the national average | Whether the course beat the typical candidate |
-| A fresh practice exam 6 months later | Whether the knowledge lasted |
+| Measure | Shows | Result |
+|---|---|---|
+| Anki retention and review time | How much study the course costs | Not recorded |
+| Final test score against the national average | Whether the course beat the typical candidate | Not recorded |
+| A fresh practice exam 6 months later | Whether the knowledge lasted | Not recorded |
+
+## Get the deck
+
+```sh
+pip install -r build/requirements.txt
+python build/build_deck.py       # → dist/part107.apkg
+```
+
+Import the `.apkg` into Anki. Importing a newer build keeps the review history. Details are in [docs/build.md](docs/build.md).
+
+## Using the deck
+
+The deck has one subdeck per test area, `01 Regulations` to `05 Operations`, in lesson order.
+
+**Settings** (Deck options for the *Part 107 Remote Pilot* deck):
+
+- New cards/day: **20**. The deck is about 350 cards, so this introduces everything in under three weeks.
+- Maximum reviews/day: 9999 (never let reviews pile up).
+- FSRS on, desired retention **0.90**, since the goal includes keeping the knowledge for real flying.
+- New card order: *deck order*, so the areas come in lesson order.
+
+**Routine:** read an area's lesson before starting its subdeck, clear reviews before new cards, and practise weather reports and charts in the trainers rather than on cards. To study one area only, click its subdeck in Anki.
 
 ## In this repository
 
@@ -32,9 +48,9 @@ The website has the five lessons with diagrams, search, dark mode and self-check
 |---|---|
 | [lessons/](lessons/README.md) | The lessons (the website's source) |
 | [practice/](practice/) | The METAR and TAF trainer and the sectional chart trainer (pages, scripts and chart images) |
-| `01`–`05` | Anki cards for each test area |
-| [docs/](docs/) | [Sources](docs/sources.md), [AI use](docs/ai-use.md), [taking the test](docs/taking-the-test.md) |
-| [build/](build/README.md) | Deck and website build |
+| `01`–`05` | Anki cards for each test area, in `cards.yaml` |
+| [docs/](docs/) | [Taking the test](docs/taking-the-test.md), [sources](docs/sources.md), [AI use](docs/ai-use.md), [build](docs/build.md) |
+| [build/](build/) | Deck and website build scripts |
 
 ## License
 

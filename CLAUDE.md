@@ -14,7 +14,7 @@ Lessons and an Anki deck for the FAA Part 107 Remote Pilot knowledge test, organ
 - **No first person** anywhere in the repository (no "I", "my", "we", "our"). Write in plain, professional third person.
 - **One fact, one place:** state each fact once and link to it elsewhere; avoid repeating content across files.
 - **Cite sources** for every lesson and card, using [docs/sources.md](docs/sources.md).
-- Before committing, check that every relative link resolves and that no file contradicts another.
+- Before committing, check that every relative link resolves (`python build/check_links.py`) and that no file contradicts another.
 
 ## Publishing safely
 

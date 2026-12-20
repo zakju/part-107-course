@@ -4,8 +4,6 @@ ACS Area III, tasks UA.III.A–B. Read this before the cards in [03-weather/](..
 
 **After this lesson you can:** decode a METAR and a TAF, find the ceiling, explain why hot, high and humid air hurts performance, tell stable from unstable air, and name the stages of a thunderstorm.
 
-Facts marked † still need a page check ([why](README.md#sources-and-accuracy)).
-
 Decoding reports is a skill: practise on many reports, not one example. The [METAR and TAF trainer](../practice/metar-taf.md) checks each decode, with practice reports or real ones from [aviationweather.gov](https://aviationweather.gov).
 
 Primary sources: [Remote Pilot Study Guide](https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf) chs. 3–4 (pp. 15–28) · [PHAK Ch. 13 Weather Services](https://www.faa.gov/sites/faa.gov/files/15_phak_ch13.pdf) · Aviation Weather Handbook (FAA-H-8083-28)
@@ -16,7 +14,7 @@ Primary sources: [Remote Pilot Study Guide](https://www.faa.gov/sites/faa.gov/fi
 - **TAF:** the forecast for about a **5 SM** radius around an airport, valid **24 or 30 hours**, issued at **00, 06, 12 and 18Z**.
 - **ASOS/AWOS:** automated stations. They **don't report clouds above 12,000 ft**.
 - **Briefings:** Flight Service at 1-800-WX-BRIEF, and NOAA aviation weather products.
-- **Weather charts** † show the big picture: the surface analysis chart shows fronts and pressure systems, and prognostic charts forecast them. Radar shows where precipitation and storms are now.
+- **Weather charts** show the big picture: the surface analysis chart shows fronts and pressure systems, and prognostic charts forecast them (PHAK, FAA-H-8083-25C, pp. 13-13 to 13-15). Radar shows where precipitation and storms are now.
 
 Sources: study guide pp. 15–19; PHAK pp. 13-2 to 13-9.
 
@@ -119,7 +117,7 @@ A thunderstorm needs **moisture, unstable air and a lifting force** (heating, a 
 | **Mature** | Updrafts **and** downdrafts; rain begins; gust front, hail, lightning and tornadoes peak |
 | **Dissipating** | **Downdrafts** dominate |
 
-Don't fly near rapidly building cumulus clouds (study guide pp. 26–27). Lightning and hail can strike miles from the storm itself, and tornadoes come from the most violent ones. †
+Don't fly near rapidly building cumulus clouds (study guide pp. 26–27). Thunderstorms can produce large hail, damaging lightning and tornadoes (study guide p. 25), and hail can fall in clear air several miles from the storm clouds (PHAK, FAA-H-8083-25C, p. 12-25).
 
 ## 8. Fog, frost and ice (UA.III.B K1g, K1i–j)
 

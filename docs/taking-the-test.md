@@ -21,7 +21,7 @@ Pilots who already hold a Part 61 pilot certificate with a current flight review
 
 1. **Check eligibility for the certificate:** at least 16, able to read, speak, write and understand English, and in a physical and mental condition to fly safely ([§107.61](https://www.ecfr.gov/current/title-14/section-107.61)).
 2. **Get an FAA Tracking Number (FTN)** by creating a profile in [IACRA](https://iacra.faa.gov/IACRA/), the FAA's certification website. The FTN is needed to register for the test ([FAA](https://www.faa.gov/uas/commercial_operators/become_a_drone_pilot/)).
-3. **Be ready.** This course's ready criteria are in the [README](../README.md#how-progress-is-measured).
+3. **Be ready.** This course's ready criteria: all three of 85% or more on two unseen practice exams in a row, chart drills passed on unseen charts, and 90% or more mature-card retention in Anki. Practice exams only check readiness; studying happens in the lessons, the trainers and the deck.
 
 ## 2. Booking
 

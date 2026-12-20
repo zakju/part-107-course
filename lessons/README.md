@@ -9,8 +9,8 @@ Five lessons for passing the FAA Part 107 Remote Pilot knowledge test, one for e
 ## How to study
 
 1. **Read a lesson.** Each starts with what it teaches, works through examples in the style of test questions, and ends with a must-know summary and five self-check questions.
-2. **Practice and review:** use the trainers below for weather and charts, and review the area on the [Flashcards](https://zakju.github.io/part-107-course/flashcards/) page or in the [Anki deck](../README.md#how-to-study).
-3. **Check readiness** with a timed practice exam before [booking the test](../docs/taking-the-test.md) ([ready criteria](../README.md#how-progress-is-measured)).
+2. **Practice and review:** use the trainers below for weather and charts, and review the area on the [Flashcards](https://zakju.github.io/part-107-course/flashcards/) page or in the [Anki deck](../README.md#using-the-deck).
+3. **Check readiness** with timed practice exams before [booking the test](../docs/taking-the-test.md) ([ready criteria](../docs/taking-the-test.md#1-before-booking)).
 
 ## The lessons
 
@@ -86,4 +86,4 @@ Five lessons for passing the FAA Part 107 Remote Pilot knowledge test, one for e
 
 [License: CC BY-NC-ND 4.0](../LICENSE). A study aid only, not legal advice.
 
-The diagrams are SVG files in [images/](images/), editable as text. Each area's cards are in its folder, `01-regulations/` to `05-operations/`. <!-- repo-only -->
+The diagrams are SVG files in [images/](images/), editable as text. Each area's cards are in its folder, `01-regulations/` to `05-operations/` ([card format](../docs/build.md)). <!-- repo-only -->

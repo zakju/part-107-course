@@ -85,7 +85,7 @@ Sources: PHAK pp. 15-3 to 15-5; study guide pp. 7–9.
 
 ## 4. Other airspace (UA.II.A K3)
 
-- **NOTAMs** announce temporary changes such as closed runways, airspace restrictions and unlit towers. Check them in the FAA NOTAM system before each flight. †
+- **NOTAMs** announce temporary changes such as closed runways, airspace restrictions and unlit towers. The remote PIC must check them before each flight (study guide p. 13; AC 107-2A ¶5.10.3).
 - **TFRs** are issued as FDC NOTAMs ("FLIGHT RESTRICTIONS"). Only **national-security TFRs** are drawn on the chart (broken blue line; long-term National Defense Airspace is cross-hatched). Every other TFR is in NOTAMs only, so check [tfr.faa.gov](https://tfr.faa.gov) before **every** flight (study guide pp. 10–11; CUG p. 18).
 - **Military training routes:** IR = instrument, VR = visual. **Four digits** (IR1206) = no segment above **1,500 ft AGL**, so jets fly at drone heights. **Three digits or fewer** (IR206) = at least one segment above 1,500 ft AGL. A route can be **several miles** wide either side of the centerline (CUG pp. 18–19).
 - **National security areas:** pilots are asked to avoid them voluntarily; flight can be temporarily prohibited.
@@ -97,7 +97,7 @@ Sources: PHAK pp. 15-3 to 15-5; study guide pp. 7–9.
 - **Wires** are hard to see; plan around them (SAFO 10015).
 - Watch for lasers, rising heat from smokestacks and cooling towers, unmanned balloons, and unlit ground hazards at night.
 - A beacon turned on in daylight in a surface area often means visibility under 3 miles or a ceiling under 1,000 ft, but don't rely on it alone.
-- Tall towers and buildings are lit with **red lights or flashing white strobes**. Unlit wires and guy wires stay invisible at night. †
+- Tall towers and buildings are lit with **red lights or flashing high-intensity white lights** (PHAK, FAA-H-8083-25C, p. 14-19). Unlit wires and guy wires stay invisible at night. †
 - At night, the drone's anti-collision light must be visible for 3 SM ([Regulations](01-regulations.md#4-night-and-civil-twilight-uaib)). A manned aircraft's position lights show which way it's heading: **red on the left wingtip, green on the right, white on the tail**. †
 
 | Airport beacon (AIM 2-1-9) | Airport |

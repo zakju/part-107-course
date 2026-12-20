@@ -4,7 +4,7 @@
 Usage:  python build/build_deck.py [--out part107.apkg]
 
 Each note needs a stable `id` so edits update the card in Anki instead of creating
-a duplicate. See build/README.md for the schema.
+a duplicate. See docs/build.md for the schema.
 """
 import argparse
 import sys
@@ -71,20 +71,6 @@ MODELS = {
         }],
         css=CSS,
     ),
-    "chart": genanki.Model(
-        1_710_700_107_003,
-        "P107 Chart",
-        fields=[{"name": "Image"}, {"name": "Question"}, {"name": "Answer"},
-                {"name": "Chart"}] + [{"name": f} for f in COMMON],
-        templates=[{
-            "name": "Chart",
-            "qfmt": "{{Image}}<div>{{Question}}</div>",
-            "afmt": "{{FrontSide}}<hr id=answer>{{Answer}}"
-                    "<div class='extra'>{{Extra}}</div>"
-                    "<div class='src'>Chart: {{Chart}}</div>" + SRC_HTML,
-        }],
-        css=CSS,
-    ),
     "decode": genanki.Model(
         1_710_700_107_004,
         "P107 Decode",
@@ -105,7 +91,6 @@ MODELS = {
 TYPE_FIELDS = {
     "fact": ["text"],
     "concept": ["prompt", "answer"],
-    "chart": ["image", "question", "answer", "chart"],
     "decode": ["raw", "question", "answer", "origin"],
 }
 
@@ -157,13 +142,6 @@ def build(out: Path) -> int:
                 if val is None:
                     errors.append(f"{where}: missing field `{f}`")
                     break
-                if f == "image":
-                    img = ROOT / area / val
-                    if not img.exists():
-                        errors.append(f"{where}: image not found {img}")
-                        break
-                    media.append(str(img))
-                    val = f'<img src="{img.name}">'
                 fields.append(str(val))
             else:
                 if ntype == "fact" and "{{c1::" not in fields[0]:

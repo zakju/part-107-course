@@ -67,4 +67,4 @@ nav:
   - About:
       - Sources: docs/sources.md
       - AI use: docs/ai-use.md
-      - Build: build/README.md
+      - Build: docs/build.md

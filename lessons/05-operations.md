@@ -15,7 +15,7 @@ Facts marked † still need a page check ([why](README.md#sources-and-accuracy))
 - A remote pilot **listens** to aviation frequencies but **doesn't transmit**, except in an emergency (study guide p. 41).
 - At an airport **without a tower**, pilots announce their position on the **CTAF** (common traffic advisory frequency). **UNICOM** is usually **122.8**; check the chart or Chart Supplement. **MULTICOM 122.9** is used where there is no tower, FSS or UNICOM (p. 40). At a **towered** airport, pilots talk to the tower instead.
 - Pilots usually start calling about **10 miles** out, give their position relative to the airport, and begin and end each call with the **airport name** (pp. 40–41).
-- **Call signs:** an aircraft identifies itself by type and registration, such as "Cessna 1-2-3 Alpha Bravo". †
+- **Call signs:** an aircraft identifies itself by type and registration, such as "Cessna 1-2-3 Alpha Bravo" for N123AB (study guide p. 42).
 - **ATIS** is a recorded airport report, updated about hourly and named by a phonetic letter ("Information Bravo") (p. 67).
 - **Phonetic alphabet:** Alpha, Bravo, Charlie, Delta, Echo, Foxtrot, Golf, Hotel, India, Juliett, Kilo, Lima, Mike, November, Oscar, Papa, Quebec, Romeo, Sierra, Tango, Uniform, Victor, Whiskey, X-ray, Yankee, Zulu (study guide Fig. 7-1).
 
@@ -59,7 +59,7 @@ Source: AIM 2-3, 4-3-6.
 
 In the air, steady red means "give way and keep circling" and flashing red means "airport unsafe, do not land". The ground column still needs checking against AIM Table 4-3-13 before making cards.
 
-- **Airport types:** **towered** airports have an operating control tower; **non-towered** airports rely on pilots announcing on the CTAF. †
+- **Airport types:** **towered** airports have an operating control tower; at **non-towered** airports pilots monitor and announce on the CTAF (study guide p. 65).
 - **Airport beacons** and lighting are in [Airspace](02-airspace.md#5-hazards-and-lighting-uaiib-k4k10).
 - **SIDA** (security identification display area): an area of an airport where an airport-issued security badge is required. †
 - **Wildlife:** birds are a hazard near airports. Report a wildlife strike on FAA Form 5200-7 (AC 150/5200-32).
@@ -113,7 +113,7 @@ In the air, steady red means "give way and keep circling" and flashing red means
 | Dehydration and heatstroke | Drink about **2–4 quarts per 24 hours**. Caffeine and alcohol dehydrate. Carry water | pp. 47–48 |
 | Scanning for traffic | **30° sectors**, **2–3 seconds** each, overlapping by **10°**. Start far and work inward | p. 50 |
 
-**At night** †:
+**At night** (PHAK, FAA-H-8083-25C, pp. 17-23, 17-24 and 17-26):
 
 - Eyes take about **30 minutes** to fully adapt to the dark, and bright white light undoes it.
 - Look slightly **off-center** at a dim object; the center of the eye sees poorly in the dark.

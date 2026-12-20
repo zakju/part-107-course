@@ -35,7 +35,6 @@ PAGES = [
     "lessons/*.md",
     "practice/*.md",
     "docs/*.md",
-    "build/README.md",
 ]
 ASSETS = ["lessons/images/*.svg", "practice/*.js", "practice/charts/*.jpg"]
 
