@@ -11,9 +11,12 @@ same subdeck names, in the same order, as the Anki deck. Card types:
   decode   raw report + question / answer
   chart    image + question / answer
 
-Fields are HTML, as in Anki. The page is written to <out>/flashcards.md and the cards to
-<out>/assets/flashcards.json; flashcards.js turns them into the review page.
+Fields are HTML, as in Anki. The page is written to <out>/flashcards.md, the cards to
+<out>/assets/flashcards.json, and the script and styles to <out>/assets/flashcards/. The
+page links them with a content hash (?v=...), so browsers fetch new versions at once
+instead of serving cached ones.
 """
+import hashlib
 import json
 import posixpath
 import re
@@ -38,7 +41,16 @@ over weeks is what the Anki deck is for.
 <div id="fc-app" data-src="{src}">
 <noscript>The flashcards need JavaScript.</noscript>
 </div>
+
+<link rel="stylesheet" href="{css}">
+<script src="{js}" defer></script>
 """
+SITE = Path(__file__).resolve().parent / "site"  # flashcards.js and flashcards.css
+
+
+def version(data):
+    """Short content hash for cache-busting asset URLs."""
+    return hashlib.sha256(data).hexdigest()[:10]
 
 
 def lesson_for(root, number):
@@ -125,9 +137,14 @@ def write(out, decks, note=""):
         total += len(cards)
         groups.append({"key": "::".join(d["path"]), "path": list(d["path"]),
                        "lesson": posixpath.join("..", d["lesson"][:-3]) + "/", "cards": cards})
-    (out / DATA).parent.mkdir(parents=True, exist_ok=True)
-    (out / DATA).write_text(json.dumps({"media": f"../{MEDIA}/", "groups": groups},
-                                       ensure_ascii=False), encoding="utf-8")
-    (out / "flashcards.md").write_text(
-        PAGE.format(note=note.strip(), src=f"../{DATA}"), encoding="utf-8")
+    (out / MEDIA).mkdir(parents=True, exist_ok=True)
+    urls = {}
+    for name in ("flashcards.js", "flashcards.css"):
+        shutil.copy2(SITE / name, out / MEDIA / name)
+        urls[name] = f"../{MEDIA}/{name}?v={version((SITE / name).read_bytes())}"
+    payload = json.dumps({"media": f"../{MEDIA}/", "groups": groups}, ensure_ascii=False)
+    (out / DATA).write_text(payload, encoding="utf-8")
+    (out / "flashcards.md").write_text(PAGE.format(
+        note=note.strip(), src=f"../{DATA}?v={version(payload.encode())}",
+        js=urls["flashcards.js"], css=urls["flashcards.css"]), encoding="utf-8")
     return total
