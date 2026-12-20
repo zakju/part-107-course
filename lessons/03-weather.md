@@ -1,6 +1,6 @@
 # Weather
 
-ACS Area III, tasks UA.III.A–B. Read this before the cards in [03-weather/](../03-weather/).
+ACS Area III, tasks UA.III.A–B. Read this before the cards in [anki/03-weather/](../anki/03-weather/).
 
 **After this lesson you can:** decode a METAR and a TAF, find the ceiling, explain why hot, high and humid air hurts performance, tell stable from unstable air, and name the stages of a thunderstorm.
 
@@ -170,4 +170,4 @@ The **cumulus** stage.
 
 </details>
 
-**Related cards:** [03-weather/cards.yaml](../03-weather/cards.yaml).
+**Related cards:** [anki/03-weather/cards.yaml](../anki/03-weather/cards.yaml).

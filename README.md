@@ -48,7 +48,7 @@ The deck has one subdeck per test area, `01 Regulations` to `05 Operations`, in 
 |---|---|
 | [lessons/](lessons/README.md) | The lessons (the website's source) |
 | [practice/](practice/) | The METAR and TAF trainer and the sectional chart trainer (pages, scripts and chart images) |
-| `01`–`05` | Anki cards for each test area, in `cards.yaml` |
+| [anki/](anki/) | Anki cards for each test area, one folder per area (`01-regulations/` to `05-operations/`), each with a `cards.yaml` |
 | [docs/](docs/) | [Taking the test](docs/taking-the-test.md), [sources](docs/sources.md), [AI use](docs/ai-use.md), [build](docs/build.md) |
 | [build/](build/) | Deck and website build scripts |
 

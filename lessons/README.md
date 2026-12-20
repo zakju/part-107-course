@@ -86,4 +86,4 @@ Five lessons for passing the FAA Part 107 Remote Pilot knowledge test, one for e
 
 [License: CC BY-NC-ND 4.0](../LICENSE). A study aid only, not legal advice.
 
-The diagrams are SVG files in [images/](images/), editable as text. Each area's cards are in its folder, `01-regulations/` to `05-operations/` ([card format](../docs/build.md)). <!-- repo-only -->
+The diagrams are SVG files in [images/](images/), editable as text. Each area's cards are in its folder in [anki/](../anki/), `01-regulations/` to `05-operations/` ([card format](../docs/build.md)). <!-- repo-only -->

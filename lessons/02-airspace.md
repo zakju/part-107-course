@@ -1,6 +1,6 @@
 # Airspace
 
-ACS Area II, tasks UA.II.A–B. Read this before the cards in [02-airspace/](../02-airspace/).
+ACS Area II, tasks UA.II.A–B. Read this before the cards in [anki/02-airspace/](../anki/02-airspace/).
 
 **After this lesson you can:** name each airspace class and its shape, tell from a sectional chart whether a spot needs ATC authorization, read altitude labels and obstruction numbers, decode an airport data block, and recognize special use airspace, TFRs and other hazards.
 
@@ -150,4 +150,4 @@ Four digits mean no part of the route is **above 1,500 ft AGL**, so fast militar
 
 </details>
 
-**Related cards:** [02-airspace/cards.yaml](../02-airspace/cards.yaml).
+**Related cards:** [anki/02-airspace/cards.yaml](../anki/02-airspace/cards.yaml).

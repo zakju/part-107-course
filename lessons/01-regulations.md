@@ -1,6 +1,6 @@
 # Regulations
 
-ACS Area I, tasks UA.I.A–F. Read this before the cards in [01-regulations/](../01-regulations/).
+ACS Area I, tasks UA.I.A–F. Read this before the cards in [anki/01-regulations/](../anki/01-regulations/).
 
 **After this lesson you can:** state the operating limits from memory, say who is responsible for a flight and what must be reported, tell when night and twilight rules apply, list what can and can't be waived, pick the right over-people category, and explain the three ways to meet Remote ID.
 
@@ -209,4 +209,4 @@ A **broadcast module**.
 
 </details>
 
-**Related cards:** [01-regulations/cards.yaml](../01-regulations/cards.yaml).
+**Related cards:** [anki/01-regulations/cards.yaml](../anki/01-regulations/cards.yaml).

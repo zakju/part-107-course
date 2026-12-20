@@ -1,6 +1,6 @@
 # Operations
 
-ACS Area V, tasks UA.V.A–F. Read this before the cards in [05-operations/](../05-operations/).
+ACS Area V, tasks UA.V.A–F. Read this before the cards in [anki/05-operations/](../anki/05-operations/).
 
 **After this lesson you can:** picture where an aircraft is from its radio call, read runway numbers and markings, handle lost link and battery emergencies, name the hazardous attitudes and the decision-making checklists, and apply the physiology and maintenance rules.
 
@@ -173,4 +173,4 @@ Final heads south (180°). Left turns put the pattern east of the runway, so bas
 
 </details>
 
-**Related cards:** [05-operations/cards.yaml](../05-operations/cards.yaml).
+**Related cards:** [anki/05-operations/cards.yaml](../anki/05-operations/cards.yaml).

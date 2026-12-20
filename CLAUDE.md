@@ -27,6 +27,7 @@ The repository is public, so nothing goes in that could be used against the owne
 
 ## Repository-specific rules
 
+- **Anki folder:** The area card folders live in `anki/`, e.g. `anki/01-regulations/`; the build scripts read them from there, and no deck sources sit in the repository root. This is the standard layout for every course repository, including new ones (owner's decision, 2026-12-20; it replaced card folders in the root).
 - **Official sources first:** 14 CFR Part 107, the ACS and FAA publications are the primary sources; link them on the cards and in the lessons.
 - **No multiple-choice question banks in the deck;** recognizing answer strings isn't knowledge, so practice exams stay outside Anki.
-- **Cards** live in each area's `0X-<area>/cards.yaml`, tagged with an ACS code and a source; `build/build_deck.py` builds the deck.
+- **Cards** live in each area's `anki/0X-<area>/cards.yaml`, tagged with an ACS code and a source; `build/build_deck.py` builds the deck.

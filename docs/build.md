@@ -1,6 +1,6 @@
 # Build
 
-Generates `dist/part107.apkg` from the cards in each test area's folder, `01-regulations/cards.yaml` to `05-operations/cards.yaml`. Each area's lesson is in [lessons/](../lessons/README.md).
+Generates `dist/part107.apkg` from the cards in each test area's folder in `anki/`, `anki/01-regulations/cards.yaml` to `anki/05-operations/cards.yaml`. Each area's lesson is in [lessons/](../lessons/README.md).
 
 ```sh
 pip install -r build/requirements.txt

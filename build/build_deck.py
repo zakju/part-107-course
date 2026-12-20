@@ -100,7 +100,7 @@ def tag(s: str) -> str:
 
 
 def load_notes(area: str, errors: list) -> list:
-    path = ROOT / area / "cards.yaml"
+    path = ROOT / "anki" / area / "cards.yaml"
     if not path.exists():
         return []
     data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}

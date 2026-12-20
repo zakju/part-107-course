@@ -1,6 +1,6 @@
 # Loading and performance
 
-ACS Area IV, task UA.IV.A. Read this before the cards in [04-loading-performance/](../04-loading-performance/).
+ACS Area IV, task UA.IV.A. Read this before the cards in [anki/04-loading-performance/](../anki/04-loading-performance/).
 
 **After this lesson you can:** explain how the center of gravity and extra weight change handling, use the load factor chart to find the load on the airframe in a turn, and say what reduces performance.
 
@@ -91,4 +91,4 @@ Any two of: **slower climb, shorter flight time and range, more motor and batter
 
 </details>
 
-**Related cards:** [04-loading-performance/cards.yaml](../04-loading-performance/cards.yaml).
+**Related cards:** [anki/04-loading-performance/cards.yaml](../anki/04-loading-performance/cards.yaml).

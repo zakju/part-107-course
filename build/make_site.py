@@ -94,7 +94,7 @@ def details_to_admonition(match):
 def flashcard_decks():
     """The Anki deck's subdecks (build_deck.AREAS), in deck order, for the Flashcards page."""
     return [{"path": [name], "lesson": flashcards.lesson_for(ROOT, area[:2]),
-             "notes": flashcards.load(ROOT / area / "cards.yaml"), "card_dir": ROOT / area}
+             "notes": flashcards.load(ROOT / "anki" / area / "cards.yaml"), "card_dir": ROOT / "anki" / area}
             for area, name in AREAS.items()]
 
 
