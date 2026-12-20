@@ -65,6 +65,7 @@ nav:
       - METAR and TAF trainer: practice/metar-taf.md
       - Sectional chart trainer: practice/sectional-chart.md
       - Flashcards: flashcards.md
+  - Taking the test: docs/taking-the-test.md
   - About:
       - Methodology: docs/methodology.md
       - Sources: docs/sources.md

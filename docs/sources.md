@@ -15,6 +15,16 @@ All primary sources are U.S. government works. Listed in order of authority; whe
 | 4 | Risk Management Handbook | FAA-H-8083-2 | [FAA](https://www.faa.gov/regulations_policies/handbooks_manuals/aviation) |
 | 5 | Remote Pilot – sUAS Study Guide | FAA-G-8082-22, **Aug 2016**: predates night, over-people and Remote ID rules | [PDF](https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf) |
 
+## Testing and certification
+
+Sources for [Taking the test](taking-the-test.md), checked 20 December 2026:
+
+- [Become a Certificated Remote Pilot](https://www.faa.gov/uas/commercial_operators/become_a_drone_pilot/) (FAA): steps, IACRA, TSA check, recurrent training
+- [Airman Knowledge Testing Matrix](https://www.faa.gov/training_testing/testing/testing_matrix) (FAA, revised 25 September 2026): questions, time, age, passing score
+- ACS (source 2 above), Appendix 1: test procedures, testing aids, test report
+- [AIM chapter 11, section 5](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap11_section_5.html): testing and certification
+- [FAA FAQ: cost](https://faa.gov/faq/how-much-does-it-cost-get-remote-pilot-certificate) and [PSI FAA testing](https://www.psiexams.com/faa-testing-programs/): fees
+
 ## Practice material (outside Anki)
 
 - FAA UAG sample questions: [PDF](https://www.faa.gov/sites/faa.gov/files/training_testing/testing/test_questions/uag_questions.pdf). Use for readiness checks only, never as cards.
@@ -24,4 +34,5 @@ All primary sources are U.S. government works. Listed in order of authority; whe
 
 ## Test changes to track
 
-- **2026-10-26:** UAG test may include image-based questions from current sectional chart excerpts not in the printed supplement (FAA Airman Testing Community Advisory, 2026).
+- **2026-10-26:** the UAG test began including image-based questions from current FAA VFR chart excerpts that are not in the printed supplement ([FAA testing advisory, November 2026](https://www.faa.gov/training_testing/testing/November_2026_Special_Edition_ATCA.pdf)). The date for removing the supplement from test centers is not set yet.
+- **January 2027:** PSI platform change; dates in [Taking the test](taking-the-test.md#2-booking).
