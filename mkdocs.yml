@@ -49,6 +49,8 @@ extra_css:
 
 extra_javascript:
   - practice/metar-trainer.js
+  - practice/sectional-figures.js
+  - practice/sectional-trainer.js
   - javascripts/flashcards.js
 
 nav:
@@ -61,6 +63,7 @@ nav:
       - "V. Operations": lessons/05-operations.md
   - Practice:
       - METAR and TAF trainer: practice/metar-taf.md
+      - Sectional chart trainer: practice/sectional-chart.md
       - Flashcards: flashcards.md
   - About:
       - Methodology: docs/methodology.md

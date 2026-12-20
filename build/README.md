@@ -44,7 +44,7 @@ The build fails (and lists every problem) if a note is missing its id, source, A
 
 ## Website
 
-The lessons and docs are also published as a website, built with [MkDocs](https://www.mkdocs.org/) and the [Material theme](https://squidfunk.github.io/mkdocs-material/) from `mkdocs.yml`. The repository's markdown stays the single source: `make_site.py` copies the pages into `build/site_src/`, points links to files the site doesn't include (cards, area folders) at GitHub, turns the hidden self-check answers into collapsible boxes, and copies the trainer script in `practice/` next to its page. `site/extra.css` keeps the white diagrams readable in dark mode.
+The lessons and docs are also published as a website, built with [MkDocs](https://www.mkdocs.org/) and the [Material theme](https://squidfunk.github.io/mkdocs-material/) from `mkdocs.yml`. The repository's markdown stays the single source: `make_site.py` copies the pages into `build/site_src/`, points links to files the site doesn't include (cards, area folders) at GitHub, turns the hidden self-check answers into collapsible boxes, and copies the trainer scripts and chart images in `practice/` next to their pages. `site/extra.css` keeps the white diagrams readable in dark mode.
 
 The site's **Flashcards** page shows the same cards as the deck, for review in the browser: `flashcards.py` turns every area's `cards.yaml` into `assets/flashcards.json` (one flashcard per cloze, in the same subdecks and order as the Anki deck), and `site/flashcards.js` and `site/flashcards.css` run the page. These three files are shared with the other course websites and kept identical in each repository; course-specific settings stay in `make_site.py`.
 
