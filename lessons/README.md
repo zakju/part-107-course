@@ -1,25 +1,87 @@
-# Lessons
+# Part 107 Course
 
-Short lessons that teach the material most likely to be tested, before the cards drill it. Read a lesson once before writing or reviewing the cards for its ACS area.
+**Read these on the website: [zakju.github.io/part-107-course](https://zakju.github.io/part-107-course/)** <!-- repo-only -->
 
-| ACS area | Lesson | Cards |
-|---|---|---|
-| I. Regulations | [Regulations](01-regulations.md) | [01-regulations/](../01-regulations/) |
-| II. Airspace | [Airspace](02-airspace.md) | [02-airspace/](../02-airspace/) |
-| III. Weather | [Weather](03-weather.md) | [03-weather/](../03-weather/) |
-| IV. Loading and performance | [Loading and performance](04-loading-performance.md) | [04-loading-performance/](../04-loading-performance/) |
-| V. Operations | [Operations](05-operations.md) | [05-operations/](../05-operations/) |
+Five lessons for passing the FAA Part 107 Remote Pilot knowledge test, one for each area of the Airman Certification Standards (ACS), plus practice tools for the skills the test checks most: reading weather reports and sectional charts. Everything is built from 14 CFR Part 107, the ACS and other FAA publications.
 
-Each lesson starts with what it teaches, works through examples in the style of test questions, and ends with a must-know summary, five self-check questions and its related cards.
+> **A free resource for learners.** This course is free to use, made to help people learn to fly drones safely and pass the Part 107 test. Its author created it with AI: Claude (Anthropic) drafted the lessons, diagrams and practice tools from the official FAA sources, and the author set the scope, the study method and what goes in the deck, and reviews each lesson while studying it. [AI use](../docs/ai-use.md) gives the details and how to report an error.
+
+## How to study
+
+1. **Read a lesson.** Each starts with what it teaches, works through examples in the style of test questions, and ends with a must-know summary and five self-check questions.
+2. **Practice and review:** use the trainers below for weather and charts, and review the area on the [Flashcards](https://zakju.github.io/part-107-course/flashcards/) page or in the [Anki deck](../README.md#how-to-study).
+3. **Check readiness** with a timed practice exam before booking the test ([ready criteria](../README.md#how-progress-is-measured)).
+
+The full workflow is in the [methodology](../docs/methodology.md).
+
+## The lessons
+
+<div class="grid cards" markdown>
+
+-   **[I. Regulations](01-regulations.md)**
+
+    ---
+
+    Operating limits, who is responsible, reporting, night operations, waivers, operations over people and Remote ID.
+
+-   **[II. Airspace](02-airspace.md)**
+
+    ---
+
+    The airspace classes, when ATC authorization is needed, reading a sectional chart, and special use airspace and TFRs.
+
+-   **[III. Weather](03-weather.md)**
+
+    ---
+
+    Decoding METARs and TAFs, ceilings, density altitude, stable and unstable air, and thunderstorms.
+
+-   **[IV. Loading and performance](04-loading-performance.md)**
+
+    ---
+
+    Center of gravity, weight, load factor in turns, and what reduces performance.
+
+-   **[V. Operations](05-operations.md)**
+
+    ---
+
+    Radio calls and airport operations, lost link and battery emergencies, decision-making, physiology and maintenance.
+
+</div>
+
+## Practice tools
+
+<div class="grid cards" markdown>
+
+-   **[METAR and TAF trainer](../practice/metar-taf.md)**
+
+    ---
+
+    Decode made-up weather reports and get each answer explained, until reading them is automatic.
+
+-   **[Sectional chart trainer](../practice/sectional-chart.md)**
+
+    ---
+
+    Read airspace, airport data and obstacles on the testing supplement's chart figures.
+
+-   **[Flashcards](https://zakju.github.io/part-107-course/flashcards/)**
+
+    ---
+
+    The deck's cards in the browser, by test area.
+
+</div>
 
 ## Sources and accuracy
 
 - Every fact carries its source: a CFR section link, an ACS code, or a page or paragraph number. Each lesson lists its primary sources at the top.
-- **Authority order:** 14 CFR, then the ACS, then the testing supplement, then AC 107-2A, the AIM and the PHAK, then the 2016 study guide ([docs/sources.md](../docs/sources.md)). The study guide predates the 2021 rule changes, so the CFR wins any conflict.
+- **Authority order:** 14 CFR, then the ACS, then the testing supplement, then AC 107-2A, the AIM and the PHAK, then the 2016 study guide ([sources](../docs/sources.md)). The study guide predates the 2021 rule changes, so the CFR wins any conflict.
 - Facts marked **†** came from an audit against every ACS knowledge element and have no page reference yet. Check them against the source before making cards from them.
 - If a lesson disagrees with the CFR, the lesson is wrong.
+- Diagrams are drawn for this course. Chart symbols are redrawn examples, not crops of real charts; real chart practice belongs on current sectionals.
 
-## Conventions
+[License: CC BY-NC-ND 4.0](../LICENSE). A study aid only, not legal advice.
 
-- Drafted with AI assistance ([docs/ai-use.md](../docs/ai-use.md)).
-- Diagrams are hand-written SVG files in [images/](images/), drawn for this repository so they can be edited as text. Chart symbols are redrawn examples, not crops of real charts; real chart practice belongs on current sectionals.
+The diagrams are SVG files in [images/](images/), editable as text. Each area's cards are in its folder, `01-regulations/` to `05-operations/`. <!-- repo-only -->

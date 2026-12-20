@@ -5,7 +5,11 @@ site shows into build/site_src/ (gitignored) and adapts them for MkDocs:
 
 - links to files the site doesn't include (cards, area folders, ...) point to GitHub
 - links to a folder point to that folder's README
-- the lessons overview (lessons/README.md) is the home page; the repository README is not part of the site
+- links to the website itself (SITE) become relative, so pages generated only for the
+  site (such as the Flashcards page) can be linked from markdown that also reads on GitHub
+- the lessons overview (lessons/README.md) is the home page, shown without the page
+  table of contents; the repository README is not part of the site
+- lines marked <!-- repo-only --> (such as the link to the website itself) are dropped
 - <details> answer blocks become collapsible admonitions
 - the practice pages' scripts (practice/*.js) and chart images (practice/charts/) are copied next to them
 - the cards become the Flashcards page (build/flashcards.py)
@@ -23,8 +27,10 @@ from build_deck import AREAS
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "build" / "site_src"
 REPO = "https://github.com/zakju/part-107-course"
+SITE = "https://zakju.github.io/part-107-course/"
 
 HOME = "lessons/README.md"  # becomes the site's index.md
+HOME_META = "---\nhide:\n  - toc\n---\n\n"
 PAGES = [
     "lessons/*.md",
     "practice/*.md",
@@ -50,7 +56,18 @@ def dest_of(page):
     return "index.md" if page == HOME else page
 
 
+def site_page(url):
+    """Source file of a page on the website, e.g. SITE + 'flashcards/' -> 'flashcards.md'."""
+    path, _, anchor = url[len(SITE):].partition("#")
+    path = path.strip("/")
+    return (f"{path}.md" if path else "index.md"), anchor
+
+
 def rewrite_link(target, page, pages):
+    if target.startswith(SITE):
+        dest, anchor = site_page(target)
+        rel = posixpath.relpath(dest, posixpath.dirname(dest_of(page)) or ".")
+        return rel + (f"#{anchor}" if anchor else "")
     if re.match(r"[a-z]+:", target) or target.startswith("#"):
         return target
     path, _, anchor = target.partition("#")
@@ -90,6 +107,9 @@ def main():
         text = (ROOT / page).read_text(encoding="utf-8")
         text = LINK.sub(lambda m: m.group(1) + rewrite_link(m.group(2), page, pages) + m.group(3), text)
         text = DETAILS.sub(details_to_admonition, text)
+        text = "\n".join(l for l in text.split("\n") if not l.rstrip().endswith("<!-- repo-only -->"))
+        if page == HOME:
+            text = HOME_META + text
         dest = OUT / dest_of(page)
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(text, encoding="utf-8")
