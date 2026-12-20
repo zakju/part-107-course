@@ -54,6 +54,6 @@ The deck has one subdeck per test area, `01 Regulations` to `05 Operations`, in 
 
 ## License
 
-Free and open: content is licensed [CC BY-SA 4.0](LICENSE) and code [MIT](LICENSE). Both allow sharing, changing and reuse, including commercial, with credit; adapted content must keep the same license. Official sources stay public domain.
+Free and open: content is licensed [CC BY-SA 4.0](LICENSE-CONTENT) and code [MIT](LICENSE). Code means the source code in `build/`, `practice/*.js` and `.github/`; everything else original (lessons, cards, diagrams, documents) is content. Both allow sharing, changing and reuse, including commercial, with credit; adapted content must keep the same license. Official sources stay public domain.
 
 *Study aid only, not legal advice. 14 CFR is authoritative. Drafted with AI assistance ([docs/ai-use.md](docs/ai-use.md)).*

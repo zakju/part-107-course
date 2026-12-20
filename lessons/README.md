@@ -84,6 +84,6 @@ Five lessons for passing the FAA Part 107 Remote Pilot knowledge test, one for e
 - If a lesson disagrees with the CFR, the lesson is wrong.
 - Diagrams are drawn for this course. Chart symbols are redrawn examples, not crops of real charts; real chart practice belongs on current sectionals.
 
-[License: CC BY-SA 4.0 for content, MIT for code](../LICENSE). A study aid only, not legal advice.
+License: [CC BY-SA 4.0](../LICENSE-CONTENT) for content, [MIT](../LICENSE) for code. A study aid only, not legal advice.
 
 The diagrams are SVG files in [images/](images/), editable as text. Each area's cards are in its folder in [anki/](../anki/), `01-regulations/` to `05-operations/` ([card format](../docs/build.md)). <!-- repo-only -->
