@@ -2,6 +2,8 @@
 
 Lessons and an Anki deck for passing the FAA Part 107 Remote Pilot (UAG) knowledge test.
 
+> **No longer updated (since December 2026).** Rules, fees and test procedures change. Check the current [14 CFR Part 107](https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107) and the [FAA's drone pages](https://www.faa.gov/uas) before relying on anything here, and before flying.
+
 ## 📖 [Open the course website](https://zakju.github.io/part-107-course/)
 
 The website has the five lessons with diagrams, search, dark mode and self-check questions, plus a [METAR and TAF trainer](https://zakju.github.io/part-107-course/practice/metar-taf/) for decoding weather reports and a [sectional chart trainer](https://zakju.github.io/part-107-course/practice/sectional-chart/) on the testing supplement's chart figures. Its home page explains [how to study](https://zakju.github.io/part-107-course/#how-to-study); the Anki settings are under [Using the deck](#using-the-deck).
