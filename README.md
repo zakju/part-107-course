@@ -4,7 +4,7 @@ Lessons and an Anki deck for passing the FAA Part 107 Remote Pilot (UAG) knowled
 
 > **No longer updated (since December 2026).** Rules, fees and test procedures change. Check the current [14 CFR Part 107](https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107) and the [FAA's drone pages](https://www.faa.gov/uas) before relying on anything here, and before flying.
 >
-> **Superseded by [Meletria](https://www.meletria.com).** A new flight course is being built there and is not online yet (December 2026). Meletria is an invite-only beta for now; this course stays free to read.
+> **Superseded by [Meletria](https://www.meletria.com).** The first lesson of a new flight course is online there, and the rest is being written (December 2026). Meletria is an invite-only beta for now; this course stays free to read.
 
 ## 📖 [Open the course website](https://zakju.github.io/part-107-course/)
 
